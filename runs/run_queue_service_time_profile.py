@@ -1,5 +1,6 @@
 import csv
 import csv
+import hashlib
 import json
 import math
 import os
@@ -9,6 +10,7 @@ import subprocess
 import sys
 import threading
 import time
+import uuid
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -18,17 +20,45 @@ sys.path.insert(0, str(PROJECT_ROOT))
 K6_SCRIPT = Path(__file__).with_name("queue_service_time_profile.js")
 
 from experiments.queueing_demo.app import QueueingApp
+from experiments.queueing_demo.events import DEFAULT_EVENT_BUFFER_CAPACITY
 from experiments.queueing_demo.k6_runner import get_k6_version
+from experiments.queueing_demo.shared_counter import WindowsCounter
+from runs.queue_service_time_profile_events import write_generator_events
+from tools.build_shared_counter_k6 import validate_binary
 
 import argparse
 
 parser = argparse.ArgumentParser()
 parser.add_argument("run_id")
 parser.add_argument("--profile", choices=("original", "a", "b", "c"), default="original")
+parser.add_argument("--shared-counter-k6", type=Path,
+                    help="opt in to a pinned, manifest-verified Windows shared-counter k6 build")
+parser.add_argument(
+    "--event-buffer-capacity",
+    type=int,
+    default=DEFAULT_EVENT_BUFFER_CAPACITY,
+    help=(
+        "maximum buffered lifecycle events before newest events are dropped "
+        f"(default: {DEFAULT_EVENT_BUFFER_CAPACITY})"
+    ),
+)
+parser.add_argument(
+    "--clock-anchor-interval-seconds",
+    type=float,
+    default=1.0,
+    help="app monotonic-to-UTC anchor interval in seconds (default: 1.0)",
+)
 args = parser.parse_args()
 run_id = args.run_id
 service_time_seconds = 0.055
-k6_version = get_k6_version()
+shared_counter = None
+shared_build = None
+k6_executable = "k6"
+if args.shared_counter_k6:
+    k6_executable = str(args.shared_counter_k6.resolve())
+    shared_build = validate_binary(Path(k6_executable))
+    shared_counter = WindowsCounter(f"windows-qpc:{uuid.uuid4().hex}")
+k6_version = get_k6_version(k6_executable)
 profiles = {
     "original": [
         {"name": "baseline", "start_seconds": 0, "end_seconds": 30, "duration_seconds": 29.99, "rate_per_second": 10, "expected_requests": 300},
@@ -55,6 +85,9 @@ profiles = {
     ],
 }
 schedule = profiles[args.profile]
+schedule_sha256 = hashlib.sha256(
+    json.dumps(schedule, sort_keys=True, separators=(",", ":")).encode("utf-8")
+).hexdigest()
 run_root = PROJECT_ROOT / "runs" / run_id
 app_dir = run_root / "app"
 k6_dir = run_root / "k6"
@@ -64,12 +97,32 @@ k6_dir.mkdir(parents=True, exist_ok=False)
         {
             "run_id": run_id,
             "profile": args.profile,
+            "schedule_sha256": schedule_sha256,
             "k6_version": k6_version,
             "processor": "time.sleep",
             "service_time_seconds": service_time_seconds,
             "worker_count": 1,
             "cpu_work_units": 0,
             "sampling_interval_seconds": 1.0,
+            "clock_anchor_interval_seconds": args.clock_anchor_interval_seconds,
+            "clock_calibration_protocol": ({
+                "version": 3,
+                "method": "windows_qpc_scenario_start_and_lifecycle",
+                "boundary_probes": 0,
+                "service_start": "fifo_queue_removal",
+            } if shared_counter else {
+                "version": 2,
+                "boundary_endpoint": "/clock-calibration",
+                "probes_per_boundary": 3,
+                "workload_lead_seconds": 1.5,
+                "post_horizon_delay_seconds": 0.1,
+                "workload_sampling": "one existing POST per second per phase",
+                "maximum_exchange_gap_seconds": 2.0,
+            }),
+            "shared_counter": ({"domain_id": shared_counter.domain_id,
+                                "frequency_hz": shared_counter.frequency_hz,
+                                "build": shared_build} if shared_counter else None),
+            "event_buffer_capacity": args.event_buffer_capacity,
             "schedule": schedule,
             "expected_requests": sum(phase["expected_requests"] for phase in schedule),
         },
@@ -95,6 +148,9 @@ app = QueueingApp(
     output_dir=app_dir,
     run_id=run_id,
     sampling_interval_seconds=1.0,
+    event_buffer_capacity=args.event_buffer_capacity,
+    clock_anchor_interval_seconds=args.clock_anchor_interval_seconds,
+    shared_counter=shared_counter,
 )
 app.start()
 address = urlsplit(app.base_url)
@@ -135,10 +191,17 @@ def probe_listener():
 probe_thread = threading.Thread(target=probe_listener, name="queue-service-profile-probe", daemon=True)
 probe_thread.start()
 environment = os.environ.copy()
+environment.pop("SDMODELER_SHARED_COUNTER", None)
+environment.pop("SDMODELER_COUNTER_DOMAIN", None)
+if shared_counter:
+    environment.update({"SDMODELER_SHARED_COUNTER": "1",
+                        "SDMODELER_COUNTER_DOMAIN": shared_counter.domain_id})
 environment.update(
     {
         "TARGET_URL": f"{app.base_url}/jobs",
         "RUN_ID": run_id,
+        "PROFILE": args.profile,
+        "SCHEDULE_HASH": schedule_sha256,
         "OUTPUT_DIR": str(k6_dir),
         "PHASES_JSON": json.dumps(schedule),
     }
@@ -146,7 +209,7 @@ environment.update(
 try:
     k6_result = subprocess.run(
         [
-            "k6",
+            k6_executable,
             "run",
             "--quiet",
             "--out",
@@ -156,6 +219,9 @@ try:
         env=environment,
         check=False,
     ).returncode
+    if shared_counter and k6_result == 0:
+        # The last configured scenario ends at 89.99 s. Keep recording through t0+90.
+        time.sleep(0.05)
 finally:
     probe_stop.set()
     probe_thread.join(timeout=2)
@@ -163,6 +229,14 @@ finally:
     clean_shutdown = app.stop()
     (run_root / "listener-probes.json").write_text(
         json.dumps(probe_results, indent=2) + "\n", encoding="utf-8"
+    )
+
+metrics_path = k6_dir / "metrics.json"
+if metrics_path.exists():
+    write_generator_events(
+        metrics_path,
+        k6_dir / "generator-events.jsonl",
+        run_id,
     )
 
 summary_path = k6_dir / "k6-summary.json"

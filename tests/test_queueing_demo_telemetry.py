@@ -1,7 +1,9 @@
 import csv
 import json
 import threading
+import time
 import urllib.request
+from pathlib import Path
 from datetime import datetime, timezone
 
 import pytest
@@ -156,10 +158,65 @@ def test_drain_timeout_still_finalizes_valid_partial_artifacts(tmp_path):
         assert jobs_rows[0]["result"] == "unfinished"
         assert metadata["clean_shutdown"] is False
         assert metadata["unfinished_backlog"] > 0
+
+        release.set()
+        assert processed.wait(2)
+        deadline = time.monotonic() + 2
+        events = []
+        events_path = output_dir / "lifecycle-events.jsonl"
+        while time.monotonic() < deadline:
+            if events_path.exists():
+                with events_path.open(encoding="utf-8") as stream:
+                    events = [json.loads(line) for line in stream if line.strip()]
+                if any(event["event_type"] == "service_completed" for event in events):
+                    break
+            time.sleep(0.01)
+
+        assert any(event["event_type"] == "unfinished_at_shutdown" for event in events)
+        assert any(event["event_type"] == "service_completed" for event in events)
+        event_metadata = json.loads(
+            (output_dir / "events_metadata.json").read_text(encoding="utf-8")
+        )
+        assert event_metadata["writer_closed"] is True
+        assert event_metadata["dropped_events"] == 0
     finally:
         release.set()
         app.stop()
         assert processed.wait(2)
+
+
+def test_run_records_configured_event_buffer_capacity(tmp_path):
+    app = QueueingApp(
+        host="127.0.0.1",
+        port=0,
+        output_dir=tmp_path / "bounded-events",
+        run_id=JOB["run_id"],
+        event_buffer_capacity=2,
+    )
+    app.start()
+
+    try:
+        assert app.stop()
+        metadata = json.loads(
+            (tmp_path / "bounded-events" / "events_metadata.json").read_text(encoding="utf-8")
+        )
+        assert metadata["queue_capacity"] == 2
+        assert metadata["event_overflow"] is False
+        assert metadata["event_data_eligible"] is True
+        assert metadata["analysis_eligibility"] == {
+            "primary_queue_reconstruction": True,
+            "nrmse": True,
+        }
+        run_metadata = json.loads(
+            (tmp_path / "bounded-events" / "run_metadata.json").read_text(encoding="utf-8")
+        )
+        assert run_metadata["event_buffer_capacity"] == 2
+        assert run_metadata["event_data_eligible"] is True
+        assert run_metadata["event_recording"]["analysis_eligibility"] == metadata[
+            "analysis_eligibility"
+        ]
+    finally:
+        app.stop()
 
 
 def test_existing_run_directory_is_not_overwritten(tmp_path):
@@ -178,3 +235,43 @@ def test_existing_run_directory_is_not_overwritten(tmp_path):
         app.start()
 
     assert marker.read_text(encoding="utf-8") == "preserve"
+
+
+def test_event_writer_failure_is_recorded_in_event_metadata(tmp_path, monkeypatch):
+    processed = threading.Event()
+    output_dir = tmp_path / "writer-failure"
+    app = QueueingApp(
+        host="127.0.0.1",
+        port=0,
+        processor=lambda job: processed.set(),
+        output_dir=output_dir,
+        run_id=JOB["run_id"],
+    )
+    original_open = Path.open
+
+    def fail_event_stream(path, *args, **kwargs):
+        if path.name == "lifecycle-events.jsonl":
+            raise OSError("simulated event storage failure")
+        return original_open(path, *args, **kwargs)
+
+    monkeypatch.setattr(Path, "open", fail_event_stream)
+    app.start()
+    try:
+        request = urllib.request.Request(
+            f"{app.base_url}/jobs",
+            data=json.dumps(JOB).encode("utf-8"),
+            headers={"Content-Type": "application/json"},
+        )
+        with urllib.request.urlopen(request, timeout=2) as response:
+            assert response.status == 202
+        assert processed.wait(2)
+        app.stop()
+
+        event_metadata = json.loads(
+            (output_dir / "events_metadata.json").read_text(encoding="utf-8")
+        )
+
+        assert event_metadata["writer_error"]
+        assert event_metadata["dropped_events"] > 0
+    finally:
+        app.stop()

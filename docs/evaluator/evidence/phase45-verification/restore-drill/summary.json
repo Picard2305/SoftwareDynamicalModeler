@@ -1,0 +1,12 @@
+{
+  "backup": {
+    "backed_up": true,
+    "bytes": 356352
+  },
+  "restore": {
+    "restored": true,
+    "reconciled_deletions": 0,
+    "elapsed_ns": 28388400
+  },
+  "replayed_finals": 18
+}

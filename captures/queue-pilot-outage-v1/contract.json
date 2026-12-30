@@ -1,0 +1,50 @@
+{
+  "deadline_ms": 1000,
+  "lateness_ms": 5000,
+  "minimum_admissions": 20,
+  "minimum_coverage_percent": 100,
+  "scenarios": [
+    {
+      "collection_only": true,
+      "count": 24,
+      "deadline_ms": 3500,
+      "expected": {
+        "success": 24,
+        "verdict": "pass"
+      },
+      "interval_ms": 15,
+      "name": "collector_control",
+      "workers": 2
+    },
+    {
+      "collection_only": true,
+      "count": 24,
+      "deadline_ms": 3500,
+      "expected": {
+        "success": 24,
+        "verdict": "pass"
+      },
+      "interval_ms": 15,
+      "name": "collector_recovery",
+      "outage": "before_cutoff",
+      "workers": 2
+    },
+    {
+      "collection_only": true,
+      "count": 24,
+      "deadline_ms": 3500,
+      "expected": {
+        "success": 0,
+        "verdict": "insufficient_evidence"
+      },
+      "interval_ms": 15,
+      "name": "collector_post_cutoff",
+      "outage": "after_cutoff",
+      "workers": 2
+    }
+  ],
+  "success_percent": 95,
+  "version": 1,
+  "window_ms": 2000,
+  "workload": "queue_report"
+}

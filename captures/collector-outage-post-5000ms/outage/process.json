@@ -1,0 +1,19 @@
+{
+  "cutoff_snapshot_ns": 1798333832734031300,
+  "initial": {
+    "pid": 40588,
+    "ready_ns": 1798333821635554000
+  },
+  "restart": {
+    "restart_requested_ns": 1798333834790562600,
+    "restarted": {
+      "pid": 28168,
+      "ready_ns": 1798333835206260900
+    },
+    "stopped": {
+      "exit_code": 1,
+      "offline_ns": 1798333823667043100,
+      "requested_ns": 1798333823651312100
+    }
+  }
+}

@@ -4,10 +4,14 @@ SoftwareDynamicalModeler is a batch system-identification tool for learning inte
 
 The primary implementation is maintained in the `sdmodeler` Git submodule. This repository pins the submodule revision and contains examples, tests, and queueing research experiments. The local queueing demo under `experiments/queueing_demo` is a separate application; it is not an integration layer for `sdmodeler`.
 
+The companion telemetry evaluator runs versioned operational objectives and can import observations from a closed queue-demo run. See [Telemetry evaluator quick start](docs/evaluator/README.md) for installation, replay, and a synthetic queue-to-evaluator smoke run.
+
 ## Contents
 
 - [Installation and quick start](#installation-and-quick-start)
 - [Run the tests](#run-the-tests)
+- [Run the telemetry evaluator](docs/evaluator/README.md)
+- [Record and sync offline report evidence](docs/offline_report_client.md)
 - [Reproduce the queueing analysis](#reproduce-the-queueing-analysis)
 - [How the identification pipeline works](#how-the-identification-pipeline-works)
 - [Interpreting model output](#interpreting-model-output)
@@ -48,7 +52,7 @@ From the repository root:
 python -m pytest
 ```
 
-The GitHub Actions workflow also runs the queue-analysis reproduction and repository-hygiene tests on pushes and pull requests. It checks out the pinned submodule and installs the test dependencies from `requirements-test.txt`.
+The queue-analysis workflow runs reproduction and repository-hygiene tests. The evaluator workflow installs `requirements-evaluator.txt` alongside the test dependencies and runs evaluator checks on Windows and Linux with a separate pinned Windows Collector job. Both workflows run on pushes and pull requests.
 
 ## Reproduce the queueing analysis
 

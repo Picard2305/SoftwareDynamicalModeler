@@ -1,0 +1,109 @@
+{
+  "collector_version": "otelcol version 0.167.0",
+  "default_lateness_ms": 5000,
+  "event_counts": {
+    "client_result": 232,
+    "client_start": 240,
+    "server_result": 240,
+    "window": 6
+  },
+  "existing_captures_preserved": true,
+  "false_passes": 0,
+  "matches_previous_collector_and_direct_verdicts_and_coverage": true,
+  "preserved_capture_files": 274,
+  "previous_lateness_ms": 2000,
+  "replay": {
+    "matches_duplicated": true,
+    "matches_reversed": true,
+    "matches_saved": true
+  },
+  "scenarios": [
+    {
+      "caller_p95_ms": 6.516,
+      "coverage_percent": 100.0,
+      "eligible": 24,
+      "errors": 0,
+      "last_receipt_before_cutoff_ns": 4861894400,
+      "late_server_success_count": 0,
+      "missing_ids": [],
+      "scenario": "baseline",
+      "success": 24,
+      "timeouts": 0,
+      "verdict": "pass"
+    },
+    {
+      "caller_p95_ms": 7.108,
+      "coverage_percent": 100.0,
+      "eligible": 120,
+      "errors": 0,
+      "last_receipt_before_cutoff_ns": 4922626000,
+      "late_server_success_count": 0,
+      "missing_ids": [],
+      "scenario": "higher_rate",
+      "success": 120,
+      "timeouts": 0,
+      "verdict": "pass"
+    },
+    {
+      "caller_p95_ms": 432.43,
+      "coverage_percent": 100.0,
+      "eligible": 24,
+      "errors": 0,
+      "last_receipt_before_cutoff_ns": 4621276300,
+      "late_server_success_count": 0,
+      "missing_ids": [],
+      "scenario": "slow_dependency",
+      "success": 24,
+      "timeouts": 0,
+      "verdict": "fail"
+    },
+    {
+      "caller_p95_ms": 5.819,
+      "coverage_percent": 100.0,
+      "eligible": 24,
+      "errors": 8,
+      "last_receipt_before_cutoff_ns": 4971103600,
+      "late_server_success_count": 0,
+      "missing_ids": [],
+      "scenario": "api_error_burst",
+      "success": 16,
+      "timeouts": 0,
+      "verdict": "fail"
+    },
+    {
+      "caller_p95_ms": 165.792,
+      "coverage_percent": 100.0,
+      "eligible": 24,
+      "errors": 0,
+      "last_receipt_before_cutoff_ns": 4626941900,
+      "late_server_success_count": 24,
+      "missing_ids": [],
+      "scenario": "client_timeouts",
+      "success": 0,
+      "timeouts": 24,
+      "verdict": "fail"
+    },
+    {
+      "caller_p95_ms": 8.283,
+      "coverage_percent": 66.667,
+      "eligible": 24,
+      "errors": 0,
+      "last_receipt_before_cutoff_ns": 4971566700,
+      "late_server_success_count": 0,
+      "missing_ids": [
+        "telemetry_interruption-0008",
+        "telemetry_interruption-0009",
+        "telemetry_interruption-0010",
+        "telemetry_interruption-0011",
+        "telemetry_interruption-0012",
+        "telemetry_interruption-0013",
+        "telemetry_interruption-0014",
+        "telemetry_interruption-0015"
+      ],
+      "scenario": "telemetry_interruption",
+      "success": 16,
+      "timeouts": 0,
+      "verdict": "insufficient_evidence"
+    }
+  ]
+}

@@ -1,0 +1,1822 @@
+[
+  {
+    "accepted": {
+      "collector_control-0000": 1798336053690147900,
+      "collector_control-0001": 1798336053702337500,
+      "collector_control-0002": 1798336053717767000,
+      "collector_control-0003": 1798336053732345500,
+      "collector_control-0004": 1798336053747572000,
+      "collector_control-0005": 1798336053762295300,
+      "collector_control-0006": 1798336053777767900,
+      "collector_control-0007": 1798336053792543300,
+      "collector_control-0008": 1798336053807923100,
+      "collector_control-0009": 1798336053822562300,
+      "collector_control-0010": 1798336053838211800,
+      "collector_control-0011": 1798336053852352500,
+      "collector_control-0012": 1798336053867464400,
+      "collector_control-0013": 1798336053882485800,
+      "collector_control-0014": 1798336053897945500,
+      "collector_control-0015": 1798336053912488500,
+      "collector_control-0016": 1798336053927906100,
+      "collector_control-0017": 1798336053942463300,
+      "collector_control-0018": 1798336053957614300,
+      "collector_control-0019": 1798336053972379700,
+      "collector_control-0020": 1798336053987830700,
+      "collector_control-0021": 1798336054002856800,
+      "collector_control-0022": 1798336054017476800,
+      "collector_control-0023": 1798336054032531900
+    },
+    "as_of_unix_ns": 1798336062532531900,
+    "coverage_percent": 100.0,
+    "cutoff_unix_ns": 1798336062532531900,
+    "deadline_ms": 3500,
+    "diagnostics": [
+      {
+        "backlog": 1,
+        "consumer_lag_ns": 3160800,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336053693308700,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 3160800,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 5,
+        "consumer_lag_ns": 58396000,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336053748543900,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 58396000,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 9,
+        "consumer_lag_ns": 118879000,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336053809026900,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 118879000,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 13,
+        "consumer_lag_ns": 178525100,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336053868673000,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 178525100,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 17,
+        "consumer_lag_ns": 239146800,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336053929294700,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 239146800,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 21,
+        "consumer_lag_ns": 299129400,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336053989277300,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 299129400,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 24,
+        "consumer_lag_ns": 343759400,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336054033907300,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 343759400,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 24,
+        "consumer_lag_ns": 2070593000,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336055760740900,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 2070593000,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336055790802500,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2116980800,
+        "event_ns": 1798336055807128700,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_control-0000",
+        "processing_ns": 14744700,
+        "queue_wait_ns": 2100654600,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336055802341500,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2115696100,
+        "event_ns": 1798336055818033600,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_control-0001",
+        "processing_ns": 13712000,
+        "queue_wait_ns": 2100004000,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336055807266700,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2106650100,
+        "event_ns": 1798336055824417100,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_control-0002",
+        "processing_ns": 16179600,
+        "queue_wait_ns": 2089499700,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336055818154700,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2098090400,
+        "event_ns": 1798336055830435900,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_control-0003",
+        "processing_ns": 11407900,
+        "queue_wait_ns": 2085809200,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336055824504600,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2090428500,
+        "event_ns": 1798336055838000500,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_control-0004",
+        "processing_ns": 12924500,
+        "queue_wait_ns": 2076932600,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336055830515500,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2082901600,
+        "event_ns": 1798336055845196900,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_control-0005",
+        "processing_ns": 14201900,
+        "queue_wait_ns": 2068220200,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336055838193200,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2075985500,
+        "event_ns": 1798336055853753400,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_control-0006",
+        "processing_ns": 14507300,
+        "queue_wait_ns": 2060425300,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336055845298900,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2068163900,
+        "event_ns": 1798336055860707200,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_control-0007",
+        "processing_ns": 14808200,
+        "queue_wait_ns": 2052755600,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 16,
+        "consumer_lag_ns": 2025671800,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336055863883600,
+        "in_flight": 2,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 2055960500,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336055853907200,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2060325300,
+        "event_ns": 1798336055868248400,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_control-0008",
+        "processing_ns": 13137700,
+        "queue_wait_ns": 2045984100,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336055860887600,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2056640200,
+        "event_ns": 1798336055879202500,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_control-0009",
+        "processing_ns": 17834700,
+        "queue_wait_ns": 2038325300,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336055868347200,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2046090700,
+        "event_ns": 1798336055884302500,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_control-0010",
+        "processing_ns": 15115600,
+        "queue_wait_ns": 2030135400,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336055879306300,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2043355500,
+        "event_ns": 1798336055895708000,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_control-0011",
+        "processing_ns": 15794600,
+        "queue_wait_ns": 2026953800,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336055884390800,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2038220400,
+        "event_ns": 1798336055905684800,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_control-0012",
+        "processing_ns": 20757000,
+        "queue_wait_ns": 2016926400,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336055895844300,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2029674200,
+        "event_ns": 1798336055912160000,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_control-0013",
+        "processing_ns": 15670000,
+        "queue_wait_ns": 2013358500,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336055905871300,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2020782100,
+        "event_ns": 1798336055918727600,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_control-0014",
+        "processing_ns": 11675800,
+        "queue_wait_ns": 2007925800,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336055912262500,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2012695300,
+        "event_ns": 1798336055925183800,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_control-0015",
+        "processing_ns": 12293300,
+        "queue_wait_ns": 1999774000,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336055918874100,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2004323300,
+        "event_ns": 1798336055932229400,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_control-0016",
+        "processing_ns": 12532000,
+        "queue_wait_ns": 1990968000,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336055925271400,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2000544100,
+        "event_ns": 1798336055943007400,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_control-0017",
+        "processing_ns": 17128300,
+        "queue_wait_ns": 1982808100,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336055932321400,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 1994867700,
+        "event_ns": 1798336055952482000,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_control-0018",
+        "processing_ns": 19546800,
+        "queue_wait_ns": 1974707100,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336055943143000,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 1987086800,
+        "event_ns": 1798336055959466500,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_control-0019",
+        "processing_ns": 15607500,
+        "queue_wait_ns": 1970763300,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 4,
+        "consumer_lag_ns": 1948977300,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336055966454100,
+        "in_flight": 2,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 1978623400,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336055952704100,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 1980486800,
+        "event_ns": 1798336055968317500,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_control-0020",
+        "processing_ns": 14482400,
+        "queue_wait_ns": 1964873400,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336055959586500,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 1973045500,
+        "event_ns": 1798336055975902300,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_control-0021",
+        "processing_ns": 15742700,
+        "queue_wait_ns": 1956729700,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336055968537200,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 1964539200,
+        "event_ns": 1798336055982016000,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_control-0022",
+        "processing_ns": 12575700,
+        "queue_wait_ns": 1951060400,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336055976005200,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 1955095800,
+        "event_ns": 1798336055987627700,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_control-0023",
+        "processing_ns": 11008400,
+        "queue_wait_ns": 1943473300,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 0,
+        "consumer_lag_ns": 0,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336056069440000,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 0,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 0,
+        "consumer_lag_ns": 0,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336056172606500,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 0,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 0,
+        "consumer_lag_ns": 0,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336056274968300,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 0,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 0,
+        "consumer_lag_ns": 0,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336056377807900,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 0,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 0,
+        "consumer_lag_ns": 0,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336056480042700,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 0,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 0,
+        "consumer_lag_ns": 0,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336056583169900,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 0,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 0,
+        "consumer_lag_ns": 0,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336056686060900,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 0,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 0,
+        "consumer_lag_ns": 0,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336056788657100,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 0,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 0,
+        "consumer_lag_ns": 0,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336056891128200,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 0,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 0,
+        "consumer_lag_ns": 0,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336056994553500,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 0,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 0,
+        "consumer_lag_ns": 0,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336057097130000,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 0,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 0,
+        "consumer_lag_ns": 0,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336057200017300,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 0,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 0,
+        "consumer_lag_ns": 0,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336057302809300,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 0,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 0,
+        "consumer_lag_ns": 0,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336057405149600,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 0,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 0,
+        "consumer_lag_ns": 0,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336057507535400,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 0,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 0,
+        "consumer_lag_ns": 0,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336057535607700,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 0,
+        "scenario": "collector_control",
+        "workload": "queue_report"
+      }
+    ],
+    "eligible": 24,
+    "evaluator_version": 1,
+    "evidence_source": "otlp.jsonl",
+    "expected_eligible": 24,
+    "finality": "final",
+    "late": 0,
+    "missing": 0,
+    "objective_percent": 95,
+    "outcomes": {
+      "collector_control-0000": "success",
+      "collector_control-0001": "success",
+      "collector_control-0002": "success",
+      "collector_control-0003": "success",
+      "collector_control-0004": "success",
+      "collector_control-0005": "success",
+      "collector_control-0006": "success",
+      "collector_control-0007": "success",
+      "collector_control-0008": "success",
+      "collector_control-0009": "success",
+      "collector_control-0010": "success",
+      "collector_control-0011": "success",
+      "collector_control-0012": "success",
+      "collector_control-0013": "success",
+      "collector_control-0014": "success",
+      "collector_control-0015": "success",
+      "collector_control-0016": "success",
+      "collector_control-0017": "success",
+      "collector_control-0018": "success",
+      "collector_control-0019": "success",
+      "collector_control-0020": "success",
+      "collector_control-0021": "success",
+      "collector_control-0022": "success",
+      "collector_control-0023": "success"
+    },
+    "quality": [],
+    "rule": "queue_deadline",
+    "rule_version": 1,
+    "run_id": "queue_deadline/queue_report/collector_control/1798336053687036600/1798336055687036600",
+    "scenario": "collector_control",
+    "success": 24,
+    "terminal_evidence": {
+      "collector_control-0000": [
+        {
+          "event_ns": 1798336055805357500,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_control-0001": [
+        {
+          "event_ns": 1798336055816146400,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_control-0002": [
+        {
+          "event_ns": 1798336055822899800,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_control-0003": [
+        {
+          "event_ns": 1798336055829028000,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_control-0004": [
+        {
+          "event_ns": 1798336055835850000,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_control-0005": [
+        {
+          "event_ns": 1798336055843416000,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_control-0006": [
+        {
+          "event_ns": 1798336055851542900,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_control-0007": [
+        {
+          "event_ns": 1798336055859406500,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_control-0008": [
+        {
+          "event_ns": 1798336055866546100,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_control-0009": [
+        {
+          "event_ns": 1798336055877769500,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_control-0010": [
+        {
+          "event_ns": 1798336055882933500,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_control-0011": [
+        {
+          "event_ns": 1798336055894437000,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_control-0012": [
+        {
+          "event_ns": 1798336055903568000,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_control-0013": [
+        {
+          "event_ns": 1798336055910727200,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_control-0014": [
+        {
+          "event_ns": 1798336055917242600,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_control-0015": [
+        {
+          "event_ns": 1798336055923679700,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_control-0016": [
+        {
+          "event_ns": 1798336055930638900,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_control-0017": [
+        {
+          "event_ns": 1798336055941214200,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_control-0018": [
+        {
+          "event_ns": 1798336055950785700,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_control-0019": [
+        {
+          "event_ns": 1798336055957777300,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_control-0020": [
+        {
+          "event_ns": 1798336055966883800,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_control-0021": [
+        {
+          "event_ns": 1798336055974181300,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_control-0022": [
+        {
+          "event_ns": 1798336055980464900,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_control-0023": [
+        {
+          "event_ns": 1798336055985192000,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ]
+    },
+    "terminal_failure": 0,
+    "timely_percent": 100.0,
+    "verdict": "pass",
+    "window_end_unix_ns": 1798336055687036600,
+    "window_start_unix_ns": 1798336053687036600,
+    "workload": "queue_report"
+  },
+  {
+    "accepted": {
+      "collector_recovery-0000": 1798336057599979100,
+      "collector_recovery-0001": 1798336057614401200,
+      "collector_recovery-0002": 1798336057629387200,
+      "collector_recovery-0003": 1798336057644200600,
+      "collector_recovery-0004": 1798336057659514700,
+      "collector_recovery-0005": 1798336057674290100,
+      "collector_recovery-0006": 1798336057689103500,
+      "collector_recovery-0007": 1798336057704291100,
+      "collector_recovery-0008": 1798336057719095200,
+      "collector_recovery-0009": 1798336057735043900,
+      "collector_recovery-0010": 1798336057749172000,
+      "collector_recovery-0011": 1798336057763901000,
+      "collector_recovery-0012": 1798336057778813900,
+      "collector_recovery-0013": 1798336057793878400,
+      "collector_recovery-0014": 1798336057809299900,
+      "collector_recovery-0015": 1798336057824039300,
+      "collector_recovery-0016": 1798336057838827200,
+      "collector_recovery-0017": 1798336057854485900,
+      "collector_recovery-0018": 1798336057868827300,
+      "collector_recovery-0019": 1798336057884556100,
+      "collector_recovery-0020": 1798336057899299100,
+      "collector_recovery-0021": 1798336057914065500,
+      "collector_recovery-0022": 1798336057928970300,
+      "collector_recovery-0023": 1798336057944182100
+    },
+    "as_of_unix_ns": 1798336066444182100,
+    "coverage_percent": 100.0,
+    "cutoff_unix_ns": 1798336066444182100,
+    "deadline_ms": 3500,
+    "diagnostics": [
+      {
+        "backlog": 1,
+        "consumer_lag_ns": 3334500,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336057603313600,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 3334500,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 5,
+        "consumer_lag_ns": 60810700,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336057660789800,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 60810700,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 9,
+        "consumer_lag_ns": 120534100,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336057720513200,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 120534100,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 13,
+        "consumer_lag_ns": 180113400,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336057780092500,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 180113400,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 17,
+        "consumer_lag_ns": 240041600,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336057840020700,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 240041600,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 21,
+        "consumer_lag_ns": 300464900,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336057900444000,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 300464900,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 24,
+        "consumer_lag_ns": 345306200,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336057945285300,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 345306200,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 24,
+        "consumer_lag_ns": 2134456500,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336059734435600,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 2134456500,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336059776610100,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2191303000,
+        "event_ns": 1798336059791282100,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_recovery-0000",
+        "processing_ns": 13548200,
+        "queue_wait_ns": 2176631000,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336059782745600,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2189938400,
+        "event_ns": 1798336059804339600,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_recovery-0001",
+        "processing_ns": 20370300,
+        "queue_wait_ns": 2168344400,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336059791433800,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2180394600,
+        "event_ns": 1798336059809781800,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_recovery-0002",
+        "processing_ns": 17491900,
+        "queue_wait_ns": 2162046600,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336059804447000,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2173193000,
+        "event_ns": 1798336059817393600,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_recovery-0003",
+        "processing_ns": 12376000,
+        "queue_wait_ns": 2160246400,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336059809887200,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2169920900,
+        "event_ns": 1798336059829435600,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_recovery-0004",
+        "processing_ns": 18907300,
+        "queue_wait_ns": 2150372500,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 19,
+        "consumer_lag_ns": 2132629600,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336059836920700,
+        "in_flight": 2,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 2162630600,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336059817511300,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2163702700,
+        "event_ns": 1798336059837992800,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_recovery-0005",
+        "processing_ns": 19578500,
+        "queue_wait_ns": 2143221200,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336059829574400,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2159710000,
+        "event_ns": 1798336059848813500,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_recovery-0006",
+        "processing_ns": 18541400,
+        "queue_wait_ns": 2140470900,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336059838127400,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2151414900,
+        "event_ns": 1798336059855706000,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_recovery-0007",
+        "processing_ns": 16953800,
+        "queue_wait_ns": 2133836300,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336059849124500,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2146157200,
+        "event_ns": 1798336059865252400,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_recovery-0008",
+        "processing_ns": 14929800,
+        "queue_wait_ns": 2130029300,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336059855894700,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2139168500,
+        "event_ns": 1798336059874212400,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_recovery-0009",
+        "processing_ns": 17770100,
+        "queue_wait_ns": 2120850800,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336059865378500,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2131047100,
+        "event_ns": 1798336059880219100,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_recovery-0010",
+        "processing_ns": 13822800,
+        "queue_wait_ns": 2116206500,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336059874310500,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2122549500,
+        "event_ns": 1798336059886450500,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_recovery-0011",
+        "processing_ns": 11515500,
+        "queue_wait_ns": 2110409500,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336059880334100,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2113292900,
+        "event_ns": 1798336059892106800,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_recovery-0012",
+        "processing_ns": 11043900,
+        "queue_wait_ns": 2101520200,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336059886535400,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2105503700,
+        "event_ns": 1798336059899382100,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_recovery-0013",
+        "processing_ns": 12249600,
+        "queue_wait_ns": 2092657000,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336059892214100,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2100020000,
+        "event_ns": 1798336059909319900,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_recovery-0014",
+        "processing_ns": 16455800,
+        "queue_wait_ns": 2082914200,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336059899613500,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2090606600,
+        "event_ns": 1798336059914645900,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_recovery-0015",
+        "processing_ns": 14246100,
+        "queue_wait_ns": 2075574200,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336059909471000,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2082986800,
+        "event_ns": 1798336059921814000,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_recovery-0016",
+        "processing_ns": 11484900,
+        "queue_wait_ns": 2070643800,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336059914762200,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2073369200,
+        "event_ns": 1798336059927855100,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_recovery-0017",
+        "processing_ns": 12317400,
+        "queue_wait_ns": 2060276300,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336059921976800,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2066518300,
+        "event_ns": 1798336059935345600,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_recovery-0018",
+        "processing_ns": 12890100,
+        "queue_wait_ns": 2053149500,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 5,
+        "consumer_lag_ns": 2025256300,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336059939321800,
+        "in_flight": 2,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 2054765700,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336059928023200,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2060137700,
+        "event_ns": 1798336059944693800,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_recovery-0019",
+        "processing_ns": 16063200,
+        "queue_wait_ns": 2043467100,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336059935636200,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2049666000,
+        "event_ns": 1798336059948965100,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_recovery-0020",
+        "processing_ns": 12288200,
+        "queue_wait_ns": 2036337100,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336059944831000,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2044144300,
+        "event_ns": 1798336059958209800,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_recovery-0021",
+        "processing_ns": 12674700,
+        "queue_wait_ns": 2030765500,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336059949146200,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2035851700,
+        "event_ns": 1798336059964822000,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_recovery-0022",
+        "processing_ns": 14592100,
+        "queue_wait_ns": 2020175900,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "attempt": 1,
+        "claimed_ns": 1798336059958297600,
+        "diagnostic": "report_committed",
+        "end_to_end_ns": 2030511700,
+        "event_ns": 1798336059974693800,
+        "kind": "queue_diagnostic",
+        "operation_id": "collector_recovery-0023",
+        "processing_ns": 15882200,
+        "queue_wait_ns": 2014115500,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 0,
+        "consumer_lag_ns": 0,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336060042045500,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 0,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 0,
+        "consumer_lag_ns": 0,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336060145687800,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 0,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 0,
+        "consumer_lag_ns": 0,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336060248105100,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 0,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 0,
+        "consumer_lag_ns": 0,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336060350513600,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 0,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 0,
+        "consumer_lag_ns": 0,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336060452974200,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 0,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 0,
+        "consumer_lag_ns": 0,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336060555630500,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 0,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 0,
+        "consumer_lag_ns": 0,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336060658260400,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 0,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 0,
+        "consumer_lag_ns": 0,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336060761244300,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 0,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 0,
+        "consumer_lag_ns": 0,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336060864639700,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 0,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 0,
+        "consumer_lag_ns": 0,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336060966394800,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 0,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 0,
+        "consumer_lag_ns": 0,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336061068609800,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 0,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 0,
+        "consumer_lag_ns": 0,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336061170895100,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 0,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 0,
+        "consumer_lag_ns": 0,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336061273732200,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 0,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 0,
+        "consumer_lag_ns": 0,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336061376560400,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 0,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 0,
+        "consumer_lag_ns": 0,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336061454118000,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 0,
+        "scenario": "collector_recovery",
+        "workload": "queue_report"
+      }
+    ],
+    "eligible": 24,
+    "evaluator_version": 1,
+    "evidence_source": "otlp.jsonl",
+    "expected_eligible": 24,
+    "finality": "final",
+    "late": 0,
+    "missing": 0,
+    "objective_percent": 95,
+    "outcomes": {
+      "collector_recovery-0000": "success",
+      "collector_recovery-0001": "success",
+      "collector_recovery-0002": "success",
+      "collector_recovery-0003": "success",
+      "collector_recovery-0004": "success",
+      "collector_recovery-0005": "success",
+      "collector_recovery-0006": "success",
+      "collector_recovery-0007": "success",
+      "collector_recovery-0008": "success",
+      "collector_recovery-0009": "success",
+      "collector_recovery-0010": "success",
+      "collector_recovery-0011": "success",
+      "collector_recovery-0012": "success",
+      "collector_recovery-0013": "success",
+      "collector_recovery-0014": "success",
+      "collector_recovery-0015": "success",
+      "collector_recovery-0016": "success",
+      "collector_recovery-0017": "success",
+      "collector_recovery-0018": "success",
+      "collector_recovery-0019": "success",
+      "collector_recovery-0020": "success",
+      "collector_recovery-0021": "success",
+      "collector_recovery-0022": "success",
+      "collector_recovery-0023": "success"
+    },
+    "quality": [],
+    "rule": "queue_deadline",
+    "rule_version": 1,
+    "run_id": "queue_deadline/queue_report/collector_recovery/1798336057598565700/1798336059598565700",
+    "scenario": "collector_recovery",
+    "success": 24,
+    "terminal_evidence": {
+      "collector_recovery-0000": [
+        {
+          "event_ns": 1798336059789200000,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_recovery-0001": [
+        {
+          "event_ns": 1798336059802540400,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_recovery-0002": [
+        {
+          "event_ns": 1798336059808168100,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_recovery-0003": [
+        {
+          "event_ns": 1798336059815105400,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_recovery-0004": [
+        {
+          "event_ns": 1798336059827344700,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_recovery-0005": [
+        {
+          "event_ns": 1798336059835742100,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_recovery-0006": [
+        {
+          "event_ns": 1798336059846771600,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_recovery-0007": [
+        {
+          "event_ns": 1798336059854247700,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_recovery-0008": [
+        {
+          "event_ns": 1798336059862788000,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_recovery-0009": [
+        {
+          "event_ns": 1798336059872672400,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_recovery-0010": [
+        {
+          "event_ns": 1798336059878482800,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_recovery-0011": [
+        {
+          "event_ns": 1798336059884886400,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_recovery-0012": [
+        {
+          "event_ns": 1798336059890582100,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_recovery-0013": [
+        {
+          "event_ns": 1798336059897614500,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_recovery-0014": [
+        {
+          "event_ns": 1798336059907202200,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_recovery-0015": [
+        {
+          "event_ns": 1798336059912506400,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_recovery-0016": [
+        {
+          "event_ns": 1798336059920597600,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_recovery-0017": [
+        {
+          "event_ns": 1798336059926382100,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_recovery-0018": [
+        {
+          "event_ns": 1798336059932880400,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_recovery-0019": [
+        {
+          "event_ns": 1798336059942725000,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_recovery-0020": [
+        {
+          "event_ns": 1798336059947178600,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_recovery-0021": [
+        {
+          "event_ns": 1798336059956741400,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_recovery-0022": [
+        {
+          "event_ns": 1798336059963200400,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ],
+      "collector_recovery-0023": [
+        {
+          "event_ns": 1798336059972276900,
+          "outcome": "success",
+          "sequence": 1
+        }
+      ]
+    },
+    "terminal_failure": 0,
+    "timely_percent": 100.0,
+    "verdict": "pass",
+    "window_end_unix_ns": 1798336059598565700,
+    "window_start_unix_ns": 1798336057598565700,
+    "workload": "queue_report"
+  },
+  {
+    "accepted": {
+      "collector_post_cutoff-0000": 1798336062923318800,
+      "collector_post_cutoff-0001": 1798336062936582700,
+      "collector_post_cutoff-0002": 1798336062951647600,
+      "collector_post_cutoff-0003": 1798336062966826500,
+      "collector_post_cutoff-0004": 1798336062981446000,
+      "collector_post_cutoff-0005": 1798336062996682400,
+      "collector_post_cutoff-0006": 1798336063011763100,
+      "collector_post_cutoff-0007": 1798336063026622300,
+      "collector_post_cutoff-0008": 1798336063041698100,
+      "collector_post_cutoff-0009": 1798336063056924700,
+      "collector_post_cutoff-0010": 1798336063071688600,
+      "collector_post_cutoff-0011": 1798336063086605600,
+      "collector_post_cutoff-0012": 1798336063101719300,
+      "collector_post_cutoff-0013": 1798336063116972600,
+      "collector_post_cutoff-0014": 1798336063131437200,
+      "collector_post_cutoff-0015": 1798336063146813300,
+      "collector_post_cutoff-0016": 1798336063161651200,
+      "collector_post_cutoff-0017": 1798336063176830800,
+      "collector_post_cutoff-0018": 1798336063192005800,
+      "collector_post_cutoff-0019": 1798336063206797500,
+      "collector_post_cutoff-0020": 1798336063221356400,
+      "collector_post_cutoff-0021": 1798336063236525400,
+      "collector_post_cutoff-0022": 1798336063251573300,
+      "collector_post_cutoff-0023": 1798336063266894200
+    },
+    "as_of_unix_ns": 1798336071766894200,
+    "coverage_percent": 0.0,
+    "cutoff_unix_ns": 1798336071766894200,
+    "deadline_ms": 3500,
+    "diagnostics": [
+      {
+        "backlog": 1,
+        "consumer_lag_ns": 2735700,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336062926054500,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 2735700,
+        "scenario": "collector_post_cutoff",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 5,
+        "consumer_lag_ns": 59191500,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336062982510300,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 59191500,
+        "scenario": "collector_post_cutoff",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 9,
+        "consumer_lag_ns": 119117500,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336063042436300,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 119117500,
+        "scenario": "collector_post_cutoff",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 13,
+        "consumer_lag_ns": 179401600,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336063102720400,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 179401600,
+        "scenario": "collector_post_cutoff",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 17,
+        "consumer_lag_ns": 239517800,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336063162836600,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 239517800,
+        "scenario": "collector_post_cutoff",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 21,
+        "consumer_lag_ns": 298972300,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336063222291100,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 298972300,
+        "scenario": "collector_post_cutoff",
+        "workload": "queue_report"
+      },
+      {
+        "backlog": 24,
+        "consumer_lag_ns": 344806100,
+        "diagnostic": "queue_state",
+        "event_ns": 1798336063268124900,
+        "in_flight": 0,
+        "kind": "queue_diagnostic",
+        "message_age_ns": 344806100,
+        "scenario": "collector_post_cutoff",
+        "workload": "queue_report"
+      }
+    ],
+    "eligible": 24,
+    "evaluator_version": 1,
+    "evidence_source": "otlp.jsonl",
+    "expected_eligible": 24,
+    "finality": "final",
+    "late": 0,
+    "missing": 0,
+    "objective_percent": 95,
+    "outcomes": {},
+    "quality": [
+      "missing or invalid outcome checkpoint"
+    ],
+    "rule": "queue_deadline",
+    "rule_version": 1,
+    "run_id": "queue_deadline/queue_report/collector_post_cutoff/1798336062921136100/1798336064921136100",
+    "scenario": "collector_post_cutoff",
+    "success": 0,
+    "terminal_evidence": {},
+    "terminal_failure": 0,
+    "timely_percent": 0.0,
+    "verdict": "insufficient_evidence",
+    "window_end_unix_ns": 1798336064921136100,
+    "window_start_unix_ns": 1798336062921136100,
+    "workload": "queue_report"
+  }
+]

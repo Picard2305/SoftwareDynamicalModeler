@@ -1,0 +1,16 @@
+{
+  "deadline_ms": 1000,
+  "lateness_ms": 5000,
+  "minimum_admissions": 20,
+  "minimum_coverage_percent": 100,
+  "p95_ms": 250,
+  "scenarios": [
+    {
+      "count": 24,
+      "name": "collector_outage"
+    }
+  ],
+  "success_percent": 95,
+  "version": 1,
+  "window_ms": 6000
+}

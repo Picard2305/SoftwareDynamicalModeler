@@ -1,0 +1,23 @@
+{
+  "workload": "queue_report",
+  "version": 1,
+  "window_ms": 2000,
+  "deadline_ms": 1000,
+  "lateness_ms": 5000,
+  "minimum_admissions": 20,
+  "minimum_coverage_percent": 100,
+  "success_percent": 95,
+  "scenarios": [
+    {"name": "healthy", "count": 24, "workers": 2, "interval_ms": 65, "expected": {"verdict": "pass", "success": 24}},
+    {"name": "higher_rate_one", "count": 120, "workers": 1, "interval_ms": 12, "deadline_ms": 2500, "expected": {"verdict": "pass", "success": 120}},
+    {"name": "higher_rate_four", "count": 120, "workers": 4, "interval_ms": 12, "deadline_ms": 2500, "expected": {"verdict": "pass", "success": 120}},
+    {"name": "slowdown_retry", "count": 24, "workers": 2, "interval_ms": 65, "fault": "slowdown", "fault_from": 16, "expected": {"verdict": "fail", "success": 16, "late": 8}},
+    {"name": "crash_redelivery", "count": 24, "workers": 2, "interval_ms": 65, "fault": "crash", "expected": {"verdict": "pass", "success": 24}},
+    {"name": "redrive", "count": 24, "workers": 2, "interval_ms": 65, "fault": "redrive", "fault_from": 16, "expected": {"verdict": "fail", "success": 16, "late": 8}},
+    {"name": "confirmed_pending", "count": 24, "workers": 2, "interval_ms": 65, "fault": "pending", "fault_from": 16, "expected": {"verdict": "fail", "success": 16, "missing": 8}},
+    {"name": "lost_outcomes", "count": 24, "workers": 2, "interval_ms": 65, "fault": "loss", "fault_from": 16, "expected": {"verdict": "insufficient_evidence", "success": 16}},
+    {"name": "collector_control", "count": 24, "workers": 2, "interval_ms": 15, "deadline_ms": 3500, "collection_only": true, "expected": {"verdict": "pass", "success": 24}},
+    {"name": "collector_recovery", "count": 24, "workers": 2, "interval_ms": 15, "deadline_ms": 3500, "collection_only": true, "outage": "before_cutoff", "expected": {"verdict": "pass", "success": 24}},
+    {"name": "collector_post_cutoff", "count": 24, "workers": 2, "interval_ms": 15, "deadline_ms": 3500, "collection_only": true, "outage": "after_cutoff", "expected": {"verdict": "insufficient_evidence", "success": 0}}
+  ]
+}

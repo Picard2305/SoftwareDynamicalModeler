@@ -1,0 +1,10 @@
+[
+  {
+    "eligible": null,
+    "quality": [
+      "missing or conflicting window"
+    ],
+    "scenario": "collector_outage",
+    "verdict": "insufficient_evidence"
+  }
+]

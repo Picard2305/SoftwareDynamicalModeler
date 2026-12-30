@@ -1,0 +1,74 @@
+{
+  "collector_version": "otelcol version 0.167.0",
+  "control": {
+    "captured_successes": 24,
+    "coverage_percent": 100.0,
+    "eligible": 24,
+    "evaluation_cutoff_unix_ns": 1798332526629712500,
+    "expired_ids": [],
+    "independently_verified_successes": 24,
+    "last_caller_receipt_unix_ns": 1798332524430188100,
+    "transport_failures": 0,
+    "verdict": "pass"
+  },
+  "other_retention_ms": 5000,
+  "outage": {
+    "captured_successes": 24,
+    "collector_pid_after": 34048,
+    "collector_pid_before": 29144,
+    "completed_after_ready_ids": [
+      "collector_outage-0018",
+      "collector_outage-0019",
+      "collector_outage-0020",
+      "collector_outage-0021",
+      "collector_outage-0022",
+      "collector_outage-0023"
+    ],
+    "completed_during_restart_ids": [
+      "collector_outage-0017"
+    ],
+    "completed_while_offline_ids": [
+      "collector_outage-0008",
+      "collector_outage-0009",
+      "collector_outage-0010",
+      "collector_outage-0011",
+      "collector_outage-0012",
+      "collector_outage-0013",
+      "collector_outage-0014",
+      "collector_outage-0015",
+      "collector_outage-0016"
+    ],
+    "confirmed_offline_ms": 2118.115,
+    "coverage_percent": 100.0,
+    "delivered_before_outage_ids": [
+      "collector_outage-0000",
+      "collector_outage-0001",
+      "collector_outage-0002",
+      "collector_outage-0003",
+      "collector_outage-0004",
+      "collector_outage-0005",
+      "collector_outage-0006",
+      "collector_outage-0007"
+    ],
+    "eligible": 24,
+    "evaluation_cutoff_unix_ns": 1798332533337079200,
+    "expired_ids": [],
+    "independently_verified_successes": 24,
+    "last_caller_receipt_unix_ns": 1798332531180505500,
+    "recovered_after_restart_ids": [
+      "collector_outage-0008",
+      "collector_outage-0009",
+      "collector_outage-0010",
+      "collector_outage-0011",
+      "collector_outage-0012",
+      "collector_outage-0013",
+      "collector_outage-0014",
+      "collector_outage-0015",
+      "collector_outage-0016"
+    ],
+    "restart_to_ready_ms": 385.703,
+    "transport_failures": 12,
+    "verdict": "pass"
+  },
+  "outcome_retention_ms": 5000
+}

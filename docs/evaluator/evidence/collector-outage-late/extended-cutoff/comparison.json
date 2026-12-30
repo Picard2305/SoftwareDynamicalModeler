@@ -1,0 +1,52 @@
+{
+  "extended": {
+    "caller_outcomes_admitted": 24,
+    "caller_p95_ms": 7.523,
+    "coverage_percent": 100.0,
+    "cutoff_unix_ns": 1798332814816434400,
+    "lateness_allowance_ms": 5000,
+    "latest_receipt_before_cutoff_ms": 1085.022,
+    "newly_admitted_caller_ids": [
+      "collector_outage-0008",
+      "collector_outage-0009",
+      "collector_outage-0010",
+      "collector_outage-0011",
+      "collector_outage-0012",
+      "collector_outage-0013",
+      "collector_outage-0014",
+      "collector_outage-0015",
+      "collector_outage-0016",
+      "collector_outage-0017",
+      "collector_outage-0018",
+      "collector_outage-0019",
+      "collector_outage-0020",
+      "collector_outage-0021",
+      "collector_outage-0022",
+      "collector_outage-0023"
+    ],
+    "replay": {
+      "matches_duplicated": true,
+      "matches_reversed": true,
+      "matches_saved": true
+    },
+    "verdict": "pass"
+  },
+  "original": {
+    "caller_outcomes_admitted": 8,
+    "cutoff_snapshot_replay": {
+      "matches_duplicated": true,
+      "matches_reversed": true,
+      "matches_saved": true
+    },
+    "cutoff_unix_ns": 1798332811816434400,
+    "full_capture_replay": {
+      "matches_duplicated": true,
+      "matches_reversed": true,
+      "matches_saved": true
+    },
+    "lateness_allowance_ms": 2000,
+    "verdict_at_cutoff": "insufficient_evidence",
+    "verdict_from_full_capture": "insufficient_evidence"
+  },
+  "unchanged_capture_sha256": "d90a1e24cacf736426e7d12d54c70577b87c4b00edc7595e67b15213727d6281"
+}

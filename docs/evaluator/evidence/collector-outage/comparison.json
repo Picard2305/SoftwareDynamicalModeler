@@ -1,0 +1,71 @@
+{
+  "collector_version": "otelcol version 0.167.0",
+  "control": {
+    "captured_successes": 24,
+    "coverage_percent": 100.0,
+    "eligible": 24,
+    "expired_ids": [],
+    "independently_verified_successes": 24,
+    "transport_failures": 0,
+    "verdict": "pass"
+  },
+  "other_retention_ms": 5000,
+  "outage": {
+    "captured_successes": 17,
+    "collector_pid_after": 36552,
+    "collector_pid_before": 21604,
+    "completed_after_ready_ids": [
+      "collector_outage-0018",
+      "collector_outage-0019",
+      "collector_outage-0020",
+      "collector_outage-0021",
+      "collector_outage-0022",
+      "collector_outage-0023"
+    ],
+    "completed_during_restart_ids": [
+      "collector_outage-0017"
+    ],
+    "completed_while_offline_ids": [
+      "collector_outage-0008",
+      "collector_outage-0009",
+      "collector_outage-0010",
+      "collector_outage-0011",
+      "collector_outage-0012",
+      "collector_outage-0013",
+      "collector_outage-0014",
+      "collector_outage-0015",
+      "collector_outage-0016"
+    ],
+    "confirmed_offline_ms": 2111.664,
+    "coverage_percent": 70.833,
+    "delivered_before_outage_ids": [
+      "collector_outage-0000",
+      "collector_outage-0001",
+      "collector_outage-0002",
+      "collector_outage-0003",
+      "collector_outage-0004",
+      "collector_outage-0005",
+      "collector_outage-0006",
+      "collector_outage-0007"
+    ],
+    "eligible": 24,
+    "expired_ids": [
+      "collector_outage-0008",
+      "collector_outage-0009",
+      "collector_outage-0010",
+      "collector_outage-0011",
+      "collector_outage-0012",
+      "collector_outage-0013",
+      "collector_outage-0014"
+    ],
+    "independently_verified_successes": 24,
+    "recovered_after_restart_ids": [
+      "collector_outage-0015",
+      "collector_outage-0016"
+    ],
+    "restart_to_ready_ms": 376.472,
+    "transport_failures": 12,
+    "verdict": "insufficient_evidence"
+  },
+  "outcome_retention_ms": 1000
+}

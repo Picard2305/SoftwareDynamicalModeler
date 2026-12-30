@@ -1,0 +1,424 @@
+{
+  "backlog_observations": [
+    {
+      "claimed": 60,
+      "elapsed_ns": 2774857400,
+      "failed": 0,
+      "published": 60
+    }
+  ],
+  "capture_bytes": 78981,
+  "configured_inter_batch_s": 0.05,
+  "elapsed_ns": 9938227900,
+  "environment": {
+    "collector_endpoint": null,
+    "cpu_count": 8,
+    "platform": "Windows-10-10.0.19045-SP0",
+    "processor": "Intel64 Family 6 Model 126 Stepping 5, GenuineIntel",
+    "protobuf": "6.33.5",
+    "python": "3.14.2",
+    "sqlite": "3.50.4"
+  },
+  "evaluation_ns": 2796913000,
+  "ingest_by_profile": [
+    {
+      "capture_bytes": 78981,
+      "ingest_ns": 152248700,
+      "profile": "microservices",
+      "records": 260,
+      "records_accepted": 260,
+      "wire_bytes": 48707
+    }
+  ],
+  "label_cardinality": {
+    "environment": 1,
+    "profile": 1
+  },
+  "mode": "steady",
+  "paging_enabled": false,
+  "peak_sampled_wal_bytes": 0,
+  "profiles": [
+    "microservices"
+  ],
+  "queries": {
+    "comparison": 1,
+    "evidence": 1,
+    "list": 1
+  },
+  "query_comparison_window_count": 30,
+  "records": 260,
+  "records_accepted": 260,
+  "rules": 1,
+  "rules_per_profile": 1,
+  "scorecard": {
+    "agreement": 30,
+    "agreement_rate": 1.0,
+    "cases": [
+      {
+        "delay_ns": 7372876800,
+        "expected": "pass",
+        "observed": "pass",
+        "predefined_fault": false,
+        "recovery_ns": null,
+        "run_id": "abf39786a2a1e66a8c0e47b88858fa773fae5db064eb94df1a58c4a7bf298431",
+        "scenario": "window-0",
+        "transport_recovery_ns": null,
+        "truth": "pass"
+      },
+      {
+        "delay_ns": 7420111100,
+        "expected": "fail",
+        "observed": "fail",
+        "predefined_fault": true,
+        "recovery_ns": null,
+        "run_id": "14c121e168a4fa20c46ac33be18d1a8181b906ee2c7aece0d7f47905ceee4bdc",
+        "scenario": "window-1",
+        "transport_recovery_ns": null,
+        "truth": "fail"
+      },
+      {
+        "delay_ns": null,
+        "expected": "insufficient_evidence",
+        "observed": "insufficient_evidence",
+        "predefined_fault": true,
+        "recovery_ns": null,
+        "run_id": "10e03346626ba8892477662f8869bea34ea93256f6af7273ebfeb766be4b1d9c",
+        "scenario": "window-2",
+        "transport_recovery_ns": null,
+        "truth": "pass"
+      },
+      {
+        "delay_ns": 7526924900,
+        "expected": "pass",
+        "observed": "pass",
+        "predefined_fault": false,
+        "recovery_ns": null,
+        "run_id": "65533e85bf1045f2676ce9e9607a8be1a39815d028ea128693899f28cb48de93",
+        "scenario": "window-3",
+        "transport_recovery_ns": null,
+        "truth": "pass"
+      },
+      {
+        "delay_ns": 7566755700,
+        "expected": "fail",
+        "observed": "fail",
+        "predefined_fault": true,
+        "recovery_ns": null,
+        "run_id": "3754495c5c7a1c0aa9220a8842767287122e536604250cbf03bc40dcb13d0577",
+        "scenario": "window-4",
+        "transport_recovery_ns": null,
+        "truth": "fail"
+      },
+      {
+        "delay_ns": null,
+        "expected": "insufficient_evidence",
+        "observed": "insufficient_evidence",
+        "predefined_fault": true,
+        "recovery_ns": null,
+        "run_id": "d943bde9aefcf97714570146c4f5aa535a8941e8c7f2d7b9d6f30ab8f7d9421a",
+        "scenario": "window-5",
+        "transport_recovery_ns": null,
+        "truth": "pass"
+      },
+      {
+        "delay_ns": 7648549800,
+        "expected": "pass",
+        "observed": "pass",
+        "predefined_fault": false,
+        "recovery_ns": null,
+        "run_id": "12327ffe18b050bf07a46c834dcf74f747cf3406abb4f5495b9a8d899aefda0c",
+        "scenario": "window-6",
+        "transport_recovery_ns": null,
+        "truth": "pass"
+      },
+      {
+        "delay_ns": 7689485800,
+        "expected": "fail",
+        "observed": "fail",
+        "predefined_fault": true,
+        "recovery_ns": null,
+        "run_id": "99912236595852cc91df3305ed7a266e0bf218c55d6248a460e2bad32fe260e8",
+        "scenario": "window-7",
+        "transport_recovery_ns": null,
+        "truth": "fail"
+      },
+      {
+        "delay_ns": null,
+        "expected": "insufficient_evidence",
+        "observed": "insufficient_evidence",
+        "predefined_fault": true,
+        "recovery_ns": null,
+        "run_id": "b463d329fc85b37d5aa513a7793dd22c2d791dd381662ceff90d3e0238115641",
+        "scenario": "window-8",
+        "transport_recovery_ns": null,
+        "truth": "pass"
+      },
+      {
+        "delay_ns": 7765416500,
+        "expected": "pass",
+        "observed": "pass",
+        "predefined_fault": false,
+        "recovery_ns": null,
+        "run_id": "7b42d9eb0a44072e4d5bbcbfa6f803111ee146de3aad53143b039b87f64cc92b",
+        "scenario": "window-9",
+        "transport_recovery_ns": null,
+        "truth": "pass"
+      },
+      {
+        "delay_ns": 7806626600,
+        "expected": "fail",
+        "observed": "fail",
+        "predefined_fault": true,
+        "recovery_ns": null,
+        "run_id": "cd39514b9a564a449e9926c23540d378ddd1e3d4b51b0de689178798afd52428",
+        "scenario": "window-10",
+        "transport_recovery_ns": null,
+        "truth": "fail"
+      },
+      {
+        "delay_ns": null,
+        "expected": "insufficient_evidence",
+        "observed": "insufficient_evidence",
+        "predefined_fault": true,
+        "recovery_ns": null,
+        "run_id": "0f05786f39aad74c7bde4b3c39a7a303b3bea67d84d287af2c5ed947aa26fecc",
+        "scenario": "window-11",
+        "transport_recovery_ns": null,
+        "truth": "pass"
+      },
+      {
+        "delay_ns": 7892873900,
+        "expected": "pass",
+        "observed": "pass",
+        "predefined_fault": false,
+        "recovery_ns": null,
+        "run_id": "29aeaba473c6a5fb4f6d59c702f8a4793cf3cb60868a6a7eac8265a93855effc",
+        "scenario": "window-12",
+        "transport_recovery_ns": null,
+        "truth": "pass"
+      },
+      {
+        "delay_ns": 7941773400,
+        "expected": "fail",
+        "observed": "fail",
+        "predefined_fault": true,
+        "recovery_ns": null,
+        "run_id": "238fbc59a3acf411f0b50b44047edd006def2c264982a31ec4c06b98b2523bce",
+        "scenario": "window-13",
+        "transport_recovery_ns": null,
+        "truth": "fail"
+      },
+      {
+        "delay_ns": null,
+        "expected": "insufficient_evidence",
+        "observed": "insufficient_evidence",
+        "predefined_fault": true,
+        "recovery_ns": null,
+        "run_id": "34b27f49a3e10b3d5bc82786e921fe35f78e3fcfcb7e18572b3757cb02f50fcd",
+        "scenario": "window-14",
+        "transport_recovery_ns": null,
+        "truth": "pass"
+      },
+      {
+        "delay_ns": 8055494000,
+        "expected": "pass",
+        "observed": "pass",
+        "predefined_fault": false,
+        "recovery_ns": null,
+        "run_id": "8e035a94c416648cb9ce1376e6301d1abf48cc5e01152e1e97877b53de8a021d",
+        "scenario": "window-15",
+        "transport_recovery_ns": null,
+        "truth": "pass"
+      },
+      {
+        "delay_ns": 8094413500,
+        "expected": "fail",
+        "observed": "fail",
+        "predefined_fault": true,
+        "recovery_ns": null,
+        "run_id": "8537c509769fecae3451fad8af6cbb166fc29cdc9a4c9265c9b5d793f72d42f0",
+        "scenario": "window-16",
+        "transport_recovery_ns": null,
+        "truth": "fail"
+      },
+      {
+        "delay_ns": null,
+        "expected": "insufficient_evidence",
+        "observed": "insufficient_evidence",
+        "predefined_fault": true,
+        "recovery_ns": null,
+        "run_id": "6e27664e6e0101de17b39b2f6ee16e34e1418d1ee0a491994fd7af5526b88a9e",
+        "scenario": "window-17",
+        "transport_recovery_ns": null,
+        "truth": "pass"
+      },
+      {
+        "delay_ns": 8161104000,
+        "expected": "pass",
+        "observed": "pass",
+        "predefined_fault": false,
+        "recovery_ns": null,
+        "run_id": "b306764c73335720fc404c926bb18e2ed36e70709201c34b39091b50762adbbc",
+        "scenario": "window-18",
+        "transport_recovery_ns": null,
+        "truth": "pass"
+      },
+      {
+        "delay_ns": 8193582300,
+        "expected": "fail",
+        "observed": "fail",
+        "predefined_fault": true,
+        "recovery_ns": null,
+        "run_id": "45c6c41940f4d9e8c275ab9f9cbceca620f42ea02c57fc3b2e44845b65abf469",
+        "scenario": "window-19",
+        "transport_recovery_ns": null,
+        "truth": "fail"
+      },
+      {
+        "delay_ns": null,
+        "expected": "insufficient_evidence",
+        "observed": "insufficient_evidence",
+        "predefined_fault": true,
+        "recovery_ns": null,
+        "run_id": "4678b3ebbec6ab7f2d3d72abcc57dac56117b55430e580bc2986908e8819da51",
+        "scenario": "window-20",
+        "transport_recovery_ns": null,
+        "truth": "pass"
+      },
+      {
+        "delay_ns": 8260917900,
+        "expected": "pass",
+        "observed": "pass",
+        "predefined_fault": false,
+        "recovery_ns": null,
+        "run_id": "e50cbd879e4fb47bdfe5b17a3702906dbcbd618c25f0eface485700ef8fbad0d",
+        "scenario": "window-21",
+        "transport_recovery_ns": null,
+        "truth": "pass"
+      },
+      {
+        "delay_ns": 8319678600,
+        "expected": "fail",
+        "observed": "fail",
+        "predefined_fault": true,
+        "recovery_ns": null,
+        "run_id": "3785cc5d75fdb5874e911f75e35d83830c3ae1af74ab86f45c062c65267960bf",
+        "scenario": "window-22",
+        "transport_recovery_ns": null,
+        "truth": "fail"
+      },
+      {
+        "delay_ns": null,
+        "expected": "insufficient_evidence",
+        "observed": "insufficient_evidence",
+        "predefined_fault": true,
+        "recovery_ns": null,
+        "run_id": "7c1c33f64e458e12b39e90a2ca5c83ea979af89b7ba296e046de9fae2ce50701",
+        "scenario": "window-23",
+        "transport_recovery_ns": null,
+        "truth": "pass"
+      },
+      {
+        "delay_ns": 8450685700,
+        "expected": "pass",
+        "observed": "pass",
+        "predefined_fault": false,
+        "recovery_ns": null,
+        "run_id": "5b4e4edacdd3db634bfb8fdf639976b5bb0bc17ccccbb1d5fd6edac7b8021994",
+        "scenario": "window-24",
+        "transport_recovery_ns": null,
+        "truth": "pass"
+      },
+      {
+        "delay_ns": 8509825300,
+        "expected": "fail",
+        "observed": "fail",
+        "predefined_fault": true,
+        "recovery_ns": null,
+        "run_id": "c0fabcf28dcd4c2fc8bbd26f3cdcc973ab23192ee61cbc7ad9b64974370a632c",
+        "scenario": "window-25",
+        "transport_recovery_ns": null,
+        "truth": "fail"
+      },
+      {
+        "delay_ns": null,
+        "expected": "insufficient_evidence",
+        "observed": "insufficient_evidence",
+        "predefined_fault": true,
+        "recovery_ns": null,
+        "run_id": "0f122a6a7a3e5371ef319a59f092f73c6d5b736db1b689149306590c3a5e8924",
+        "scenario": "window-26",
+        "transport_recovery_ns": null,
+        "truth": "pass"
+      },
+      {
+        "delay_ns": 8648177500,
+        "expected": "pass",
+        "observed": "pass",
+        "predefined_fault": false,
+        "recovery_ns": null,
+        "run_id": "f9aaa29bf400195286e83d867ac4650b26c5b615646058a71b2925ba9d330506",
+        "scenario": "window-27",
+        "transport_recovery_ns": null,
+        "truth": "pass"
+      },
+      {
+        "delay_ns": 8701659400,
+        "expected": "fail",
+        "observed": "fail",
+        "predefined_fault": true,
+        "recovery_ns": null,
+        "run_id": "dcd2b97a3b0f7dc1ef14f205d7884a557595dec630b3b2347123e57e01369f00",
+        "scenario": "window-28",
+        "transport_recovery_ns": null,
+        "truth": "fail"
+      },
+      {
+        "delay_ns": null,
+        "expected": "insufficient_evidence",
+        "observed": "insufficient_evidence",
+        "predefined_fault": true,
+        "recovery_ns": null,
+        "run_id": "864ed1080b16e7d19a83ba077dd772a06841224f12226f810c79c31541a47ecd",
+        "scenario": "window-29",
+        "transport_recovery_ns": null,
+        "truth": "pass"
+      }
+    ],
+    "count": 30,
+    "false_failures": 0,
+    "false_passes": 0,
+    "insufficient": 10,
+    "insufficient_rate": 0.3333333333333333,
+    "p95_verdict_delay_ns": 8648177500,
+    "passes": true,
+    "predefined_fault_false_passes": 0,
+    "profiles": {
+      "microservices": {
+        "agreement": 30,
+        "agreement_rate": 1.0,
+        "count": 30,
+        "false_failures": 0,
+        "false_passes": 0,
+        "insufficient": 10,
+        "insufficient_rate": 0.3333333333333333,
+        "p95_verdict_delay_ns": 8648177500,
+        "predefined_fault_false_passes": 0,
+        "recovery_ns": []
+      }
+    },
+    "recovery_ns": []
+  },
+  "shadow": {
+    "baseline": "fail",
+    "candidate": "pass",
+    "candidate_threshold_percent": 75,
+    "run_id": "14c121e168a4fa20c46ac33be18d1a8181b906ee2c7aece0d7f47905ceee4bdc"
+  },
+  "sqlite_bytes": 483328,
+  "test_receipts": 38,
+  "time_basis": "synthetic event timestamps, real publication clock",
+  "windows": 30,
+  "windows_per_profile": 30,
+  "wire_bytes": 48707
+}

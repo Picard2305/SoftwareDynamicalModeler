@@ -1,0 +1,80 @@
+Our development process combines Behavior-Driven Development (BDD), Acceptance Test-Driven Development (ATDD), Test-Driven Development (TDD), and requirements traceability.
+Its purpose is to ensure that software is built according to an approved specification, that its behavior is independently verified, and that every requirement can be traced to evidence of its implementation and correctness.
+The process separates specification, design, implementation, and verification so that each stage can be examined and approved.
+Begin by examining the project objectives, existing documentation, and relevant application behavior.
+Explore the proposed functionality through concrete examples. Consider the perspectives of the intended user, developer, and tester.
+Identify domain rules, expected outcomes, exceptional conditions, boundary cases, and ambiguities. Establish a common understanding of what the application must accomplish before committing to an implementation.
+This is where we apply Behavior-Driven Development (BDD).
+Translate the agreed understanding into a formal Product Requirements Document (PRD).
+- Identify every requirement and assign it a unique identifier.
+- Describe each capability, constraint, or expected behavior precisely.
+- Translate requirements into observable acceptance criteria.
+- Assign stable identifiers to acceptance criteria.
+- Use concrete examples and Given-When-Then scenarios where they clarify expected behavior.
+- Identify ambiguities, contradictions, assumptions, and decisions requiring approval.
+Every requirement must have an appropriate verification method.
+Create and maintain docs/requirements_traceability.md.
+This document is the continuing record connecting the original specification to development and verification.
+For every requirement, record:
+- Requirement identifier and source.
+- Associated acceptance-criterion identifiers.
+- Proposed verification method.
+- Relevant acceptance-test references.
+- Planned or actual implementation components.
+- Verification evidence and current status.
+- Unresolved decisions and approved deviations.
+Create the document before implementation and update it throughout development. Do not postpone it until the application is finished.
+No requirement may be silently omitted, weakened, or replaced with an assumption.
+Translate the approved PRD into a technical specification.
+Determine:
+- Application structure and component responsibilities.
+- Interfaces and communication between components.
+- Required dependencies and project configuration.
+- Algorithms, data handling, and validation rules.
+- Error handling and operational requirements.
+- Numerical methods and precision policies, where applicable.
+- Detailed verification procedures and test designs.
+Prefer the simplest architecture that adequately expresses the problem. Every abstraction and architectural boundary must have a meaningful purpose.
+The technical specification must preserve the approved PRD. Any material change to scope or requirements must be submitted for approval.
+Present the complete specification and proposed design for review.
+The proposal must include the requirements inventory, acceptance criteria, architecture, project structure, verification strategy, implementation sequence, and unresolved decisions.
+Implementation cannot begin until the user explicitly approves the proposed design and test plan.
+Material ambiguities, contradictions, and changes in scope must be brought back for approval rather than resolved silently.
+After approval, develop the application feature by feature.
+For each independently implementable feature:
+1. Write executable acceptance tests for objectively testable requirements. Tests must exercise an appropriate public application interface and verify the behavior specified by the acceptance criteria.
+2. Run the tests and establish RED. Confirm that they fail because the required behavior is absent or incorrect.
+3. Apply TDD to individual components. Write unit or integration tests before their corresponding production implementations.
+4. Implement the minimum functionality necessary to satisfy the tests.
+5. Run the acceptance tests again and establish GREEN.
+6. Refactor without changing observable behavior.
+7. Rerun relevant tests and update the requirements traceability document.
+The governing principle is no test-first, no production code.
+A written scenario or unexecuted test is not evidence that behavior has been verified. Do not claim a test passed unless it was actually executed and passed.
+Every requirement must have an explicit verification method. Use the method suited to the requirement.
+Use executable tests whenever behavior can be objectively tested through an application interface. Appropriate methods include:
+- Acceptance tests.
+- Integration tests.
+- Unit tests.
+- Property-based tests.
+- Performance or other specialized tests when required.
+Use inspection, demonstration, or human evaluation for qualities that cannot be adequately established through automation, such as usability, visual presentation, and documentation clarity.
+Use independent analysis, review, or formal methods for matters such as mathematical correctness, architectural properties, numerical stability, and other claims requiring reasoning.
+Use multiple methods when one method cannot adequately establish compliance. Do not replace an appropriate executable test with a manual assertion merely for convenience, and do not create superficial automated tests that claim to verify qualities they cannot establish.
+For Python projects, use the established project testing framework; prefer pytest unless the project provides a sound reason otherwise. Gherkin scenarios may document and automate behavioral examples. Introduce a dedicated BDD framework only when it provides a practical advantage.
+After implementation:
+- Execute the complete applicable test suites.
+- Perform all required manual and analytical verification procedures.
+- Compare the finished application against the original approved specification, requirement by requirement.
+- Confirm that existing required behavior has not been broken.
+- Confirm that approved specification changes are reflected in tests and traceability records.
+- Ensure every requirement has appropriate verification evidence and a final status.
+- Identify unresolved requirements, failures, limitations, and approved deviations.
+Report the requirements identified, implemented, and verified; test results; outstanding requirements; approved deviations; and known limitations.
+A passing test suite alone does not establish specification compliance. The requirements traceability audit is a separate, mandatory completion check.
+- BDD — Discover the intended behavior. Establish a shared understanding through discussion, concrete examples, and domain rules.
+- ATDD — Establish the acceptance conditions. Define what the finished application must accomplish and how successful behavior will be verified.
+- TDD — Build the implementation. Develop individual components through RED-GREEN-REFACTOR.
+- Requirements traceability — Account for the specification. Maintain a verifiable connection between requirements, acceptance criteria, implementation, and evidence.
+The coding agent must understand what it is building before deciding how to build it. It must establish how success will be recognized before implementing the corresponding functionality. It must demonstrate that its code works through actual testing, and it must account for every requirement before declaring the project complete.
+The objective is not merely to produce working code. It is to produce software whose compliance with its approved specifications can be demonstrated through clear, repeatable, and independently credible evidence.

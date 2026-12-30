@@ -1,0 +1,2 @@
+/captures/** -text whitespace=cr-at-eol
+/docs/evaluator/evidence/** -text whitespace=cr-at-eol

@@ -1,0 +1,10 @@
+{
+  "rules": [
+    {"rule":"api-queue","version":"v1","definition":{"profile":"api_queue","window_ms":100,"deadline_ms":1000,"acceptance_deadline_ms":100,"lateness_ms":5000,"success_percent":95,"min_samples":4,"scenarios":[{"name":"window-0","count":4}]}},
+    {"rule":"microservices","version":"v1","definition":{"profile":"microservices","window_ms":100,"deadline_ms":1000,"acceptance_deadline_ms":100,"lateness_ms":5000,"success_percent":95,"min_samples":4,"scenarios":[{"name":"window-0","count":4}]}},
+    {"rule":"batch","version":"v1","definition":{"profile":"batch","window_ms":100,"deadline_ms":1000,"acceptance_deadline_ms":100,"lateness_ms":5000,"success_percent":95,"min_samples":4,"scenarios":[{"name":"window-0","count":4}]}},
+    {"rule":"streaming","version":"v1","definition":{"profile":"streaming","window_ms":100,"deadline_ms":1000,"acceptance_deadline_ms":100,"lateness_ms":5000,"success_percent":95,"min_samples":4,"scenarios":[{"name":"window-0","count":4}]}},
+    {"rule":"serverless","version":"v1","definition":{"profile":"serverless","window_ms":100,"deadline_ms":1000,"acceptance_deadline_ms":100,"lateness_ms":5000,"success_percent":95,"min_samples":4,"scenarios":[{"name":"window-0","count":4}]}},
+    {"rule":"edge","version":"v1","definition":{"profile":"edge","window_ms":100,"deadline_ms":1000,"acceptance_deadline_ms":100,"lateness_ms":5000,"success_percent":95,"min_samples":4,"scenarios":[{"name":"window-0","count":4}]}}
+  ]
+}

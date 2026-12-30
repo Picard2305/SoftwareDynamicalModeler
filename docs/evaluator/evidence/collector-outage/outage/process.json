@@ -1,0 +1,18 @@
+{
+  "initial": {
+    "pid": 21604,
+    "ready_ns": 1798332338111825400
+  },
+  "restart": {
+    "restart_requested_ns": 1798332342258132700,
+    "restarted": {
+      "pid": 36552,
+      "ready_ns": 1798332342634604300
+    },
+    "stopped": {
+      "exit_code": 1,
+      "offline_ns": 1798332340146468500,
+      "requested_ns": 1798332340128090000
+    }
+  }
+}
