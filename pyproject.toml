@@ -1,2 +1,15 @@
+[build-system]
+requires = ["setuptools>=80.9"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "software-dynamical-modeler-offline"
+version = "0.1.0"
+description = "Offline report recording and evidence sync for SoftwareDynamicalModeler"
+requires-python = ">=3.14"
+
+[tool.setuptools]
+packages = ["sdmodeler_offline"]
+
 [tool.pytest.ini_options]
 pythonpath = ["."]

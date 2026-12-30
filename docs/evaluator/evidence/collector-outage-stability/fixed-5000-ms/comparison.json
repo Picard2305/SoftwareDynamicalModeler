@@ -1,0 +1,101 @@
+{
+  "existing_evaluations_preserved": true,
+  "lateness_allowance_ms": 5000,
+  "preserved_capture_files": 248,
+  "runs": [
+    {
+      "caller_p95_ms": 8.728,
+      "coverage_percent": 100.0,
+      "eligible": 24,
+      "evaluation_cutoff_unix_ns": 1798333179243944800,
+      "latest_required_receipt_unix_ns": 1798333178263895700,
+      "margin_after_last_caller_receipt_ns": 980049100,
+      "margin_after_last_raw_receipt_ns": 980049100,
+      "margin_after_last_required_receipt_ns": 980049100,
+      "replay": {
+        "matches_duplicated": true,
+        "matches_reversed": true,
+        "matches_saved": true
+      },
+      "run": "run-01",
+      "successful": 24,
+      "verdict": "pass"
+    },
+    {
+      "caller_p95_ms": 7.026,
+      "coverage_percent": 100.0,
+      "eligible": 24,
+      "evaluation_cutoff_unix_ns": 1798333199983809900,
+      "latest_required_receipt_unix_ns": 1798333198915006900,
+      "margin_after_last_caller_receipt_ns": 1068803000,
+      "margin_after_last_raw_receipt_ns": 1068803000,
+      "margin_after_last_required_receipt_ns": 1068803000,
+      "replay": {
+        "matches_duplicated": true,
+        "matches_reversed": true,
+        "matches_saved": true
+      },
+      "run": "run-02",
+      "successful": 24,
+      "verdict": "pass"
+    },
+    {
+      "caller_p95_ms": 34.938,
+      "coverage_percent": 100.0,
+      "eligible": 24,
+      "evaluation_cutoff_unix_ns": 1798333221589368900,
+      "latest_required_receipt_unix_ns": 1798333220680110700,
+      "margin_after_last_caller_receipt_ns": 909258200,
+      "margin_after_last_raw_receipt_ns": 909258200,
+      "margin_after_last_required_receipt_ns": 909258200,
+      "replay": {
+        "matches_duplicated": true,
+        "matches_reversed": true,
+        "matches_saved": true
+      },
+      "run": "run-03",
+      "successful": 24,
+      "verdict": "pass"
+    },
+    {
+      "caller_p95_ms": 6.609,
+      "coverage_percent": 100.0,
+      "eligible": 24,
+      "evaluation_cutoff_unix_ns": 1798333242373277500,
+      "latest_required_receipt_unix_ns": 1798333241264073800,
+      "margin_after_last_caller_receipt_ns": 1109203700,
+      "margin_after_last_raw_receipt_ns": 1109203700,
+      "margin_after_last_required_receipt_ns": 1109203700,
+      "replay": {
+        "matches_duplicated": true,
+        "matches_reversed": true,
+        "matches_saved": true
+      },
+      "run": "run-04",
+      "successful": 24,
+      "verdict": "pass"
+    },
+    {
+      "caller_p95_ms": 6.97,
+      "coverage_percent": 100.0,
+      "eligible": 24,
+      "evaluation_cutoff_unix_ns": 1798333262445433300,
+      "latest_required_receipt_unix_ns": 1798333261377754900,
+      "margin_after_last_caller_receipt_ns": 1067678400,
+      "margin_after_last_raw_receipt_ns": 1067678400,
+      "margin_after_last_required_receipt_ns": 1067678400,
+      "replay": {
+        "matches_duplicated": true,
+        "matches_reversed": true,
+        "matches_saved": true
+      },
+      "run": "run-05",
+      "successful": 24,
+      "verdict": "pass"
+    }
+  ],
+  "smallest_margin_ns": 909258200,
+  "smallest_margin_run": "run-03",
+  "smallest_raw_margin_ns": 909258200,
+  "smallest_raw_margin_run": "run-03"
+}

@@ -1,0 +1,83 @@
+{
+  "checks": [
+    {
+      "compared_caller_records": 24,
+      "discrepancies": [],
+      "expected_verdict": "pass",
+      "false_pass": false,
+      "oracle_errors": 0,
+      "oracle_p95_ms": 6.516,
+      "oracle_success": 24,
+      "oracle_timeouts": 0,
+      "oracle_verdict_with_full_data": "pass",
+      "scenario": "baseline",
+      "verdict": "pass"
+    },
+    {
+      "compared_caller_records": 120,
+      "discrepancies": [],
+      "expected_verdict": "pass",
+      "false_pass": false,
+      "oracle_errors": 0,
+      "oracle_p95_ms": 7.108,
+      "oracle_success": 120,
+      "oracle_timeouts": 0,
+      "oracle_verdict_with_full_data": "pass",
+      "scenario": "higher_rate",
+      "verdict": "pass"
+    },
+    {
+      "compared_caller_records": 24,
+      "discrepancies": [],
+      "expected_verdict": "fail",
+      "false_pass": false,
+      "oracle_errors": 0,
+      "oracle_p95_ms": 432.43,
+      "oracle_success": 24,
+      "oracle_timeouts": 0,
+      "oracle_verdict_with_full_data": "fail",
+      "scenario": "slow_dependency",
+      "verdict": "fail"
+    },
+    {
+      "compared_caller_records": 24,
+      "discrepancies": [],
+      "expected_verdict": "fail",
+      "false_pass": false,
+      "oracle_errors": 8,
+      "oracle_p95_ms": 5.819,
+      "oracle_success": 16,
+      "oracle_timeouts": 0,
+      "oracle_verdict_with_full_data": "fail",
+      "scenario": "api_error_burst",
+      "verdict": "fail"
+    },
+    {
+      "compared_caller_records": 24,
+      "discrepancies": [],
+      "expected_verdict": "fail",
+      "false_pass": false,
+      "oracle_errors": 0,
+      "oracle_p95_ms": 165.792,
+      "oracle_success": 0,
+      "oracle_timeouts": 24,
+      "oracle_verdict_with_full_data": "fail",
+      "scenario": "client_timeouts",
+      "verdict": "fail"
+    },
+    {
+      "compared_caller_records": 16,
+      "discrepancies": [],
+      "expected_verdict": "insufficient_evidence",
+      "false_pass": false,
+      "oracle_errors": 0,
+      "oracle_p95_ms": 7.811,
+      "oracle_success": 24,
+      "oracle_timeouts": 0,
+      "oracle_verdict_with_full_data": "pass",
+      "scenario": "telemetry_interruption",
+      "verdict": "insufficient_evidence"
+    }
+  ],
+  "false_passes": 0
+}

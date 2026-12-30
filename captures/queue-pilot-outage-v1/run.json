@@ -1,0 +1,36 @@
+{
+  "as_of_ns": 1798336072229606800,
+  "collection": "collector",
+  "collection_faults": {
+    "collector_post_cutoff": {
+      "error": "<urlopen error timed out>",
+      "failed_export_ns": 1798336067776183300,
+      "recovered_ns": 1798336072211153700,
+      "restart_requested_ns": 1798336071818191800,
+      "restarted": {
+        "pid": 39164,
+        "ready_ns": 1798336072195878000
+      },
+      "stopped": {
+        "exit_code": 1,
+        "offline_ns": 1798336064963717600,
+        "requested_ns": 1798336064952581100
+      }
+    },
+    "collector_recovery": {
+      "error": "<urlopen error timed out>",
+      "failed_export_ns": 1798336062463945000,
+      "recovered_ns": 1798336062876254700,
+      "restart_requested_ns": 1798336062464006000,
+      "restarted": {
+        "pid": 41524,
+        "ready_ns": 1798336062863989400
+      },
+      "stopped": {
+        "exit_code": 1,
+        "offline_ns": 1798336059634595500,
+        "requested_ns": 1798336059623839200
+      }
+    }
+  }
+}

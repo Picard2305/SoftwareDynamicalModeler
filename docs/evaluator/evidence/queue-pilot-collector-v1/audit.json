@@ -1,0 +1,139 @@
+{
+  "passes": true,
+  "scenarios": [
+    {
+      "compared_operations": 24,
+      "discrepancies": [],
+      "expected_verdict": "pass",
+      "false_failure": false,
+      "false_pass": false,
+      "oracle_counts": {
+        "success": 24
+      },
+      "oracle_verdict_with_full_data": "pass",
+      "report_contents_verified": true,
+      "sample_count": 24,
+      "scenario": "healthy",
+      "verdict": "pass"
+    },
+    {
+      "compared_operations": 120,
+      "discrepancies": [],
+      "expected_verdict": "pass",
+      "false_failure": false,
+      "false_pass": false,
+      "oracle_counts": {
+        "success": 120
+      },
+      "oracle_verdict_with_full_data": "pass",
+      "report_contents_verified": true,
+      "sample_count": 120,
+      "scenario": "higher_rate_one",
+      "verdict": "pass"
+    },
+    {
+      "compared_operations": 120,
+      "discrepancies": [],
+      "expected_verdict": "pass",
+      "false_failure": false,
+      "false_pass": false,
+      "oracle_counts": {
+        "success": 120
+      },
+      "oracle_verdict_with_full_data": "pass",
+      "report_contents_verified": true,
+      "sample_count": 120,
+      "scenario": "higher_rate_four",
+      "verdict": "pass"
+    },
+    {
+      "compared_operations": 24,
+      "discrepancies": [],
+      "expected_verdict": "fail",
+      "false_failure": false,
+      "false_pass": false,
+      "oracle_counts": {
+        "late": 8,
+        "success": 16
+      },
+      "oracle_verdict_with_full_data": "fail",
+      "report_contents_verified": true,
+      "sample_count": 24,
+      "scenario": "slowdown_retry",
+      "verdict": "fail"
+    },
+    {
+      "compared_operations": 24,
+      "discrepancies": [],
+      "expected_verdict": "pass",
+      "false_failure": false,
+      "false_pass": false,
+      "oracle_counts": {
+        "success": 24
+      },
+      "oracle_verdict_with_full_data": "pass",
+      "report_contents_verified": true,
+      "sample_count": 24,
+      "scenario": "crash_redelivery",
+      "verdict": "pass"
+    },
+    {
+      "compared_operations": 24,
+      "discrepancies": [],
+      "expected_verdict": "fail",
+      "false_failure": false,
+      "false_pass": false,
+      "oracle_counts": {
+        "late": 8,
+        "success": 16
+      },
+      "oracle_verdict_with_full_data": "fail",
+      "report_contents_verified": true,
+      "sample_count": 24,
+      "scenario": "redrive",
+      "verdict": "fail"
+    },
+    {
+      "compared_operations": 24,
+      "discrepancies": [],
+      "expected_verdict": "fail",
+      "false_failure": false,
+      "false_pass": false,
+      "oracle_counts": {
+        "missing": 8,
+        "success": 16
+      },
+      "oracle_verdict_with_full_data": "fail",
+      "report_contents_verified": true,
+      "sample_count": 24,
+      "scenario": "confirmed_pending",
+      "verdict": "fail"
+    },
+    {
+      "compared_operations": 16,
+      "discrepancies": [],
+      "expected_verdict": "insufficient_evidence",
+      "false_failure": false,
+      "false_pass": false,
+      "oracle_counts": {
+        "success": 24
+      },
+      "oracle_verdict_with_full_data": "pass",
+      "report_contents_verified": true,
+      "sample_count": 24,
+      "scenario": "lost_outcomes",
+      "verdict": "insufficient_evidence"
+    }
+  ],
+  "scorecard": {
+    "collection_recovery_ms": {},
+    "expected_verdict_agreement": 1.0,
+    "false_failures": 0,
+    "false_passes": 0,
+    "full_data_oracle_verdict_agreement": 0.875,
+    "insufficient_evidence_rate": 0.125,
+    "p95_window_close_to_batch_verdict_ms": 27045.229,
+    "p95_window_close_to_finalization_cutoff_ms": 6953.081,
+    "scenario_count": 8
+  }
+}

@@ -26,6 +26,12 @@ def _argument_parser():
         help="telemetry sampling interval in seconds",
     )
     parser.add_argument(
+        "--clock-anchor-interval",
+        type=float,
+        default=1.0,
+        help="app monotonic-to-UTC anchor interval in seconds (default: 1.0)",
+    )
+    parser.add_argument(
         "--drain-timeout",
         type=float,
         default=5.0,
@@ -49,6 +55,7 @@ def main(argv=None):
             output_dir=args.output_dir,
             run_id=args.run_id,
             sampling_interval_seconds=args.sampling_interval,
+            clock_anchor_interval_seconds=args.clock_anchor_interval,
         )
         app.start()
     except (OSError, ValueError) as error:

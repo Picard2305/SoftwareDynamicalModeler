@@ -1,0 +1,42 @@
+{
+  "sample_finals": 13,
+  "exact_replays": 13,
+  "false_passes": 0,
+  "false_failures": 0,
+  "insufficient_evidence": 2,
+  "profile_verdicts": {
+    "api_queue": [
+      "pass",
+      "fail"
+    ],
+    "microservices": [
+      "pass",
+      "fail"
+    ],
+    "batch": [
+      "pass",
+      "fail"
+    ],
+    "streaming": [
+      "pass",
+      "fail",
+      "insufficient_evidence"
+    ],
+    "serverless": [
+      "pass",
+      "fail"
+    ],
+    "edge": [
+      "pass",
+      "insufficient_evidence"
+    ]
+  },
+  "source_sha256": {
+    "http-queue-windows/reconciled-http-windows.json": "f552b527b8a4bd134d0e15e7ff57dc29f734a966ceefec4d954340a08438bc63",
+    "native-pilot-windows/reconciled-windows.json": "bbe524a27709358763760adbdc4fef75de8afc847af24c2c98385cf5c05fa433",
+    "scheduled-batch/reconciled-batch.json": "a56525d2fd5fc5143a3d731c130420478d881492ab5fe4f75079282d1b5e4c93",
+    "streaming/reconciled-streaming.json": "8c1d57eae4d8af23dcafb560185a66805cef763aae64d3913bf8e39d29489735",
+    "serverless/reconciled-serverless.json": "4870962c310596c1b265fdb8c989bf941a534ace1a125d6d5cd79ee574e97a39",
+    "offline-edge/reconciled-edge.json": "1c2a3812d51d14dc334257ac653eb48a588d98f09896a46f2c635562b75693b1"
+  }
+}

@@ -1,0 +1,52 @@
+name: Verify telemetry evaluator
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  evaluator:
+    strategy:
+      matrix:
+        os: [windows-latest, ubuntu-24.04]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - uses: actions/setup-python@v5
+        with:
+          python-version-file: .python-version
+      - run: python -m pip install -r requirements-test.txt -r requirements-evaluator.txt
+      - run: python -m pip check
+      - run: >-
+          python -B -m pytest -ra tests -k
+          "phase3 or phase4 or phase5 or evaluator_integration or native_queue_adapter or queue_rule or queue_pilot or queue_worker or offline_client or offline_sync"
+
+  collector:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version-file: .python-version
+      - run: python -m pip install -r requirements-test.txt -r requirements-evaluator.txt
+      - name: Install checked Collector release
+        shell: pwsh
+        run: |
+          $archive = Join-Path $env:RUNNER_TEMP 'otelcol-0.167.0.tar.gz'
+          Invoke-WebRequest 'https://github.com/open-telemetry/opentelemetry-collector-releases/releases/download/v0.167.0/otelcol_0.167.0_windows_amd64.tar.gz' -OutFile $archive
+          if ((Get-FileHash $archive -Algorithm SHA256).Hash -ne 'C6FC1269C202C9A9135912FBA44E97433ADC634A627EEEB9717E4B6043588B40') {
+              throw 'Collector release checksum mismatch'
+          }
+          tar -xf $archive -C $env:RUNNER_TEMP otelcol.exe
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          $collector = Join-Path $env:RUNNER_TEMP 'otelcol.exe'
+          & $collector validate --config=pilot/otel-collector.yaml
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          "QUEUE_PILOT_COLLECTOR=$collector" | Out-File -FilePath $env:GITHUB_ENV -Append
+      - run: >-
+          python -B -m pytest -q
+          tests/test_queue_pilot.py::test_collector_capture_and_recovery
+          tests/test_offline_sync.py -k "collector"

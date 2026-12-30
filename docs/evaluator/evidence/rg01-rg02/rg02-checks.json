@@ -1,0 +1,107 @@
+{
+  "candidate": "ef64d873c06a375d774d735f7ea839dc76067778",
+  "local_pytest": "80 passed in 272.77s (0:04:32)",
+  "staging_objective_fixture": {
+    "count": 37,
+    "agreement": 37,
+    "false_passes": 0,
+    "false_failures": 0,
+    "insufficient": 17,
+    "exact_replays": 37
+  },
+  "staging_transport_fixtures": {
+    "collector-summary": {
+      "count": 18,
+      "agreement": 18,
+      "false_passes": 0,
+      "false_failures": 0,
+      "insufficient": 6,
+      "paging_enabled": false
+    },
+    "direct-summary": {
+      "count": 18,
+      "agreement": 18,
+      "false_passes": 0,
+      "false_failures": 0,
+      "insufficient": 6,
+      "paging_enabled": false
+    }
+  },
+  "governed_status": {
+    "sdm-rollout-stage-a": "200 disabled",
+    "sdm-rollout-stage-b": "200 disabled"
+  },
+  "source_sha256": {
+    "rg02-local.txt": "e01f6e91ac0ded279d2bb010f43c75677f8ceb7c448a939431d85bd1b6b079b2",
+    "rg02-staging.txt": "53a4e8765039e6e14f5ba2097f86bbbb7be0783523abae5cb179d49fcf45dfa3",
+    "rg02-staging/public-audit.json": "822139009754bd0076077ffc985c972e86686ea5be6768796c0f0484bd22a814",
+    "rg02-staging/collector-summary.json": "daf4b4d06be6eb4d0f71b406f4800bd63883dcd0fdfbb52486fddd9a54d711bd",
+    "rg02-staging/direct-summary.json": "4d0de8f25e7ad211d6c595ed7faa741190a13fe61d1217ce08777aa3696125f7",
+    "rg02-staging/governed-status.txt": "b6484820844ee024b5877012896ff873ee6f9a66fdd3dedff403bc3883d8ba11",
+    "rg02-staging/queue-results.json": "05d9f476c2cdd9c5de4e2407135e5d25b8cf42a217a6b979ba48f038baec01ae",
+    "rg02-staging/queue-audit.json": "1279e784634299dc0eae40536fbbbe684f3c185575d98f5aafa5e7ac0638a5aa",
+    "rg02-staging/queue-pytest.txt": "d876f1e9c3b2573b842529f69c34c1b94faab02fce941dba635f5cc1e54c2d38"
+  },
+  "staging_queue_pilot": {
+    "pytest": "5 passed in 50.61s",
+    "cases": [
+      {
+        "scenario": "healthy",
+        "eligible": 24,
+        "success": 24,
+        "late": 0,
+        "verdict": "pass"
+      },
+      {
+        "scenario": "higher_rate_one",
+        "eligible": 120,
+        "success": 120,
+        "late": 0,
+        "verdict": "pass"
+      },
+      {
+        "scenario": "higher_rate_four",
+        "eligible": 120,
+        "success": 120,
+        "late": 0,
+        "verdict": "pass"
+      },
+      {
+        "scenario": "slowdown_retry",
+        "eligible": 24,
+        "success": 16,
+        "late": 8,
+        "verdict": "fail"
+      },
+      {
+        "scenario": "crash_redelivery",
+        "eligible": 24,
+        "success": 24,
+        "late": 0,
+        "verdict": "pass"
+      },
+      {
+        "scenario": "redrive",
+        "eligible": 24,
+        "success": 16,
+        "late": 8,
+        "verdict": "fail"
+      },
+      {
+        "scenario": "confirmed_pending",
+        "eligible": 24,
+        "success": 16,
+        "late": 0,
+        "verdict": "fail"
+      },
+      {
+        "scenario": "lost_outcomes",
+        "eligible": 24,
+        "success": 16,
+        "late": 0,
+        "verdict": "insufficient_evidence"
+      }
+    ],
+    "false_passes": 0
+  }
+}

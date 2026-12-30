@@ -1,0 +1,501 @@
+Implementation Assignment V6: Improved Single-Worker FIFO Replication Experiment
+Project: Software Dynamical Modeler — Picard2305/sdmodeler
+
+Development principles: Test-driven development, scientific reproducibility, explicit statistical assumptions, and preservation of the original mathematical methodology.
+
+1. Objective and scope
+Implement an improved experimental framework for replicating and validating the existing single-worker FIFO queueing experiment.
+
+The original experiment uses:
+
+One FIFO worker.
+A configured service duration of 55 ms.
+Three arrival profiles, A, B, and C.
+SINDy-based differential-equation identification.
+Forward-simulation validation using telemetry-derived states.
+The research question is:
+
+Can the existing SINDy-based differential-equation model produce reproducible and independently validated predictions when the original single-worker experiment is measured more accurately and repeated under controlled conditions?
+
+Preserve the original single-worker architecture, arrival profiles, state and control variables, identification settings, and model-validation conventions wherever they can be verified.
+
+Do not introduce multiple workers, alternative scheduling policies, expanded state representations, new identification algorithms, or automatic feature-library optimization.
+
+Separate these activities in both implementation and reporting:
+
+Historical replication.
+Repeated execution of fixed historical workloads.
+Queue and arrival reconstruction.
+Service-capacity calibration.
+Instrumentation-overhead measurement.
+Model identification and prediction.
+Statistical analysis.
+Do not claim historical replication or improved predictive performance unless supported by verified inputs and independent test executions.
+
+2. Repository investigation and historical baseline
+Before changing code, inspect the repository and identify:
+
+Historical experimental scripts and workload generators.
+The single-worker FIFO implementation and configured 55 ms duration.
+Definitions and source data for profiles A, B, and C.
+Historical training and held-out datasets.
+Event and telemetry collection.
+Queue reconstruction procedures.
+Original state and control variables.
+SINDy feature library, differentiation method, optimizer, sparsity threshold, segmentation rules, and identification interval.
+Existing validation, reporting, tests, and packaging conventions.
+Research papers, experiment specifications, and archived run artifacts.
+Pay particular attention to the existing ingestion, segmentation, identification, validation, reporting, configuration, and CLI modules, as well as the historical experiment implementation.
+
+Establish how the original experiment:
+
+Generated and submitted arrivals.
+Admitted or rejected requests.
+Enqueued jobs.
+Started and completed service.
+Reconstructed queue depth.
+Defined system inputs and states for SINDy.
+Evaluated predictions.
+Use the original paper, experimental source code, configuration, and archived artifacts as authoritative evidence. Classify each relevant fact as:
+
+Explicitly documented in the paper.
+Established by original source code.
+Established by archived data.
+Inferred but unverified.
+Unavailable.
+Do not silently replace missing historical workloads with new ones. Newly designed workloads must not be represented as profiles A, B, or C.
+
+Before modifying the experiment:
+
+Run the existing automated tests.
+Record results and pre-existing failures.
+Attempt the historical baseline using verified inputs.
+Preserve original configurations and results.
+Record repository revision and working-tree status.
+Record relevant uncommitted changes and their checksum when the tree is dirty.
+Identify deviations from the published procedure.
+Historical NRMSE values are reference results only and must not be hardcoded:
+
+Profile	Reported NRMSE
+A	0.043
+B	0.084
+C	0.109
+Mean	0.079
+If a necessary historical schedule, source implementation, dependency, or dataset is unavailable, identify the exact missing item. Mark dependent work as blocked or unverified; do not invent replacement behavior.
+
+3. Preserve the original scientific method
+Do not silently change:
+
+Single-worker FIFO architecture.
+Configured 55 ms service duration.
+Original arrival profiles.
+Original state or control-variable definitions.
+Feature library.
+Differentiation method.
+Sparse optimizer or sparsity threshold.
+Segmentation rules.
+Identification sampling interval.
+Original input semantics.
+Keep these settings explicit in configuration. Additional measurement must not silently redefine the mathematical system.
+
+The primary prediction analysis must use one identified, frozen SINDy model. If the original fitted model artifact is available, preserve and identify it. If a model must be fitted using the original pipeline, use only prespecified training executions and freeze its fitted artifact, preprocessing, and configuration before confirmatory test results are examined. Never refit, retune, or select the model using confirmatory test data.
+
+4. Replication metadata and inference targets
+Represent replication as independent attributes, not mutually exclusive categories. A run may use a historical schedule and also be an execution-level replication.
+
+Each run must record at least:
+
+experiment_id
+run_id
+historical_workload_fidelity
+workload_profile
+workload_realization_id
+execution_id
+replication_group_id
+campaign_phase
+random_seed, when applicable
+random_stream_id, when applicable
+workload_schedule_hash
+instrumentation_condition
+pair_id, when applicable
+Use exactly these historical-fidelity values:
+
+verified_original: The original schedule and material experimental conditions are established from authoritative evidence.
+partially_verified: Some material details remain unresolved.
+newly_designed: A deliberately new workload, not claimed to reproduce a historical profile.
+unknown: Available evidence does not establish workload identity or fidelity.
+Do not treat partially_verified as equivalent to verified_original. Do not label newly designed workloads as historical profiles A, B, or C.
+
+This assignment concerns historical replication and execution-level replication. Workload-realization replication is out of scope unless the original stochastic workload-generating process is established from authoritative evidence. Distinct seeds alone do not establish independence. Synthetic workloads may be used as software-test fixtures only and must be labeled synthetic.
+
+Every statistical report must identify its inference target:
+
+Historical reproducibility: Reproduction under verified historical conditions.
+Execution-level inference: Variability across fresh executions of a fixed workload.
+Workload-level inference: Variability across independently sampled workload realizations, only where the process is verified.
+Instrumentation comparison: The effect of the detailed event recorder on independently measured application behavior.
+Never use execution-level results to claim generalization across workload populations. Do not treat telemetry observations within one execution as independent experimental units.
+
+Configure replication counts rather than hardcoding them. Where feasible, begin with approximately 15 fresh executions per historical profile as a pilot for execution-level variance. This is not proof of population-level reliability.
+
+5. Primary predictive outcome and fixed evaluation grid
+The primary predictive outcome is the mean per-run NRMSE of the original modeled waiting-queue state over a fixed prediction horizon. Use the waiting-queue state if confirmed by the paper and original implementation.
+
+Before confirmatory results are examined, freeze and record:
+
+Model artifact and configuration.
+Primary state variable.
+Forecast origin.
+Prediction horizon.
+Evaluation interval and grid origin.
+Error and normalization definitions.
+Sampling and weighting conventions.
+Incomplete-trajectory rules.
+Statistical confidence level.
+Profile-specific inferential procedure.
+Use a common, uniformly spaced evaluation grid for every eligible test trajectory. Use the verified historical identification interval where possible. If the historical interval or prediction horizon cannot be verified, mark that limitation and establish a new configuration before confirmatory runs begin.
+
+For forecast origin (t_0), prediction horizon (H), and interval (\Delta t), require (K=H/\Delta t) to be a positive integer and define:
+
+[ t_k=t_0+k\Delta t,\qquad k=1,\ldots,K. ]
+
+The observation at (t_0) initializes the simulation but is excluded from the error calculation. Every eligible run must use these same (K) timestamps.
+
+Actual state on the grid
+Reconstruct actual queue occupancy from validated lifecycle events. Evaluate the right-continuous, piecewise-constant queue state directly at each evaluation timestamp; do not linearly interpolate between queue observations or extrapolate beyond the verified recording interval.
+
+Apply the documented event-ordering convention for simultaneous events. If ordering uncertainty could change the queue state at a primary evaluation timestamp, mark that state ambiguous and make the run ineligible for primary NRMSE. Do not impose arbitrary ordering or manually repair the event history.
+
+Predicted state on the grid
+Return predictions at exactly the primary evaluation timestamps. When using an adaptive integrator, use its dense-output capability or an equivalent documented method. Preserve original control-input sampling and zero-order-hold conventions. Account for control transitions during integration.
+
+Do not use future observed states to correct, interpolate, or reinitialize the prediction. Diagnostic metrics at other resolutions must remain separate from primary NRMSE.
+
+Primary weighting
+Give each evaluation sample equal weight. Because the grid is uniform, this gives uniform temporal weighting. Do not treat irregularly spaced observations as equally weighted samples in the primary metric.
+
+6. Training-derived normalization and NRMSE
+Derive normalization exclusively from the training executions used to fit the frozen model. Do not use validation or test observations to calculate or modify the primary normalization scale.
+
+Use run-balanced population standard deviation (ddof=0), so every eligible training execution has equal total weight, regardless of its length. Within each execution, each eligible observation has equal weight.
+
+For (R) training executions, state (j), and (n_r) eligible training observations in execution (r), define:
+
+[ \bar{x}{r,j}=\frac{1}{n_r}\sum{i=1}^{n_r}x_{r,i,j}, \qquad \mu_j=\frac{1}{R}\sum_{r=1}^{R}\bar{x}_{r,j}, ]
+
+[ s_j= \sqrt{ \frac{1}{R} \sum_{r=1}^{R} \frac{1}{n_r} \sum_{i=1}^{n_r}(x_{r,i,j}-\mu_j)^2 }. ]
+
+This variance includes both within-run and between-run variation. Calculate it after the prescribed training preprocessing and only over designated training intervals.
+
+Use a configurable absolute tolerance in canonical units; default to (\tau_j=10^{-12}) unless evidence or configuration justifies another value. If (s_j\leq\tau_j), report NRMSE as undefined and report absolute error separately. Never substitute an arbitrary denominator.
+
+Record training execution IDs, intervals, observation counts, weighting convention, preprocessing, (s_j), tolerance, and normalization schema version. Freeze and checksum the resulting normalization artifact before confirmatory testing.
+
+For run (r), state (j), and (K) evaluation samples:
+
+[ \operatorname{NRMSE}_{r,j}
+\frac{ \sqrt{\frac{1}{K}\sum_{k=1}^{K} \left(x_{r,j}(t_k)-\hat{x}_{r,j}(t_k)\right)^2} }{s_j}. ]
+
+Preserve the historical NRMSE calculation as a separately labeled result if its normalization differs. Do not substitute one definition for the other.
+
+7. Eligibility, failures, and exclusions
+Determine eligibility using rules fixed before confirmatory prediction results are examined. A run is eligible for primary NRMSE only if:
+
+Its required initial state is available.
+Actual observations cover the complete prediction horizon.
+Required control inputs are available under the original input convention.
+Event records and timestamps pass prespecified quality checks.
+No disqualifying telemetry gap or clock-integrity failure affects the horizon.
+Queue state is established throughout the horizon.
+Do not shorten an incomplete run’s horizon, fill missing actual values using future observations, or treat a shorter-horizon score as equivalent to the primary outcome.
+
+If simulation fails, diverges, or produces non-finite values before the horizon ends, record failure time and reason. Do not report ordinary complete-horizon NRMSE or silently omit the run. Report prediction failures separately.
+
+Distinguish:
+
+Application failures.
+Workload-generation failures.
+Telemetry-recording failures.
+Clock-integrity failures.
+Incomplete experiment duration.
+Invalid lifecycle histories.
+Numerical prediction failures.
+Retain genuine application failures as experimental outcomes, not ordinary telemetry exclusions.
+
+Report planned, completed, eligible, and ineligible runs, with counts and exclusion rates by profile, fidelity, replication group, instrumentation condition, and failure category. Investigate possible selection bias—for example, whether overload increases the chance of incomplete telemetry. Keep sensitivity analyses exploratory and separate from primary results. Never change eligibility rules retrospectively to improve model performance.
+
+8. Statistical summaries and sample-size planning
+For fixed-workload execution-level inference, the fresh application execution is the sampling unit. Report, by profile:
+
+Planned, completed, eligible, and ineligible counts.
+Individual per-run NRMSE values.
+Mean, median, and standard deviation.
+Two-sided 95% confidence interval for the mean.
+Exclusion rate.
+Numerical prediction-failure frequency.
+Use a Student’s (t)-based interval as the default when independent execution assumptions are reasonable. If runs share hardware sessions, time periods, or other common influences, record the blocking structure and use an appropriate blocked, clustered, or hierarchical method. Do not count observations within a run as independent replicates.
+
+Workload-level analyses, if authorized and supported by a verified process, must use independent workload realizations as sampling units. Executions nested within one realization do not increase the workload-level sample size.
+
+The confirmatory family for primary profile-specific outcomes consists of profiles A, B, and C. Use a prespecified family-wise error procedure, such as Holm correction, for confirmatory claims across profiles. Report descriptive estimates separately and do not select a profile after inspecting test results.
+
+For planning, pilot data may estimate execution-level variance, paired instrumentation differences, block effects, and—only when supported—workload-level variance. Approximate planning formulas may be used:
+
+[ n\approx\left(\frac{z_{1-\alpha/2}s}{h}\right)^2 ]
+
+for confidence-interval half-width (h), and
+
+[ n\approx\left( \frac{(z_{1-\alpha/2}+z_{1-\beta})s_d}{\delta} \right)^2 ]
+
+for a paired comparison with paired-difference standard deviation (s_d), meaningful effect (\delta), and target power (1-\beta).
+
+These are preliminary approximations. Round sample sizes upward, use small-sample or simulation-based methods when appropriate, and account for clustering and the actual independent sampling unit. Do not invent the desired precision or meaningful effect. If the research team has not specified them, report pilot estimates and mark final sample-size determination unresolved.
+
+Keep pilot and confirmatory analyses distinguishable.
+
+9. Lifecycle events, clocks, and event recording
+Inspect the actual implementation before defining lifecycle semantics. Distinguish offered, accepted, rejected, enqueued, service-started, completed, cancelled, and aborted events. Do not equate acceptance with enqueueing or service start unless the implementation establishes and tests that invariant.
+
+Implement only supported transitions. For each supported transition, document its meaning, valid preceding states, resulting state, and queue-balance effect; test valid and invalid transitions. Unsupported transitions must produce an explicit finding, not an approximation.
+
+Each event must include:
+
+run_id
+job_id
+event_id
+event_type
+event_schema_version
+timestamp_utc
+monotonic_ns
+clock_domain_id
+producer_id
+sequence_number
+worker_id, where applicable
+Where available, also include previous/resulting state, causal parent event ID, trace ID, and span ID.
+
+Assign timestamps and sequence numbers at event generation, before buffering. Preserve generation order when writing buffered events. Detect duplicates, missing sequence numbers, dropped records, and invalid transitions. Prefer buffered recording and flushing outside the measured critical operation.
+
+Use monotonic clocks for durations and UTC timestamps for provenance. Do not assume UTC provides precise cross-process or cross-host ordering. Record clock source, domain, calibration, estimated offset, uncertainty, and calibration time where clocks must be compared. If ordering cannot be established within uncertainty, mark it ambiguous; do not invent chronology.
+
+10. Offered and accepted arrivals
+Record offered arrivals directly from the workload generator and accepted arrivals independently from the admission mechanism. Preserve the original model’s input convention; do not silently switch between offered and accepted inputs.
+
+For each documented half-open time bin (k), calculate:
+
+[ A_k^{(o)}=\text{offered arrivals},\qquad A_k^{(a)}=\text{accepted arrivals},\qquad \Delta A_k=A_k^{(o)}-A_k^{(a)}. ]
+
+Report mean absolute bin discrepancy, root mean squared discrepancy, maximum absolute discrepancy, cumulative discrepancy, overall acceptance ratio, relative discrepancy where defined, and offer-to-acceptance delay distribution.
+
+[ r_a=\frac{\sum_k A_k^{(a)}}{\sum_k A_k^{(o)}}. ]
+
+When offered arrivals are zero, relative discrepancy is undefined; report absolute discrepancy. Do not treat acceptance in a later bin as inconsistent merely because the corresponding offer occurred earlier. Match jobs by ID where possible and identify missing records, duplicate admissions, unmatched jobs, and delays.
+
+Record bin origin, width, timezone, half-open interval convention, and final partial-bin treatment. Plot offered and accepted counts on identical axes and provide a separate discrepancy plot.
+
+11. Queue reconstruction and conservation
+Represent these states separately:
+
+(P(t)): accepted jobs not yet enqueued or directly dispatched.
+(Q(t)): waiting jobs.
+(B(t)): jobs in service.
+(N(t)=P(t)+Q(t)+B(t)): accepted unfinished jobs.
+Track cumulative accepted jobs (A), enqueues (E), queue service starts (S_q), direct service starts (S_d), completions (D), cancellations before queue entry or direct service (C_p), waiting-queue cancellations (C_q), and service aborts (C_s).
+
+For supported transitions, check:
+
+[ P(t)=P(0)+A(t)-E(t)-S_d(t)-C_p(t), ]
+
+[ Q(t)=Q(0)+E(t)-S_q(t)-C_q(t), ]
+
+[ B(t)=B(0)+S_q(t)+S_d(t)-D(t)-C_s(t), ]
+
+[ N(t)=N(0)+A(t)-D(t)-C_p(t)-C_q(t)-C_s(t). ]
+
+Adapt balances only to actual supported lifecycle transitions and document the changes. For one worker, verify (0\leq B(t)\leq1).
+
+For enqueue-then-service-start jobs, reconstruct:
+
+[ Q(t)=\sum_i \mathbf{1}{[t{q,i},t_{s,i})}(t). ]
+
+Account separately for direct service and supported cancellations. Do not silently repair inconsistent histories.
+
+Implement a reusable module that loads events, validates identities and lifecycles, reconstructs job states, queue and service occupancy, checks conservation, reports incomplete or inconsistent histories, and produces sampled datasets.
+
+Use a right-continuous state convention, evaluated after unambiguously ordered events at a timestamp. Preserve event-level and sampled maxima separately.
+
+Calculate time-weighted mean and variance, integrated occupancy, time above configurable thresholds, and recovery time. Do not treat irregular observations as equally weighted.
+
+For burst experiments, define transition start/end, baseline queue level, recovery tolerance (\epsilon), and stabilization period. Recovery is the earliest time after transition end when:
+
+[ Q(t)\leq Q_{\mathrm{baseline}}+\epsilon ]
+
+and remains so for the configured stabilization period. If a profile lacks a defined transition or baseline, mark recovery time not applicable.
+
+Preserve historical one-second sampling. Where instrumentation supports it, also produce event-level, 10 ms, and 100 ms representations. Do not claim finer sampling inherently means greater accuracy. Compare effects on peaks, means, integrated occupancy, recovery, and prediction error.
+
+12. Service-capacity calibration
+Implement a separate service-only calibration using the original processing operation. Preserve the nominal configured 55 ms duration; calibration must not silently change it.
+
+Measure individual service durations with monotonic timestamps and retain job IDs, worker IDs, execution IDs, workload level, and available resource measurements. Include below-, near-, and above-nominal-capacity calibration conditions as new calibration conditions, not replacements for profiles A–C. Define warm-up and measurement intervals and exclude warm-up from primary service statistics.
+
+Report mean, median, standard deviation, 95th percentile, coefficient of variation, worker busy time, empirical service rate, and confidence intervals. Calculate:
+
+[ \widehat{\mu}_{\mathrm{busy}}
+\frac{\text{completed jobs}}{\text{total worker busy time}}, \qquad \widehat{\mu}_s=\frac{1}{\overline{s}}. ]
+
+Keep configured, independently measured, and model-inferred capacity estimates separate. Do not calibrate on test queueing runs and evaluate on those same runs. Investigate workload dependence.
+
+13. Controlled instrumentation-overhead experiment
+Assess event-recorder impact in a separate controlled experiment.
+
+Control: Original instrumentation without the additional detailed lifecycle recorder.
+Treatment: Original instrumentation with the detailed recorder enabled.
+Keep application, workload, worker, service duration, runtime settings, and measurement duration equivalent. Use fresh application executions. Where possible, replay the same deterministic schedule or matched workload realization. Randomize condition order within blocks where practical and record pair ID, workload, run IDs, execution order, randomization, and environment.
+
+Measure both conditions using common, independent observations that do not depend on the treatment-only recorder. Prefer external workload-generator timestamps, externally measured completion counts, and independent operating-system resource measurements. Do not use treatment-only service timestamps to claim a direct comparison when control has no equivalent data.
+
+Primary instrumentation outcome:
+
+[ \text{Throughput}= \frac{\text{completed jobs}}{\text{measured experiment duration}}. ]
+
+Secondary outcomes may include completed-request latency, 95th-percentile latency, acceptance/rejection ratio, CPU and memory utilization, and experiment duration. Use identical external boundaries for latency in both conditions. Report rejected, timed-out, and incomplete requests alongside latency.
+
+For matched pair (r), calculate:
+
+[ d_r=Y_{\mathrm{instrumented},r}-Y_{\mathrm{control},r}, ]
+
+where (Y) is run-level throughput. Report mean and median paired differences, standard deviation, confidence interval, number of valid pairs, and paired-difference distribution. Analyze matched pairs as units, not requests or time points. Keep this experiment separate from primary predictive outcomes. Instrumentation results must not change or adjust primary NRMSE.
+
+14. Experiment manifests and immutable artifacts
+Every execution must produce a versioned manifest recording:
+
+Experiment and run IDs; fidelity; profile; workload realization; execution and replication group; phase; seed/stream; schedule hash; instrumentation condition and pair ID.
+Repository URL, commit SHA, working-tree cleanliness, relevant uncommitted changes, and relevant diff checksum.
+OS, CPU, memory, Python and dependency versions, runtime configuration, and container digest if applicable.
+Worker count, policy, service duration, profile/schedule, warm-up, sampling, instrumentation, clock details, randomization, and pairing.
+Raw event and telemetry paths, schema versions, checksums, reconstruction version, and data-quality status.
+A clean working tree is preferred but not mandatory. A commit SHA alone does not identify a run made from a dirty tree. Do not store secrets or credentials.
+
+Raw observations must not be silently overwritten. Use unique run IDs, write-once output directories, atomic finalization, SHA-256 checksums, and manifest-based integrity verification. Fail rather than overwrite an existing raw-run directory. Analysis must read raw data without modifying it; derived results go to separate versioned outputs.
+
+15. Training, validation, test, and predictive workflow
+Assign complete executions to training, validation, and test partitions before model fitting. Training identifies equations; validation supports only prespecified decisions; test remains untouched until the model, preprocessing, normalization, and evaluation protocol are frozen.
+
+Keep all executions sharing a workload realization in one partition. Historical held-out data are not automatically untouched confirmatory data; establish whether they influenced model selection. If they did, collect new confirmatory executions.
+
+The validation workflow must accept multiple independent trajectories, each with run ID, workload realization ID, initial state, controls, observed states, sampling interval, forecast origin, and horizon. Simulate each independently. Do not concatenate experiments or reinitialize using future observations.
+
+Preserve the historical known-input forecasting convention. Label forecasts using actual future arrival schedules as oracle_input or known_input; do not describe them as predictions of unknown future demand.
+
+Use one authoritative evaluation implementation for actual states, simulated predictions, eligibility, normalization, and primary NRMSE. Do not allow separate analysis paths to use different interpolation or sampling conventions.
+
+For each eligible run, report historical NRMSE, training-normalized primary NRMSE, MAE, maximum absolute error, divergence time, constraint violations, and numerical integration failures. Report results by profile, including individual values, summary statistics, confidence intervals, planned/completed/eligible/ineligible counts, exclusions, and prediction-failure frequency.
+
+16. Reporting and artifacts
+Produce machine-readable and human-readable reports containing:
+
+Historical baseline and protocol fidelity.
+Experiment configuration, replication structure, inference target, and provenance completeness.
+Arrival agreement and admission delay.
+Service calibration and instrumentation-overhead findings.
+Event reconstruction, queue statistics, temporal-resolution comparisons, and data-quality findings.
+Identified equations and model artifact identity.
+Training normalization and evaluation-grid definitions.
+Per-run predictive results and statistical summaries.
+Eligibility, exclusion, and failure classifications.
+Blocked/unverified dependencies, deviations, limitations, and conclusions.
+Produce plots for offered versus accepted arrivals, arrival discrepancies, admission delays, service durations and capacity, event-level and sampled queues, actual versus predicted trajectories, prediction error over time, instrumentation paired differences, and per-run prediction errors.
+
+Every figure must identify conditions, profile, sampling interval, units, and aggregation level. Every statistical conclusion must name its inference target.
+
+Keep raw and derived artifacts separate and adapt the directory structure to repository conventions. Raw artifacts remain immutable.
+
+17. Test-driven development and required tests
+Use red-green-refactor for observable behavior: write a test, confirm it fails for the intended reason, implement the smallest change, run relevant tests, then refactor.
+
+Test observable properties, invariants, conservation, deterministic behavior, and round trips—not merely internal formulas.
+
+At minimum, add automated tests for:
+
+Allowed fidelity values, replication metadata, deterministic schedules, and nested execution relationships.
+Every supported lifecycle transition, invalid/unsupported transitions, duplicate events, IDs, and ordering.
+Hand-calculated queue, service, total-work, cancellation, and direct-service histories.
+Conservation equations, incomplete histories, and single-worker occupancy.
+Clock domains, uncertainty, ordering ambiguity, buffering, and immunity to wall-clock changes.
+Arrival discrepancies, delayed admission, zero-offer bins, partial bins, and job matching.
+Half-open bins, right-continuity, event versus sampled maxima, time-weighted statistics, and recovery.
+Service durations, busy-time estimates, idle periods, and invalid service sequences.
+Instrumentation control/treatment distinction, workload matching, order recording, common measurements, paired differences, and separation from primary NRMSE.
+Training-only, run-balanced normalization, population convention, tolerance, provenance, and invariance to test-data changes.
+Fixed evaluation timestamps, excluded forecast origin, event-derived actual values, predictions at exact timestamps, control transitions, incomplete-run handling, and diagnostic-metric separation.
+Execution-level inference units, confidence-interval procedure, clustering, workload-level restrictions, upward sample-size rounding, and multiplicity handling.
+Manifest validation, dirty source provenance, checksum verification, write-once raw files, read-only analysis, and repeatable reanalysis.
+No test-data leakage, per-run initial conditions, known synthetic trajectories, and preserved eligibility/failure classifications.
+Use property-based tests where useful, especially for lifecycle transitions, queue conservation, determinism, and statistical invariants.
+
+18. Acceptance criteria
+The assignment is complete when:
+
+Historical conditions are verified or explicitly marked unverified; no substitute workload is presented as historical.
+Replication metadata and statistical interpretations distinguish executions from workload realizations.
+Sample-size planning uses the correct sampling unit and acknowledges unresolved design inputs.
+Event semantics, clocks, and queue balances are explicit and tested.
+Arrival streams, queue states, and service capacity are measured independently and preserved.
+Instrumentation impact is assessed using control and treatment conditions with common external measurements.
+The frozen model and original SINDy configuration are preserved; test data cannot influence fitting or selection.
+Training normalization follows the defined run-balanced population formula and uses training data only.
+Primary NRMSE uses one fixed grid and identical timestamps, with prespecified eligibility and exclusion reporting.
+Numerical failures and application failures are not silently discarded.
+Raw artifacts are checksummed, write-once, and reanalyzable.
+Existing tests pass or pre-existing failures are documented; new behavior has automated coverage.
+CPU-only development remains supported where the existing project supports it.
+Missing historical information produces explicit blocked or unverified status.
+19. Execution order and deliverables
+Proceed in this order:
+
+Inspect repository, paper, experimental source, and archived data.
+Produce an evidence inventory of verified and unresolved settings.
+Establish baseline tests, repository state, and any reproducible historical baseline.
+Define replication metadata, inference targets, primary outcome, grid, model artifact, and eligibility rules.
+Define training normalization and statistical plan.
+Establish lifecycle and clock semantics.
+Write lifecycle and conservation tests.
+Implement event recording, queue reconstruction, clock handling, arrival analysis, and sampling.
+Implement service calibration and the controlled instrumentation experiment.
+Implement manifests, checksums, and immutable artifacts.
+Implement reproducible execution and integrate with the original SINDy pipeline.
+Implement fixed-grid validation and statistical reporting.
+Run the complete automated suite and a smoke experiment.
+Inspect events, balances, timestamps, normalization, model identity, and checksums.
+Report results and blocked dependencies.
+Provide:
+
+Repository investigation and evidence inventory.
+Implementation summary and changed-file list.
+Replication and statistical design.
+Event, manifest, and clock specifications.
+Queue equations and sampling/recovery conventions.
+Service-calibration and instrumentation-comparison methods and results.
+Model artifact and training-normalization provenance.
+Primary metric and evaluation-grid specification.
+Eligibility and exclusion report.
+Statistical analysis and test results.
+Configuration and execution instructions.
+Smoke-test results, if run.
+Limitations, blocked dependencies, and recommended full-campaign procedure.
+Distinguish implemented, tested, integration-tested, smoke-tested, completed historical replications, completed execution replications, confirmatory findings, and blocked or unverified work.
+
+Do not generate substitute workloads under original profile identifiers. Do not claim historical replication without evidence. Do not claim improved predictive performance until independent test executions have been collected and evaluated.
+
+20. Scientific interpretation
+The framework must help distinguish discrepancies caused by:
+
+Inaccurate offered-arrival inputs.
+Admission delays.
+Service-capacity estimation errors.
+Incomplete or inconsistent event histories.
+Temporal-resolution limitations.
+Instrumentation interference.
+Model parameter error.
+Structural inadequacy of the identified equations.
+State which conclusions are supported by historical reproducibility, execution-level replication, and—only where justified—independently sampled workload realizations. The goal is an auditable experiment that explains why the identified equations succeed or fail and what further evidence is required before making reliability claims.

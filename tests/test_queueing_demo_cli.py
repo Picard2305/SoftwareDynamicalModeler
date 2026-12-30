@@ -24,6 +24,7 @@ def test_module_cli_help_describes_app_configuration():
     assert "--run-id" in result.stdout
     assert "--workers" in result.stdout
     assert "--sampling-interval" in result.stdout
+    assert "--clock-anchor-interval" in result.stdout
 
 
 def test_existing_output_directory_returns_actionable_error_without_overwrite(tmp_path):

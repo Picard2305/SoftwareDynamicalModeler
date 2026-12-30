@@ -1,0 +1,42 @@
+{
+  "cutoff_snapshot_replay": {
+    "matches_duplicated": true,
+    "matches_reversed": true,
+    "matches_saved": true
+  },
+  "cutoff_unix_ns": 1798333832691448200,
+  "evaluation_lateness_ms": 5000,
+  "existing_captures_preserved": true,
+  "expired_publisher_records": 0,
+  "full_capture_replay": {
+    "matches_duplicated": true,
+    "matches_reversed": true,
+    "matches_saved": true
+  },
+  "independently_verified_successes": 24,
+  "late_ids": [
+    "collector_outage-0008",
+    "collector_outage-0009",
+    "collector_outage-0010",
+    "collector_outage-0011",
+    "collector_outage-0012",
+    "collector_outage-0013",
+    "collector_outage-0014",
+    "collector_outage-0015",
+    "collector_outage-0016",
+    "collector_outage-0017",
+    "collector_outage-0018",
+    "collector_outage-0019",
+    "collector_outage-0020",
+    "collector_outage-0021",
+    "collector_outage-0022",
+    "collector_outage-0023"
+  ],
+  "late_outcomes": 16,
+  "late_outcomes_change_evaluation": false,
+  "on_time_outcomes": 8,
+  "on_time_share_of_full_cohort_percent": 33.333,
+  "preserved_capture_files": 325,
+  "verdict_after_restart": "insufficient_evidence",
+  "verdict_at_cutoff": "insufficient_evidence"
+}

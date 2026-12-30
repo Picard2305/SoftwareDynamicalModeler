@@ -1,0 +1,1538 @@
+{
+  "collector_control": {
+    "operations": [
+      {
+        "accepted_ns": 1798336053690147900,
+        "attempt": 1,
+        "available_ns": 1798336053690147900,
+        "lease_until_ns": 1798336056790802500,
+        "operation_id": "collector_control-0000",
+        "queued_ns": 1798336053690147900,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336053702337500,
+        "attempt": 1,
+        "available_ns": 1798336053702337500,
+        "lease_until_ns": 1798336056802341500,
+        "operation_id": "collector_control-0001",
+        "queued_ns": 1798336053702337500,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336053717767000,
+        "attempt": 1,
+        "available_ns": 1798336053717767000,
+        "lease_until_ns": 1798336056807266700,
+        "operation_id": "collector_control-0002",
+        "queued_ns": 1798336053717767000,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336053732345500,
+        "attempt": 1,
+        "available_ns": 1798336053732345500,
+        "lease_until_ns": 1798336056818154700,
+        "operation_id": "collector_control-0003",
+        "queued_ns": 1798336053732345500,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336053747572000,
+        "attempt": 1,
+        "available_ns": 1798336053747572000,
+        "lease_until_ns": 1798336056824504600,
+        "operation_id": "collector_control-0004",
+        "queued_ns": 1798336053747572000,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336053762295300,
+        "attempt": 1,
+        "available_ns": 1798336053762295300,
+        "lease_until_ns": 1798336056830515500,
+        "operation_id": "collector_control-0005",
+        "queued_ns": 1798336053762295300,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336053777767900,
+        "attempt": 1,
+        "available_ns": 1798336053777767900,
+        "lease_until_ns": 1798336056838193200,
+        "operation_id": "collector_control-0006",
+        "queued_ns": 1798336053777767900,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336053792543300,
+        "attempt": 1,
+        "available_ns": 1798336053792543300,
+        "lease_until_ns": 1798336056845298900,
+        "operation_id": "collector_control-0007",
+        "queued_ns": 1798336053792543300,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336053807923100,
+        "attempt": 1,
+        "available_ns": 1798336053807923100,
+        "lease_until_ns": 1798336056853907200,
+        "operation_id": "collector_control-0008",
+        "queued_ns": 1798336053807923100,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336053822562300,
+        "attempt": 1,
+        "available_ns": 1798336053822562300,
+        "lease_until_ns": 1798336056860887600,
+        "operation_id": "collector_control-0009",
+        "queued_ns": 1798336053822562300,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336053838211800,
+        "attempt": 1,
+        "available_ns": 1798336053838211800,
+        "lease_until_ns": 1798336056868347200,
+        "operation_id": "collector_control-0010",
+        "queued_ns": 1798336053838211800,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336053852352500,
+        "attempt": 1,
+        "available_ns": 1798336053852352500,
+        "lease_until_ns": 1798336056879306300,
+        "operation_id": "collector_control-0011",
+        "queued_ns": 1798336053852352500,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336053867464400,
+        "attempt": 1,
+        "available_ns": 1798336053867464400,
+        "lease_until_ns": 1798336056884390800,
+        "operation_id": "collector_control-0012",
+        "queued_ns": 1798336053867464400,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336053882485800,
+        "attempt": 1,
+        "available_ns": 1798336053882485800,
+        "lease_until_ns": 1798336056895844300,
+        "operation_id": "collector_control-0013",
+        "queued_ns": 1798336053882485800,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336053897945500,
+        "attempt": 1,
+        "available_ns": 1798336053897945500,
+        "lease_until_ns": 1798336056905871300,
+        "operation_id": "collector_control-0014",
+        "queued_ns": 1798336053897945500,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336053912488500,
+        "attempt": 1,
+        "available_ns": 1798336053912488500,
+        "lease_until_ns": 1798336056912262500,
+        "operation_id": "collector_control-0015",
+        "queued_ns": 1798336053912488500,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336053927906100,
+        "attempt": 1,
+        "available_ns": 1798336053927906100,
+        "lease_until_ns": 1798336056918874100,
+        "operation_id": "collector_control-0016",
+        "queued_ns": 1798336053927906100,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336053942463300,
+        "attempt": 1,
+        "available_ns": 1798336053942463300,
+        "lease_until_ns": 1798336056925271400,
+        "operation_id": "collector_control-0017",
+        "queued_ns": 1798336053942463300,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336053957614300,
+        "attempt": 1,
+        "available_ns": 1798336053957614300,
+        "lease_until_ns": 1798336056932321400,
+        "operation_id": "collector_control-0018",
+        "queued_ns": 1798336053957614300,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336053972379700,
+        "attempt": 1,
+        "available_ns": 1798336053972379700,
+        "lease_until_ns": 1798336056943143000,
+        "operation_id": "collector_control-0019",
+        "queued_ns": 1798336053972379700,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336053987830700,
+        "attempt": 1,
+        "available_ns": 1798336053987830700,
+        "lease_until_ns": 1798336056952704100,
+        "operation_id": "collector_control-0020",
+        "queued_ns": 1798336053987830700,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336054002856800,
+        "attempt": 1,
+        "available_ns": 1798336054002856800,
+        "lease_until_ns": 1798336056959586500,
+        "operation_id": "collector_control-0021",
+        "queued_ns": 1798336054002856800,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336054017476800,
+        "attempt": 1,
+        "available_ns": 1798336054017476800,
+        "lease_until_ns": 1798336056968537200,
+        "operation_id": "collector_control-0022",
+        "queued_ns": 1798336054017476800,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336054032531900,
+        "attempt": 1,
+        "available_ns": 1798336054032531900,
+        "lease_until_ns": 1798336056976005200,
+        "operation_id": "collector_control-0023",
+        "queued_ns": 1798336054032531900,
+        "state": "done",
+        "token": 1
+      }
+    ],
+    "reports": [
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336055805357500,
+        "operation_id": "collector_control-0000"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336055816146400,
+        "operation_id": "collector_control-0001"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336055822899800,
+        "operation_id": "collector_control-0002"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336055829028000,
+        "operation_id": "collector_control-0003"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336055835850000,
+        "operation_id": "collector_control-0004"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336055843416000,
+        "operation_id": "collector_control-0005"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336055851542900,
+        "operation_id": "collector_control-0006"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336055859406500,
+        "operation_id": "collector_control-0007"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336055866546100,
+        "operation_id": "collector_control-0008"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336055877769500,
+        "operation_id": "collector_control-0009"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336055882933500,
+        "operation_id": "collector_control-0010"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336055894437000,
+        "operation_id": "collector_control-0011"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336055903568000,
+        "operation_id": "collector_control-0012"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336055910727200,
+        "operation_id": "collector_control-0013"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336055917242600,
+        "operation_id": "collector_control-0014"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336055923679700,
+        "operation_id": "collector_control-0015"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336055930638900,
+        "operation_id": "collector_control-0016"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336055941214200,
+        "operation_id": "collector_control-0017"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336055950785700,
+        "operation_id": "collector_control-0018"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336055957777300,
+        "operation_id": "collector_control-0019"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336055966883800,
+        "operation_id": "collector_control-0020"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336055974181300,
+        "operation_id": "collector_control-0021"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336055980464900,
+        "operation_id": "collector_control-0022"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336055985192000,
+        "operation_id": "collector_control-0023"
+      }
+    ],
+    "transitions": [
+      {
+        "event_ns": 1798336055805357500,
+        "operation_id": "collector_control-0000",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336055816146400,
+        "operation_id": "collector_control-0001",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336055822899800,
+        "operation_id": "collector_control-0002",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336055829028000,
+        "operation_id": "collector_control-0003",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336055835850000,
+        "operation_id": "collector_control-0004",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336055843416000,
+        "operation_id": "collector_control-0005",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336055851542900,
+        "operation_id": "collector_control-0006",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336055859406500,
+        "operation_id": "collector_control-0007",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336055866546100,
+        "operation_id": "collector_control-0008",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336055877769500,
+        "operation_id": "collector_control-0009",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336055882933500,
+        "operation_id": "collector_control-0010",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336055894437000,
+        "operation_id": "collector_control-0011",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336055903568000,
+        "operation_id": "collector_control-0012",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336055910727200,
+        "operation_id": "collector_control-0013",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336055917242600,
+        "operation_id": "collector_control-0014",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336055923679700,
+        "operation_id": "collector_control-0015",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336055930638900,
+        "operation_id": "collector_control-0016",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336055941214200,
+        "operation_id": "collector_control-0017",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336055950785700,
+        "operation_id": "collector_control-0018",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336055957777300,
+        "operation_id": "collector_control-0019",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336055966883800,
+        "operation_id": "collector_control-0020",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336055974181300,
+        "operation_id": "collector_control-0021",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336055980464900,
+        "operation_id": "collector_control-0022",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336055985192000,
+        "operation_id": "collector_control-0023",
+        "outcome": "success",
+        "sequence": 1
+      }
+    ]
+  },
+  "collector_post_cutoff": {
+    "operations": [
+      {
+        "accepted_ns": 1798336062923318800,
+        "attempt": 1,
+        "available_ns": 1798336062923318800,
+        "lease_until_ns": 1798336066123368400,
+        "operation_id": "collector_post_cutoff-0000",
+        "queued_ns": 1798336062923318800,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336062936582700,
+        "attempt": 1,
+        "available_ns": 1798336062936582700,
+        "lease_until_ns": 1798336066127202800,
+        "operation_id": "collector_post_cutoff-0001",
+        "queued_ns": 1798336062936582700,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336062951647600,
+        "attempt": 1,
+        "available_ns": 1798336062951647600,
+        "lease_until_ns": 1798336066138276200,
+        "operation_id": "collector_post_cutoff-0002",
+        "queued_ns": 1798336062951647600,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336062966826500,
+        "attempt": 1,
+        "available_ns": 1798336062966826500,
+        "lease_until_ns": 1798336066145341300,
+        "operation_id": "collector_post_cutoff-0003",
+        "queued_ns": 1798336062966826500,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336062981446000,
+        "attempt": 1,
+        "available_ns": 1798336062981446000,
+        "lease_until_ns": 1798336066154812600,
+        "operation_id": "collector_post_cutoff-0004",
+        "queued_ns": 1798336062981446000,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336062996682400,
+        "attempt": 1,
+        "available_ns": 1798336062996682400,
+        "lease_until_ns": 1798336066163805200,
+        "operation_id": "collector_post_cutoff-0005",
+        "queued_ns": 1798336062996682400,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336063011763100,
+        "attempt": 1,
+        "available_ns": 1798336063011763100,
+        "lease_until_ns": 1798336066171252000,
+        "operation_id": "collector_post_cutoff-0006",
+        "queued_ns": 1798336063011763100,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336063026622300,
+        "attempt": 1,
+        "available_ns": 1798336063026622300,
+        "lease_until_ns": 1798336066183888500,
+        "operation_id": "collector_post_cutoff-0007",
+        "queued_ns": 1798336063026622300,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336063041698100,
+        "attempt": 1,
+        "available_ns": 1798336063041698100,
+        "lease_until_ns": 1798336066190694500,
+        "operation_id": "collector_post_cutoff-0008",
+        "queued_ns": 1798336063041698100,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336063056924700,
+        "attempt": 1,
+        "available_ns": 1798336063056924700,
+        "lease_until_ns": 1798336066197124300,
+        "operation_id": "collector_post_cutoff-0009",
+        "queued_ns": 1798336063056924700,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336063071688600,
+        "attempt": 1,
+        "available_ns": 1798336063071688600,
+        "lease_until_ns": 1798336066205217500,
+        "operation_id": "collector_post_cutoff-0010",
+        "queued_ns": 1798336063071688600,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336063086605600,
+        "attempt": 1,
+        "available_ns": 1798336063086605600,
+        "lease_until_ns": 1798336066214963800,
+        "operation_id": "collector_post_cutoff-0011",
+        "queued_ns": 1798336063086605600,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336063101719300,
+        "attempt": 1,
+        "available_ns": 1798336063101719300,
+        "lease_until_ns": 1798336066223360800,
+        "operation_id": "collector_post_cutoff-0012",
+        "queued_ns": 1798336063101719300,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336063116972600,
+        "attempt": 1,
+        "available_ns": 1798336063116972600,
+        "lease_until_ns": 1798336066233025300,
+        "operation_id": "collector_post_cutoff-0013",
+        "queued_ns": 1798336063116972600,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336063131437200,
+        "attempt": 1,
+        "available_ns": 1798336063131437200,
+        "lease_until_ns": 1798336066242352100,
+        "operation_id": "collector_post_cutoff-0014",
+        "queued_ns": 1798336063131437200,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336063146813300,
+        "attempt": 1,
+        "available_ns": 1798336063146813300,
+        "lease_until_ns": 1798336066250264100,
+        "operation_id": "collector_post_cutoff-0015",
+        "queued_ns": 1798336063146813300,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336063161651200,
+        "attempt": 1,
+        "available_ns": 1798336063161651200,
+        "lease_until_ns": 1798336066256827100,
+        "operation_id": "collector_post_cutoff-0016",
+        "queued_ns": 1798336063161651200,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336063176830800,
+        "attempt": 1,
+        "available_ns": 1798336063176830800,
+        "lease_until_ns": 1798336066267189000,
+        "operation_id": "collector_post_cutoff-0017",
+        "queued_ns": 1798336063176830800,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336063192005800,
+        "attempt": 1,
+        "available_ns": 1798336063192005800,
+        "lease_until_ns": 1798336066274547500,
+        "operation_id": "collector_post_cutoff-0018",
+        "queued_ns": 1798336063192005800,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336063206797500,
+        "attempt": 1,
+        "available_ns": 1798336063206797500,
+        "lease_until_ns": 1798336066283637800,
+        "operation_id": "collector_post_cutoff-0019",
+        "queued_ns": 1798336063206797500,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336063221356400,
+        "attempt": 1,
+        "available_ns": 1798336063221356400,
+        "lease_until_ns": 1798336066288609000,
+        "operation_id": "collector_post_cutoff-0020",
+        "queued_ns": 1798336063221356400,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336063236525400,
+        "attempt": 1,
+        "available_ns": 1798336063236525400,
+        "lease_until_ns": 1798336066296441700,
+        "operation_id": "collector_post_cutoff-0021",
+        "queued_ns": 1798336063236525400,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336063251573300,
+        "attempt": 1,
+        "available_ns": 1798336063251573300,
+        "lease_until_ns": 1798336066303832400,
+        "operation_id": "collector_post_cutoff-0022",
+        "queued_ns": 1798336063251573300,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336063266894200,
+        "attempt": 1,
+        "available_ns": 1798336063266894200,
+        "lease_until_ns": 1798336066309232600,
+        "operation_id": "collector_post_cutoff-0023",
+        "queued_ns": 1798336063266894200,
+        "state": "done",
+        "token": 1
+      }
+    ],
+    "reports": [
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336065136241200,
+        "operation_id": "collector_post_cutoff-0000"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336065142528200,
+        "operation_id": "collector_post_cutoff-0001"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336065152118200,
+        "operation_id": "collector_post_cutoff-0002"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336065161799700,
+        "operation_id": "collector_post_cutoff-0003"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336065169541700,
+        "operation_id": "collector_post_cutoff-0004"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336065181677000,
+        "operation_id": "collector_post_cutoff-0005"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336065189186500,
+        "operation_id": "collector_post_cutoff-0006"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336065194769800,
+        "operation_id": "collector_post_cutoff-0007"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336065203607800,
+        "operation_id": "collector_post_cutoff-0008"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336065212882000,
+        "operation_id": "collector_post_cutoff-0009"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336065221699800,
+        "operation_id": "collector_post_cutoff-0010"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336065230811300,
+        "operation_id": "collector_post_cutoff-0011"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336065240785100,
+        "operation_id": "collector_post_cutoff-0012"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336065248378400,
+        "operation_id": "collector_post_cutoff-0013"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336065255379800,
+        "operation_id": "collector_post_cutoff-0014"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336065264522700,
+        "operation_id": "collector_post_cutoff-0015"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336065273102100,
+        "operation_id": "collector_post_cutoff-0016"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336065281599600,
+        "operation_id": "collector_post_cutoff-0017"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336065287119000,
+        "operation_id": "collector_post_cutoff-0018"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336065293272100,
+        "operation_id": "collector_post_cutoff-0019"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336065301808000,
+        "operation_id": "collector_post_cutoff-0020"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336065307614200,
+        "operation_id": "collector_post_cutoff-0021"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336065315935700,
+        "operation_id": "collector_post_cutoff-0022"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336065321675400,
+        "operation_id": "collector_post_cutoff-0023"
+      }
+    ],
+    "transitions": [
+      {
+        "event_ns": 1798336065136241200,
+        "operation_id": "collector_post_cutoff-0000",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336065142528200,
+        "operation_id": "collector_post_cutoff-0001",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336065152118200,
+        "operation_id": "collector_post_cutoff-0002",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336065161799700,
+        "operation_id": "collector_post_cutoff-0003",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336065169541700,
+        "operation_id": "collector_post_cutoff-0004",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336065181677000,
+        "operation_id": "collector_post_cutoff-0005",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336065189186500,
+        "operation_id": "collector_post_cutoff-0006",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336065194769800,
+        "operation_id": "collector_post_cutoff-0007",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336065203607800,
+        "operation_id": "collector_post_cutoff-0008",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336065212882000,
+        "operation_id": "collector_post_cutoff-0009",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336065221699800,
+        "operation_id": "collector_post_cutoff-0010",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336065230811300,
+        "operation_id": "collector_post_cutoff-0011",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336065240785100,
+        "operation_id": "collector_post_cutoff-0012",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336065248378400,
+        "operation_id": "collector_post_cutoff-0013",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336065255379800,
+        "operation_id": "collector_post_cutoff-0014",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336065264522700,
+        "operation_id": "collector_post_cutoff-0015",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336065273102100,
+        "operation_id": "collector_post_cutoff-0016",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336065281599600,
+        "operation_id": "collector_post_cutoff-0017",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336065287119000,
+        "operation_id": "collector_post_cutoff-0018",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336065293272100,
+        "operation_id": "collector_post_cutoff-0019",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336065301808000,
+        "operation_id": "collector_post_cutoff-0020",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336065307614200,
+        "operation_id": "collector_post_cutoff-0021",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336065315935700,
+        "operation_id": "collector_post_cutoff-0022",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336065321675400,
+        "operation_id": "collector_post_cutoff-0023",
+        "outcome": "success",
+        "sequence": 1
+      }
+    ]
+  },
+  "collector_recovery": {
+    "operations": [
+      {
+        "accepted_ns": 1798336057599979100,
+        "attempt": 1,
+        "available_ns": 1798336057599979100,
+        "lease_until_ns": 1798336060776610100,
+        "operation_id": "collector_recovery-0000",
+        "queued_ns": 1798336057599979100,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336057614401200,
+        "attempt": 1,
+        "available_ns": 1798336057614401200,
+        "lease_until_ns": 1798336060782745600,
+        "operation_id": "collector_recovery-0001",
+        "queued_ns": 1798336057614401200,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336057629387200,
+        "attempt": 1,
+        "available_ns": 1798336057629387200,
+        "lease_until_ns": 1798336060791433800,
+        "operation_id": "collector_recovery-0002",
+        "queued_ns": 1798336057629387200,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336057644200600,
+        "attempt": 1,
+        "available_ns": 1798336057644200600,
+        "lease_until_ns": 1798336060804447000,
+        "operation_id": "collector_recovery-0003",
+        "queued_ns": 1798336057644200600,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336057659514700,
+        "attempt": 1,
+        "available_ns": 1798336057659514700,
+        "lease_until_ns": 1798336060809887200,
+        "operation_id": "collector_recovery-0004",
+        "queued_ns": 1798336057659514700,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336057674290100,
+        "attempt": 1,
+        "available_ns": 1798336057674290100,
+        "lease_until_ns": 1798336060817511300,
+        "operation_id": "collector_recovery-0005",
+        "queued_ns": 1798336057674290100,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336057689103500,
+        "attempt": 1,
+        "available_ns": 1798336057689103500,
+        "lease_until_ns": 1798336060829574400,
+        "operation_id": "collector_recovery-0006",
+        "queued_ns": 1798336057689103500,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336057704291100,
+        "attempt": 1,
+        "available_ns": 1798336057704291100,
+        "lease_until_ns": 1798336060838127400,
+        "operation_id": "collector_recovery-0007",
+        "queued_ns": 1798336057704291100,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336057719095200,
+        "attempt": 1,
+        "available_ns": 1798336057719095200,
+        "lease_until_ns": 1798336060849124500,
+        "operation_id": "collector_recovery-0008",
+        "queued_ns": 1798336057719095200,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336057735043900,
+        "attempt": 1,
+        "available_ns": 1798336057735043900,
+        "lease_until_ns": 1798336060855894700,
+        "operation_id": "collector_recovery-0009",
+        "queued_ns": 1798336057735043900,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336057749172000,
+        "attempt": 1,
+        "available_ns": 1798336057749172000,
+        "lease_until_ns": 1798336060865378500,
+        "operation_id": "collector_recovery-0010",
+        "queued_ns": 1798336057749172000,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336057763901000,
+        "attempt": 1,
+        "available_ns": 1798336057763901000,
+        "lease_until_ns": 1798336060874310500,
+        "operation_id": "collector_recovery-0011",
+        "queued_ns": 1798336057763901000,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336057778813900,
+        "attempt": 1,
+        "available_ns": 1798336057778813900,
+        "lease_until_ns": 1798336060880334100,
+        "operation_id": "collector_recovery-0012",
+        "queued_ns": 1798336057778813900,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336057793878400,
+        "attempt": 1,
+        "available_ns": 1798336057793878400,
+        "lease_until_ns": 1798336060886535400,
+        "operation_id": "collector_recovery-0013",
+        "queued_ns": 1798336057793878400,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336057809299900,
+        "attempt": 1,
+        "available_ns": 1798336057809299900,
+        "lease_until_ns": 1798336060892214100,
+        "operation_id": "collector_recovery-0014",
+        "queued_ns": 1798336057809299900,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336057824039300,
+        "attempt": 1,
+        "available_ns": 1798336057824039300,
+        "lease_until_ns": 1798336060899613500,
+        "operation_id": "collector_recovery-0015",
+        "queued_ns": 1798336057824039300,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336057838827200,
+        "attempt": 1,
+        "available_ns": 1798336057838827200,
+        "lease_until_ns": 1798336060909471000,
+        "operation_id": "collector_recovery-0016",
+        "queued_ns": 1798336057838827200,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336057854485900,
+        "attempt": 1,
+        "available_ns": 1798336057854485900,
+        "lease_until_ns": 1798336060914762200,
+        "operation_id": "collector_recovery-0017",
+        "queued_ns": 1798336057854485900,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336057868827300,
+        "attempt": 1,
+        "available_ns": 1798336057868827300,
+        "lease_until_ns": 1798336060921976800,
+        "operation_id": "collector_recovery-0018",
+        "queued_ns": 1798336057868827300,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336057884556100,
+        "attempt": 1,
+        "available_ns": 1798336057884556100,
+        "lease_until_ns": 1798336060928023200,
+        "operation_id": "collector_recovery-0019",
+        "queued_ns": 1798336057884556100,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336057899299100,
+        "attempt": 1,
+        "available_ns": 1798336057899299100,
+        "lease_until_ns": 1798336060935636200,
+        "operation_id": "collector_recovery-0020",
+        "queued_ns": 1798336057899299100,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336057914065500,
+        "attempt": 1,
+        "available_ns": 1798336057914065500,
+        "lease_until_ns": 1798336060944831000,
+        "operation_id": "collector_recovery-0021",
+        "queued_ns": 1798336057914065500,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336057928970300,
+        "attempt": 1,
+        "available_ns": 1798336057928970300,
+        "lease_until_ns": 1798336060949146200,
+        "operation_id": "collector_recovery-0022",
+        "queued_ns": 1798336057928970300,
+        "state": "done",
+        "token": 1
+      },
+      {
+        "accepted_ns": 1798336057944182100,
+        "attempt": 1,
+        "available_ns": 1798336057944182100,
+        "lease_until_ns": 1798336060958297600,
+        "operation_id": "collector_recovery-0023",
+        "queued_ns": 1798336057944182100,
+        "state": "done",
+        "token": 1
+      }
+    ],
+    "reports": [
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336059789200000,
+        "operation_id": "collector_recovery-0000"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336059802540400,
+        "operation_id": "collector_recovery-0001"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336059808168100,
+        "operation_id": "collector_recovery-0002"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336059815105400,
+        "operation_id": "collector_recovery-0003"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336059827344700,
+        "operation_id": "collector_recovery-0004"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336059835742100,
+        "operation_id": "collector_recovery-0005"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336059846771600,
+        "operation_id": "collector_recovery-0006"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336059854247700,
+        "operation_id": "collector_recovery-0007"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336059862788000,
+        "operation_id": "collector_recovery-0008"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336059872672400,
+        "operation_id": "collector_recovery-0009"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336059878482800,
+        "operation_id": "collector_recovery-0010"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336059884886400,
+        "operation_id": "collector_recovery-0011"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336059890582100,
+        "operation_id": "collector_recovery-0012"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336059897614500,
+        "operation_id": "collector_recovery-0013"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336059907202200,
+        "operation_id": "collector_recovery-0014"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336059912506400,
+        "operation_id": "collector_recovery-0015"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336059920597600,
+        "operation_id": "collector_recovery-0016"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336059926382100,
+        "operation_id": "collector_recovery-0017"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336059932880400,
+        "operation_id": "collector_recovery-0018"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336059942725000,
+        "operation_id": "collector_recovery-0019"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336059947178600,
+        "operation_id": "collector_recovery-0020"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336059956741400,
+        "operation_id": "collector_recovery-0021"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336059963200400,
+        "operation_id": "collector_recovery-0022"
+      },
+      {
+        "body": "{\"regions\":{\"north\":1650,\"south\":1000,\"west\":50},\"total_cents\":2700}",
+        "committed_ns": 1798336059972276900,
+        "operation_id": "collector_recovery-0023"
+      }
+    ],
+    "transitions": [
+      {
+        "event_ns": 1798336059789200000,
+        "operation_id": "collector_recovery-0000",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336059802540400,
+        "operation_id": "collector_recovery-0001",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336059808168100,
+        "operation_id": "collector_recovery-0002",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336059815105400,
+        "operation_id": "collector_recovery-0003",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336059827344700,
+        "operation_id": "collector_recovery-0004",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336059835742100,
+        "operation_id": "collector_recovery-0005",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336059846771600,
+        "operation_id": "collector_recovery-0006",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336059854247700,
+        "operation_id": "collector_recovery-0007",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336059862788000,
+        "operation_id": "collector_recovery-0008",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336059872672400,
+        "operation_id": "collector_recovery-0009",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336059878482800,
+        "operation_id": "collector_recovery-0010",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336059884886400,
+        "operation_id": "collector_recovery-0011",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336059890582100,
+        "operation_id": "collector_recovery-0012",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336059897614500,
+        "operation_id": "collector_recovery-0013",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336059907202200,
+        "operation_id": "collector_recovery-0014",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336059912506400,
+        "operation_id": "collector_recovery-0015",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336059920597600,
+        "operation_id": "collector_recovery-0016",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336059926382100,
+        "operation_id": "collector_recovery-0017",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336059932880400,
+        "operation_id": "collector_recovery-0018",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336059942725000,
+        "operation_id": "collector_recovery-0019",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336059947178600,
+        "operation_id": "collector_recovery-0020",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336059956741400,
+        "operation_id": "collector_recovery-0021",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336059963200400,
+        "operation_id": "collector_recovery-0022",
+        "outcome": "success",
+        "sequence": 1
+      },
+      {
+        "event_ns": 1798336059972276900,
+        "operation_id": "collector_recovery-0023",
+        "outcome": "success",
+        "sequence": 1
+      }
+    ]
+  }
+}

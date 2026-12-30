@@ -1,0 +1,208 @@
+{
+  "existing_capture_files_checked": 92,
+  "existing_captures_preserved": true,
+  "maximum_ms": 4091,
+  "median_ms": 3933,
+  "minimum_ms": 3891,
+  "planned_repetitions": 5,
+  "reference_allowance_ms": 3915,
+  "runs": [
+    {
+      "boundary_checks": {
+        "below": {
+          "allowance_ms": 4019,
+          "cutoff_minus_required_receipt_ns": -950900,
+          "outcomes_admitted": 8,
+          "replay": {
+            "matches_duplicated": true,
+            "matches_reversed": true,
+            "matches_saved": true
+          },
+          "verdict": "insufficient_evidence"
+        },
+        "threshold": {
+          "allowance_ms": 4020,
+          "cutoff_minus_required_receipt_ns": 49100,
+          "outcomes_admitted": 24,
+          "replay": {
+            "matches_duplicated": true,
+            "matches_reversed": true,
+            "matches_saved": true
+          },
+          "verdict": "pass"
+        }
+      },
+      "capture_sha256": "a46f419cf817da809c89677c8ec79eb48cb27b8587f7a3baf5583eb1944905fb",
+      "confirmed_offline_ms": 7607.256,
+      "duplicate_backend_records": 0,
+      "latest_required_receipt_after_window_end_ns": 4019950900,
+      "minimum_passing_allowance_ms": 4020,
+      "minimum_valid_allowance_ms": 1001,
+      "outcomes_at_reference_allowance": 8,
+      "restart_requested_after_cutoff_ms": 1577.845,
+      "run": "run-01",
+      "verdict_at_reference_allowance": "insufficient_evidence",
+      "verdict_counts_below_threshold": {
+        "insufficient_evidence": 3019
+      }
+    },
+    {
+      "boundary_checks": {
+        "below": {
+          "allowance_ms": 3931,
+          "cutoff_minus_required_receipt_ns": -197000,
+          "outcomes_admitted": 8,
+          "replay": {
+            "matches_duplicated": true,
+            "matches_reversed": true,
+            "matches_saved": true
+          },
+          "verdict": "insufficient_evidence"
+        },
+        "threshold": {
+          "allowance_ms": 3932,
+          "cutoff_minus_required_receipt_ns": 803000,
+          "outcomes_admitted": 24,
+          "replay": {
+            "matches_duplicated": true,
+            "matches_reversed": true,
+            "matches_saved": true
+          },
+          "verdict": "pass"
+        }
+      },
+      "capture_sha256": "b6c180fca494df59ca9ab9ce852d6bec84258b2bda2365ad81c48ee696434d64",
+      "confirmed_offline_ms": 7613.01,
+      "duplicate_backend_records": 0,
+      "latest_required_receipt_after_window_end_ns": 3931197000,
+      "minimum_passing_allowance_ms": 3932,
+      "minimum_valid_allowance_ms": 1001,
+      "outcomes_at_reference_allowance": 8,
+      "restart_requested_after_cutoff_ms": 1577.315,
+      "run": "run-02",
+      "verdict_at_reference_allowance": "insufficient_evidence",
+      "verdict_counts_below_threshold": {
+        "insufficient_evidence": 2931
+      }
+    },
+    {
+      "boundary_checks": {
+        "below": {
+          "allowance_ms": 4090,
+          "cutoff_minus_required_receipt_ns": -741800,
+          "outcomes_admitted": 8,
+          "replay": {
+            "matches_duplicated": true,
+            "matches_reversed": true,
+            "matches_saved": true
+          },
+          "verdict": "insufficient_evidence"
+        },
+        "threshold": {
+          "allowance_ms": 4091,
+          "cutoff_minus_required_receipt_ns": 258200,
+          "outcomes_admitted": 24,
+          "replay": {
+            "matches_duplicated": true,
+            "matches_reversed": true,
+            "matches_saved": true
+          },
+          "verdict": "pass"
+        }
+      },
+      "capture_sha256": "32f3c9ee125f607f5a176fc66e91acddced3b5083f4948d683db908022346b41",
+      "confirmed_offline_ms": 7611.984,
+      "duplicate_backend_records": 0,
+      "latest_required_receipt_after_window_end_ns": 4090741800,
+      "minimum_passing_allowance_ms": 4091,
+      "minimum_valid_allowance_ms": 1001,
+      "outcomes_at_reference_allowance": 8,
+      "restart_requested_after_cutoff_ms": 1577.803,
+      "run": "run-03",
+      "verdict_at_reference_allowance": "insufficient_evidence",
+      "verdict_counts_below_threshold": {
+        "insufficient_evidence": 3090
+      }
+    },
+    {
+      "boundary_checks": {
+        "below": {
+          "allowance_ms": 3890,
+          "cutoff_minus_required_receipt_ns": -796300,
+          "outcomes_admitted": 8,
+          "replay": {
+            "matches_duplicated": true,
+            "matches_reversed": true,
+            "matches_saved": true
+          },
+          "verdict": "insufficient_evidence"
+        },
+        "threshold": {
+          "allowance_ms": 3891,
+          "cutoff_minus_required_receipt_ns": 203700,
+          "outcomes_admitted": 24,
+          "replay": {
+            "matches_duplicated": true,
+            "matches_reversed": true,
+            "matches_saved": true
+          },
+          "verdict": "pass"
+        }
+      },
+      "capture_sha256": "cc3049f20fafe011e943553ae6f61968c1a2a8aaa8893f57b97a74275b6c8880",
+      "confirmed_offline_ms": 7612.984,
+      "duplicate_backend_records": 0,
+      "latest_required_receipt_after_window_end_ns": 3890796300,
+      "minimum_passing_allowance_ms": 3891,
+      "minimum_valid_allowance_ms": 1001,
+      "outcomes_at_reference_allowance": 24,
+      "restart_requested_after_cutoff_ms": 1583.172,
+      "run": "run-04",
+      "verdict_at_reference_allowance": "pass",
+      "verdict_counts_below_threshold": {
+        "insufficient_evidence": 2890
+      }
+    },
+    {
+      "boundary_checks": {
+        "below": {
+          "allowance_ms": 3932,
+          "cutoff_minus_required_receipt_ns": -321600,
+          "outcomes_admitted": 8,
+          "replay": {
+            "matches_duplicated": true,
+            "matches_reversed": true,
+            "matches_saved": true
+          },
+          "verdict": "insufficient_evidence"
+        },
+        "threshold": {
+          "allowance_ms": 3933,
+          "cutoff_minus_required_receipt_ns": 678400,
+          "outcomes_admitted": 24,
+          "replay": {
+            "matches_duplicated": true,
+            "matches_reversed": true,
+            "matches_saved": true
+          },
+          "verdict": "pass"
+        }
+      },
+      "capture_sha256": "a52795dc4f13bfd7471aeb69331e1c95954f6bed2e09ec8c764dca6bb3d67e08",
+      "confirmed_offline_ms": 7609.645,
+      "duplicate_backend_records": 0,
+      "latest_required_receipt_after_window_end_ns": 3932321600,
+      "minimum_passing_allowance_ms": 3933,
+      "minimum_valid_allowance_ms": 1001,
+      "outcomes_at_reference_allowance": 8,
+      "restart_requested_after_cutoff_ms": 1580.337,
+      "run": "run-05",
+      "verdict_at_reference_allowance": "insufficient_evidence",
+      "verdict_counts_below_threshold": {
+        "insufficient_evidence": 2932
+      }
+    }
+  ],
+  "runs_passing_at_reference": 1,
+  "spread_ms": 200
+}

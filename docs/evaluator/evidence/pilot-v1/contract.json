@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "window_ms": 2000,
+  "lateness_ms": 2000,
+  "minimum_admissions": 20,
+  "minimum_coverage_percent": 100,
+  "success_percent": 95,
+  "p95_ms": 250,
+  "deadline_ms": 1000,
+  "scenarios": [
+    {"name": "baseline", "count": 24, "expected": "pass", "success": 24, "errors": 0, "timeouts": 0, "missing": 0},
+    {"name": "higher_rate", "count": 120, "expected": "pass", "success": 120, "errors": 0, "timeouts": 0, "missing": 0},
+    {"name": "slow_dependency", "count": 24, "delay_ms": 425, "expected": "fail", "success": 24, "errors": 0, "timeouts": 0, "missing": 0},
+    {"name": "api_error_burst", "count": 24, "error_range": [8, 16], "expected": "fail", "success": 16, "errors": 8, "timeouts": 0, "missing": 0},
+    {"name": "client_timeouts", "count": 24, "delay_ms": 425, "deadline_ms": 150, "expected": "fail", "success": 0, "errors": 0, "timeouts": 24, "missing": 0},
+    {"name": "telemetry_interruption", "count": 24, "drop_range": [8, 16], "expected": "insufficient_evidence", "success": 16, "errors": 0, "timeouts": 0, "missing": 8}
+  ]
+}

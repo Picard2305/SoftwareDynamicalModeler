@@ -1,0 +1,6 @@
+{
+  "delivery": "disabled",
+  "retention_days": 30,
+  "audit_days": 90,
+  "backup_days": 14
+}

@@ -1,0 +1,662 @@
+{
+  "records": [
+    {
+      "attempts": 1,
+      "decided_ns": 1798332338223705000,
+      "event_ns": 1798332338175901200,
+      "kind": "client_start",
+      "request_id": "collector_outage-0000",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332338223705000,
+      "event_ns": 1798332338182726100,
+      "kind": "server_result",
+      "request_id": "collector_outage-0000",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332338223705000,
+      "event_ns": 1798332338183773900,
+      "kind": "client_result",
+      "request_id": "collector_outage-0000",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332338438923600,
+      "event_ns": 1798332338426699200,
+      "kind": "client_start",
+      "request_id": "collector_outage-0001",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332338519006400,
+      "event_ns": 1798332338436403200,
+      "kind": "server_result",
+      "request_id": "collector_outage-0001",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332338519006400,
+      "event_ns": 1798332338437340900,
+      "kind": "client_result",
+      "request_id": "collector_outage-0001",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332338754208600,
+      "event_ns": 1798332338678176500,
+      "kind": "client_start",
+      "request_id": "collector_outage-0002",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332338754208600,
+      "event_ns": 1798332338685057500,
+      "kind": "server_result",
+      "request_id": "collector_outage-0002",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332338754208600,
+      "event_ns": 1798332338685523700,
+      "kind": "client_result",
+      "request_id": "collector_outage-0002",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332338985471200,
+      "event_ns": 1798332338927595000,
+      "kind": "client_start",
+      "request_id": "collector_outage-0003",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332338985471200,
+      "event_ns": 1798332338933261900,
+      "kind": "server_result",
+      "request_id": "collector_outage-0003",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332338985471200,
+      "event_ns": 1798332338933854900,
+      "kind": "client_result",
+      "request_id": "collector_outage-0003",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332339214862400,
+      "event_ns": 1798332339168538600,
+      "kind": "client_start",
+      "request_id": "collector_outage-0004",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332339214862400,
+      "event_ns": 1798332339173409700,
+      "kind": "server_result",
+      "request_id": "collector_outage-0004",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332339214862400,
+      "event_ns": 1798332339174118600,
+      "kind": "client_result",
+      "request_id": "collector_outage-0004",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332339492979000,
+      "event_ns": 1798332339433000400,
+      "kind": "client_start",
+      "request_id": "collector_outage-0005",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332339492979000,
+      "event_ns": 1798332339438221700,
+      "kind": "server_result",
+      "request_id": "collector_outage-0005",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332339492979000,
+      "event_ns": 1798332339438895500,
+      "kind": "client_result",
+      "request_id": "collector_outage-0005",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332339715895800,
+      "event_ns": 1798332339670607800,
+      "kind": "client_start",
+      "request_id": "collector_outage-0006",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332339715895800,
+      "event_ns": 1798332339675816800,
+      "kind": "server_result",
+      "request_id": "collector_outage-0006",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332339715895800,
+      "event_ns": 1798332339676924400,
+      "kind": "client_result",
+      "request_id": "collector_outage-0006",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332339974405600,
+      "event_ns": 1798332339933294000,
+      "kind": "client_start",
+      "request_id": "collector_outage-0007",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332339974405600,
+      "event_ns": 1798332339937696600,
+      "kind": "server_result",
+      "request_id": "collector_outage-0007",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332339974405600,
+      "event_ns": 1798332339938568700,
+      "kind": "client_result",
+      "request_id": "collector_outage-0007",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 5,
+      "decided_ns": 1798332341291386300,
+      "event_ns": 1798332340198532600,
+      "kind": "client_result",
+      "request_id": "collector_outage-0008",
+      "state": "expired"
+    },
+    {
+      "attempts": 4,
+      "decided_ns": 1798332341513159700,
+      "event_ns": 1798332340437162700,
+      "kind": "client_result",
+      "request_id": "collector_outage-0009",
+      "state": "expired"
+    },
+    {
+      "attempts": 4,
+      "decided_ns": 1798332341728168500,
+      "event_ns": 1798332340679367700,
+      "kind": "client_result",
+      "request_id": "collector_outage-0010",
+      "state": "expired"
+    },
+    {
+      "attempts": 5,
+      "decided_ns": 1798332342143143700,
+      "event_ns": 1798332340937899000,
+      "kind": "client_result",
+      "request_id": "collector_outage-0011",
+      "state": "expired"
+    },
+    {
+      "attempts": 5,
+      "decided_ns": 1798332342359781500,
+      "event_ns": 1798332341198003400,
+      "kind": "client_result",
+      "request_id": "collector_outage-0012",
+      "state": "expired"
+    },
+    {
+      "attempts": 5,
+      "decided_ns": 1798332342575437400,
+      "event_ns": 1798332341428254300,
+      "kind": "client_result",
+      "request_id": "collector_outage-0013",
+      "state": "expired"
+    },
+    {
+      "attempts": 5,
+      "decided_ns": 1798332342793097000,
+      "event_ns": 1798332341683769800,
+      "kind": "client_result",
+      "request_id": "collector_outage-0014",
+      "state": "expired"
+    },
+    {
+      "attempts": 13,
+      "decided_ns": 1798332342823222100,
+      "event_ns": 1798332340192874000,
+      "kind": "client_start",
+      "request_id": "collector_outage-0008",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 13,
+      "decided_ns": 1798332342823222100,
+      "event_ns": 1798332340197330800,
+      "kind": "server_result",
+      "request_id": "collector_outage-0008",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 12,
+      "decided_ns": 1798332342823222100,
+      "event_ns": 1798332340431472200,
+      "kind": "client_start",
+      "request_id": "collector_outage-0009",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 11,
+      "decided_ns": 1798332342823222100,
+      "event_ns": 1798332340436483900,
+      "kind": "server_result",
+      "request_id": "collector_outage-0009",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 10,
+      "decided_ns": 1798332342823222100,
+      "event_ns": 1798332340671763900,
+      "kind": "client_start",
+      "request_id": "collector_outage-0010",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 10,
+      "decided_ns": 1798332342823222100,
+      "event_ns": 1798332340678545900,
+      "kind": "server_result",
+      "request_id": "collector_outage-0010",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 9,
+      "decided_ns": 1798332342823222100,
+      "event_ns": 1798332340929893700,
+      "kind": "client_start",
+      "request_id": "collector_outage-0011",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 9,
+      "decided_ns": 1798332342823222100,
+      "event_ns": 1798332340936996300,
+      "kind": "server_result",
+      "request_id": "collector_outage-0011",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 8,
+      "decided_ns": 1798332342823222100,
+      "event_ns": 1798332341171493800,
+      "kind": "client_start",
+      "request_id": "collector_outage-0012",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 8,
+      "decided_ns": 1798332342823222100,
+      "event_ns": 1798332341195971500,
+      "kind": "server_result",
+      "request_id": "collector_outage-0012",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 7,
+      "decided_ns": 1798332342823222100,
+      "event_ns": 1798332341422513000,
+      "kind": "client_start",
+      "request_id": "collector_outage-0013",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 7,
+      "decided_ns": 1798332342823222100,
+      "event_ns": 1798332341427588400,
+      "kind": "server_result",
+      "request_id": "collector_outage-0013",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 6,
+      "decided_ns": 1798332342823222100,
+      "event_ns": 1798332341676413200,
+      "kind": "client_start",
+      "request_id": "collector_outage-0014",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 6,
+      "decided_ns": 1798332342823222100,
+      "event_ns": 1798332341682830800,
+      "kind": "server_result",
+      "request_id": "collector_outage-0014",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 5,
+      "decided_ns": 1798332342823222100,
+      "event_ns": 1798332341926194000,
+      "kind": "client_start",
+      "request_id": "collector_outage-0015",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 5,
+      "decided_ns": 1798332342823222100,
+      "event_ns": 1798332341933051600,
+      "kind": "server_result",
+      "request_id": "collector_outage-0015",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 5,
+      "decided_ns": 1798332342823222100,
+      "event_ns": 1798332341933462900,
+      "kind": "client_result",
+      "request_id": "collector_outage-0015",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 3,
+      "decided_ns": 1798332342823222100,
+      "event_ns": 1798332342175420300,
+      "kind": "client_start",
+      "request_id": "collector_outage-0016",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 3,
+      "decided_ns": 1798332342823222100,
+      "event_ns": 1798332342181983600,
+      "kind": "server_result",
+      "request_id": "collector_outage-0016",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 3,
+      "decided_ns": 1798332342823222100,
+      "event_ns": 1798332342182690500,
+      "kind": "client_result",
+      "request_id": "collector_outage-0016",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 2,
+      "decided_ns": 1798332342823222100,
+      "event_ns": 1798332342425019900,
+      "kind": "client_start",
+      "request_id": "collector_outage-0017",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 2,
+      "decided_ns": 1798332342823222100,
+      "event_ns": 1798332342428999700,
+      "kind": "server_result",
+      "request_id": "collector_outage-0017",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 2,
+      "decided_ns": 1798332342823222100,
+      "event_ns": 1798332342429683000,
+      "kind": "client_result",
+      "request_id": "collector_outage-0017",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332342823222100,
+      "event_ns": 1798332342675112000,
+      "kind": "client_start",
+      "request_id": "collector_outage-0018",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332342823222100,
+      "event_ns": 1798332342680213400,
+      "kind": "server_result",
+      "request_id": "collector_outage-0018",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332342823222100,
+      "event_ns": 1798332342681167500,
+      "kind": "client_result",
+      "request_id": "collector_outage-0018",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332342993110700,
+      "event_ns": 1798332342941237500,
+      "kind": "client_start",
+      "request_id": "collector_outage-0019",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332342993110700,
+      "event_ns": 1798332342946494700,
+      "kind": "server_result",
+      "request_id": "collector_outage-0019",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332342993110700,
+      "event_ns": 1798332342947310500,
+      "kind": "client_result",
+      "request_id": "collector_outage-0019",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332343214511300,
+      "event_ns": 1798332343174438100,
+      "kind": "client_start",
+      "request_id": "collector_outage-0020",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332343214511300,
+      "event_ns": 1798332343179668300,
+      "kind": "server_result",
+      "request_id": "collector_outage-0020",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332343214511300,
+      "event_ns": 1798332343180734300,
+      "kind": "client_result",
+      "request_id": "collector_outage-0020",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332343447429100,
+      "event_ns": 1798332343424079700,
+      "kind": "client_start",
+      "request_id": "collector_outage-0021",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332343522707500,
+      "event_ns": 1798332343429506300,
+      "kind": "server_result",
+      "request_id": "collector_outage-0021",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332343522707500,
+      "event_ns": 1798332343430785800,
+      "kind": "client_result",
+      "request_id": "collector_outage-0021",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332343681329600,
+      "event_ns": 1798332343674145100,
+      "kind": "client_start",
+      "request_id": "collector_outage-0022",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332343765172500,
+      "event_ns": 1798332343679764600,
+      "kind": "server_result",
+      "request_id": "collector_outage-0022",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332343765172500,
+      "event_ns": 1798332343680443500,
+      "kind": "client_result",
+      "request_id": "collector_outage-0022",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332343997236600,
+      "event_ns": 1798332343925487000,
+      "kind": "client_start",
+      "request_id": "collector_outage-0023",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332343997236600,
+      "event_ns": 1798332343930705100,
+      "kind": "server_result",
+      "request_id": "collector_outage-0023",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332343997236600,
+      "event_ns": 1798332343931260400,
+      "kind": "client_result",
+      "request_id": "collector_outage-0023",
+      "state": "acknowledged"
+    },
+    {
+      "attempts": 1,
+      "decided_ns": 1798332344229734100,
+      "event_ns": 1798332344167994400,
+      "kind": "window",
+      "request_id": null,
+      "state": "acknowledged"
+    }
+  ],
+  "transport_failures": [
+    {
+      "attempt_ns": 1798332340227224200,
+      "error": "<urlopen error timed out>",
+      "failed_ns": 1798332340382860600,
+      "records": 3
+    },
+    {
+      "attempt_ns": 1798332340433416000,
+      "error": "<urlopen error timed out>",
+      "failed_ns": 1798332340604606200,
+      "records": 4
+    },
+    {
+      "attempt_ns": 1798332340655460400,
+      "error": "<urlopen error timed out>",
+      "failed_ns": 1798332340811041200,
+      "records": 6
+    },
+    {
+      "attempt_ns": 1798332340861441000,
+      "error": "<urlopen error timed out>",
+      "failed_ns": 1798332341023718000,
+      "records": 9
+    },
+    {
+      "attempt_ns": 1798332341074944600,
+      "error": "<urlopen error timed out>",
+      "failed_ns": 1798332341239159400,
+      "records": 12
+    },
+    {
+      "attempt_ns": 1798332341291386300,
+      "error": "<urlopen error timed out>",
+      "failed_ns": 1798332341461440500,
+      "records": 14
+    },
+    {
+      "attempt_ns": 1798332341513159700,
+      "error": "<urlopen error timed out>",
+      "failed_ns": 1798332341677373200,
+      "records": 16
+    },
+    {
+      "attempt_ns": 1798332341728168500,
+      "error": "<urlopen error timed out>",
+      "failed_ns": 1798332341883070200,
+      "records": 18
+    },
+    {
+      "attempt_ns": 1798332341933675500,
+      "error": "<urlopen error timed out>",
+      "failed_ns": 1798332342092561100,
+      "records": 21
+    },
+    {
+      "attempt_ns": 1798332342143143700,
+      "error": "<urlopen error timed out>",
+      "failed_ns": 1798332342309154600,
+      "records": 20
+    },
+    {
+      "attempt_ns": 1798332342359781500,
+      "error": "<urlopen error timed out>",
+      "failed_ns": 1798332342524675300,
+      "records": 22
+    },
+    {
+      "attempt_ns": 1798332342575437400,
+      "error": "<urlopen error timed out>",
+      "failed_ns": 1798332342742693900,
+      "records": 24
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "existing_captures_preserved": true,
+  "preserved_capture_files": 284,
+  "runs": {
+    "historical-override": {
+      "control_replay": {
+        "matches_duplicated": true,
+        "matches_reversed": true,
+        "matches_saved": true
+      },
+      "coverage_reasons": [
+        "admission inventory mismatch",
+        "invalid window seal",
+        "minimum admissions unmet"
+      ],
+      "cutoff_snapshot_replay": {
+        "matches_duplicated": true,
+        "matches_reversed": true,
+        "matches_saved": true
+      },
+      "eventual_caller_outcomes": 24,
+      "independently_verified_successes": 24,
+      "last_caller_receipt_margin_ms": -2016.343,
+      "lateness_ms": 2000,
+      "on_time_caller_outcomes": 8,
+      "on_time_share_of_full_cohort_percent": 33.333,
+      "outage_replay": {
+        "matches_duplicated": true,
+        "matches_reversed": true,
+        "matches_saved": true
+      },
+      "verdict": "insufficient_evidence"
+    },
+    "pilot-default": {
+      "control_replay": {
+        "matches_duplicated": true,
+        "matches_reversed": true,
+        "matches_saved": true
+      },
+      "coverage_reasons": [],
+      "eventual_caller_outcomes": 24,
+      "independently_verified_successes": 24,
+      "last_caller_receipt_margin_ms": 945.639,
+      "lateness_ms": 5000,
+      "on_time_caller_outcomes": 24,
+      "on_time_share_of_full_cohort_percent": 100.0,
+      "outage_replay": {
+        "matches_duplicated": true,
+        "matches_reversed": true,
+        "matches_saved": true
+      },
+      "verdict": "pass"
+    }
+  }
+}

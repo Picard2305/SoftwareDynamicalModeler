@@ -1,0 +1,89 @@
+{
+  "collector_version": "otelcol version 0.167.0",
+  "configured_offline_ms": 11000,
+  "control": {
+    "captured_successes": 24,
+    "coverage_percent": 100.0,
+    "eligible": 24,
+    "evaluation_cutoff_unix_ns": 1798333825948638400,
+    "expired_ids": [],
+    "independently_verified_successes": 24,
+    "last_caller_receipt_unix_ns": 1798333820739805800,
+    "transport_failures": 0,
+    "verdict": "pass"
+  },
+  "evaluation_lateness_ms": 5000,
+  "other_retention_ms": 18000,
+  "outage": {
+    "collector_pid_after": 28168,
+    "collector_pid_before": 40588,
+    "confirmed_offline_ms": 11123.52,
+    "duplicate_backend_records": 0,
+    "evaluation_cutoff_unix_ns": 1798333832691448200,
+    "eventually_delivered_outcomes": 24,
+    "independently_verified_successes": 24,
+    "late_caller_outcomes_change_evaluation": false,
+    "late_ids": [
+      "collector_outage-0008",
+      "collector_outage-0009",
+      "collector_outage-0010",
+      "collector_outage-0011",
+      "collector_outage-0012",
+      "collector_outage-0013",
+      "collector_outage-0014",
+      "collector_outage-0015",
+      "collector_outage-0016",
+      "collector_outage-0017",
+      "collector_outage-0018",
+      "collector_outage-0019",
+      "collector_outage-0020",
+      "collector_outage-0021",
+      "collector_outage-0022",
+      "collector_outage-0023"
+    ],
+    "late_outcomes": 16,
+    "late_receipts_after_cutoff_ms": {
+      "collector_outage-0008": 2618.515,
+      "collector_outage-0009": 2618.515,
+      "collector_outage-0010": 2618.515,
+      "collector_outage-0011": 2618.515,
+      "collector_outage-0012": 2618.515,
+      "collector_outage-0013": 2618.515,
+      "collector_outage-0014": 2618.515,
+      "collector_outage-0015": 2618.515,
+      "collector_outage-0016": 2618.515,
+      "collector_outage-0017": 2618.515,
+      "collector_outage-0018": 2618.515,
+      "collector_outage-0019": 2618.515,
+      "collector_outage-0020": 2618.515,
+      "collector_outage-0021": 2618.515,
+      "collector_outage-0022": 2618.515,
+      "collector_outage-0023": 2618.515
+    },
+    "on_time_ids": [
+      "collector_outage-0000",
+      "collector_outage-0001",
+      "collector_outage-0002",
+      "collector_outage-0003",
+      "collector_outage-0004",
+      "collector_outage-0005",
+      "collector_outage-0006",
+      "collector_outage-0007"
+    ],
+    "on_time_outcomes": 8,
+    "quality_after_restart": [
+      "admission inventory mismatch",
+      "invalid window seal",
+      "minimum admissions unmet"
+    ],
+    "quality_at_cutoff": [
+      "missing or conflicting window"
+    ],
+    "restart_requested_after_cutoff_ms": 2099.114,
+    "snapshot_unix_ns": 1798333832734031300,
+    "verdict_after_restart": "insufficient_evidence",
+    "verdict_at_cutoff": "insufficient_evidence",
+    "window_receipt_after_cutoff_ms": 2618.515
+  },
+  "outcome_retention_ms": 18000
+}

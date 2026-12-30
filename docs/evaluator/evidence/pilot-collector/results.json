@@ -1,0 +1,2119 @@
+[
+  {
+    "admission_ids": [
+      "baseline-0000",
+      "baseline-0001",
+      "baseline-0002",
+      "baseline-0003",
+      "baseline-0004",
+      "baseline-0005",
+      "baseline-0006",
+      "baseline-0007",
+      "baseline-0008",
+      "baseline-0009",
+      "baseline-0010",
+      "baseline-0011",
+      "baseline-0012",
+      "baseline-0013",
+      "baseline-0014",
+      "baseline-0015",
+      "baseline-0016",
+      "baseline-0017",
+      "baseline-0018",
+      "baseline-0019",
+      "baseline-0020",
+      "baseline-0021",
+      "baseline-0022",
+      "baseline-0023"
+    ],
+    "caller_evidence": {
+      "baseline-0000": {
+        "admitted_ns": 1798332003665514300,
+        "duration_ns": 14095500,
+        "finished_ns": 1798332003679609500,
+        "outcome": "success",
+        "status": 200
+      },
+      "baseline-0001": {
+        "admitted_ns": 1798332003744585100,
+        "duration_ns": 5892500,
+        "finished_ns": 1798332003750493600,
+        "outcome": "success",
+        "status": 200
+      },
+      "baseline-0002": {
+        "admitted_ns": 1798332003828297000,
+        "duration_ns": 2918900,
+        "finished_ns": 1798332003831215200,
+        "outcome": "success",
+        "status": 200
+      },
+      "baseline-0003": {
+        "admitted_ns": 1798332003919831800,
+        "duration_ns": 7590000,
+        "finished_ns": 1798332003927420600,
+        "outcome": "success",
+        "status": 200
+      },
+      "baseline-0004": {
+        "admitted_ns": 1798332004003096300,
+        "duration_ns": 5448600,
+        "finished_ns": 1798332004008541700,
+        "outcome": "success",
+        "status": 200
+      },
+      "baseline-0005": {
+        "admitted_ns": 1798332004086106400,
+        "duration_ns": 6668100,
+        "finished_ns": 1798332004092772300,
+        "outcome": "success",
+        "status": 200
+      },
+      "baseline-0006": {
+        "admitted_ns": 1798332004169320800,
+        "duration_ns": 5004200,
+        "finished_ns": 1798332004174324400,
+        "outcome": "success",
+        "status": 200
+      },
+      "baseline-0007": {
+        "admitted_ns": 1798332004252947600,
+        "duration_ns": 5229700,
+        "finished_ns": 1798332004258171600,
+        "outcome": "success",
+        "status": 200
+      },
+      "baseline-0008": {
+        "admitted_ns": 1798332004335690900,
+        "duration_ns": 4938100,
+        "finished_ns": 1798332004340629400,
+        "outcome": "success",
+        "status": 200
+      },
+      "baseline-0009": {
+        "admitted_ns": 1798332004419205300,
+        "duration_ns": 5013300,
+        "finished_ns": 1798332004424215600,
+        "outcome": "success",
+        "status": 200
+      },
+      "baseline-0010": {
+        "admitted_ns": 1798332004502577700,
+        "duration_ns": 7147500,
+        "finished_ns": 1798332004509726200,
+        "outcome": "success",
+        "status": 200
+      },
+      "baseline-0011": {
+        "admitted_ns": 1798332004585806700,
+        "duration_ns": 3945900,
+        "finished_ns": 1798332004589750800,
+        "outcome": "success",
+        "status": 200
+      },
+      "baseline-0012": {
+        "admitted_ns": 1798332004666310800,
+        "duration_ns": 4454800,
+        "finished_ns": 1798332004670765500,
+        "outcome": "success",
+        "status": 200
+      },
+      "baseline-0013": {
+        "admitted_ns": 1798332004752034400,
+        "duration_ns": 8018800,
+        "finished_ns": 1798332004760052000,
+        "outcome": "success",
+        "status": 200
+      },
+      "baseline-0014": {
+        "admitted_ns": 1798332004835680100,
+        "duration_ns": 8019400,
+        "finished_ns": 1798332004843700000,
+        "outcome": "success",
+        "status": 200
+      },
+      "baseline-0015": {
+        "admitted_ns": 1798332004913605400,
+        "duration_ns": 3396700,
+        "finished_ns": 1798332004917002000,
+        "outcome": "success",
+        "status": 200
+      },
+      "baseline-0016": {
+        "admitted_ns": 1798332005002044800,
+        "duration_ns": 4515300,
+        "finished_ns": 1798332005006558700,
+        "outcome": "success",
+        "status": 200
+      },
+      "baseline-0017": {
+        "admitted_ns": 1798332005077939600,
+        "duration_ns": 15373100,
+        "finished_ns": 1798332005093312900,
+        "outcome": "success",
+        "status": 200
+      },
+      "baseline-0018": {
+        "admitted_ns": 1798332005163553900,
+        "duration_ns": 6356200,
+        "finished_ns": 1798332005169910300,
+        "outcome": "success",
+        "status": 200
+      },
+      "baseline-0019": {
+        "admitted_ns": 1798332005251588000,
+        "duration_ns": 2540200,
+        "finished_ns": 1798332005254127600,
+        "outcome": "success",
+        "status": 200
+      },
+      "baseline-0020": {
+        "admitted_ns": 1798332005329759700,
+        "duration_ns": 7257600,
+        "finished_ns": 1798332005337018800,
+        "outcome": "success",
+        "status": 200
+      },
+      "baseline-0021": {
+        "admitted_ns": 1798332005417606600,
+        "duration_ns": 12056500,
+        "finished_ns": 1798332005429663700,
+        "outcome": "success",
+        "status": 200
+      },
+      "baseline-0022": {
+        "admitted_ns": 1798332005501519700,
+        "duration_ns": 4671900,
+        "finished_ns": 1798332005506190400,
+        "outcome": "success",
+        "status": 200
+      },
+      "baseline-0023": {
+        "admitted_ns": 1798332005585236200,
+        "duration_ns": 79522300,
+        "finished_ns": 1798332005664759300,
+        "outcome": "success",
+        "status": 200
+      }
+    },
+    "coverage_percent": 100.0,
+    "cutoff_unix_ns": 1798332007659881300,
+    "deadline_ms": 1000,
+    "eligible": 24,
+    "errors": 0,
+    "evaluator_version": 1,
+    "expected_eligible": 24,
+    "late_server_success_ids": [],
+    "missing_ids": [],
+    "p95_ms": 15.373,
+    "p99_ms": 79.522,
+    "quality": [],
+    "rule_version": 1,
+    "scenario": "baseline",
+    "server_dependency_p95_ms": 9.702,
+    "server_duration_p95_ms": 10.248,
+    "server_generation": {
+      "success": 24
+    },
+    "server_quality": [],
+    "server_results": 24,
+    "server_writes": {
+      "complete": 24
+    },
+    "success": 24,
+    "throughput_per_s": 12.0,
+    "timeouts": 0,
+    "verdict": "pass",
+    "window_end_unix_ns": 1798332005659881300,
+    "window_start_unix_ns": 1798332003659881300
+  },
+  {
+    "admission_ids": [
+      "higher_rate-0000",
+      "higher_rate-0001",
+      "higher_rate-0002",
+      "higher_rate-0003",
+      "higher_rate-0004",
+      "higher_rate-0005",
+      "higher_rate-0006",
+      "higher_rate-0007",
+      "higher_rate-0008",
+      "higher_rate-0009",
+      "higher_rate-0010",
+      "higher_rate-0011",
+      "higher_rate-0012",
+      "higher_rate-0013",
+      "higher_rate-0014",
+      "higher_rate-0015",
+      "higher_rate-0016",
+      "higher_rate-0017",
+      "higher_rate-0018",
+      "higher_rate-0019",
+      "higher_rate-0020",
+      "higher_rate-0021",
+      "higher_rate-0022",
+      "higher_rate-0023",
+      "higher_rate-0024",
+      "higher_rate-0025",
+      "higher_rate-0026",
+      "higher_rate-0027",
+      "higher_rate-0028",
+      "higher_rate-0029",
+      "higher_rate-0030",
+      "higher_rate-0031",
+      "higher_rate-0032",
+      "higher_rate-0033",
+      "higher_rate-0034",
+      "higher_rate-0035",
+      "higher_rate-0036",
+      "higher_rate-0037",
+      "higher_rate-0038",
+      "higher_rate-0039",
+      "higher_rate-0040",
+      "higher_rate-0041",
+      "higher_rate-0042",
+      "higher_rate-0043",
+      "higher_rate-0044",
+      "higher_rate-0045",
+      "higher_rate-0046",
+      "higher_rate-0047",
+      "higher_rate-0048",
+      "higher_rate-0049",
+      "higher_rate-0050",
+      "higher_rate-0051",
+      "higher_rate-0052",
+      "higher_rate-0053",
+      "higher_rate-0054",
+      "higher_rate-0055",
+      "higher_rate-0056",
+      "higher_rate-0057",
+      "higher_rate-0058",
+      "higher_rate-0059",
+      "higher_rate-0060",
+      "higher_rate-0061",
+      "higher_rate-0062",
+      "higher_rate-0063",
+      "higher_rate-0064",
+      "higher_rate-0065",
+      "higher_rate-0066",
+      "higher_rate-0067",
+      "higher_rate-0068",
+      "higher_rate-0069",
+      "higher_rate-0070",
+      "higher_rate-0071",
+      "higher_rate-0072",
+      "higher_rate-0073",
+      "higher_rate-0074",
+      "higher_rate-0075",
+      "higher_rate-0076",
+      "higher_rate-0077",
+      "higher_rate-0078",
+      "higher_rate-0079",
+      "higher_rate-0080",
+      "higher_rate-0081",
+      "higher_rate-0082",
+      "higher_rate-0083",
+      "higher_rate-0084",
+      "higher_rate-0085",
+      "higher_rate-0086",
+      "higher_rate-0087",
+      "higher_rate-0088",
+      "higher_rate-0089",
+      "higher_rate-0090",
+      "higher_rate-0091",
+      "higher_rate-0092",
+      "higher_rate-0093",
+      "higher_rate-0094",
+      "higher_rate-0095",
+      "higher_rate-0096",
+      "higher_rate-0097",
+      "higher_rate-0098",
+      "higher_rate-0099",
+      "higher_rate-0100",
+      "higher_rate-0101",
+      "higher_rate-0102",
+      "higher_rate-0103",
+      "higher_rate-0104",
+      "higher_rate-0105",
+      "higher_rate-0106",
+      "higher_rate-0107",
+      "higher_rate-0108",
+      "higher_rate-0109",
+      "higher_rate-0110",
+      "higher_rate-0111",
+      "higher_rate-0112",
+      "higher_rate-0113",
+      "higher_rate-0114",
+      "higher_rate-0115",
+      "higher_rate-0116",
+      "higher_rate-0117",
+      "higher_rate-0118",
+      "higher_rate-0119"
+    ],
+    "caller_evidence": {
+      "higher_rate-0000": {
+        "admitted_ns": 1798332005947061000,
+        "duration_ns": 8557200,
+        "finished_ns": 1798332005955620500,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0001": {
+        "admitted_ns": 1798332005968689400,
+        "duration_ns": 2761000,
+        "finished_ns": 1798332005971449600,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0002": {
+        "admitted_ns": 1798332005976420900,
+        "duration_ns": 6035600,
+        "finished_ns": 1798332005982455600,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0003": {
+        "admitted_ns": 1798332005990336100,
+        "duration_ns": 4283300,
+        "finished_ns": 1798332005994619000,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0004": {
+        "admitted_ns": 1798332006017419200,
+        "duration_ns": 4817200,
+        "finished_ns": 1798332006022235900,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0005": {
+        "admitted_ns": 1798332006034973100,
+        "duration_ns": 4555500,
+        "finished_ns": 1798332006039528600,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0006": {
+        "admitted_ns": 1798332006051312800,
+        "duration_ns": 4623100,
+        "finished_ns": 1798332006055935700,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0007": {
+        "admitted_ns": 1798332006067803900,
+        "duration_ns": 5496200,
+        "finished_ns": 1798332006073299700,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0008": {
+        "admitted_ns": 1798332006073597200,
+        "duration_ns": 3513000,
+        "finished_ns": 1798332006077111200,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0009": {
+        "admitted_ns": 1798332006101121400,
+        "duration_ns": 7634500,
+        "finished_ns": 1798332006108757300,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0010": {
+        "admitted_ns": 1798332006108906200,
+        "duration_ns": 4626600,
+        "finished_ns": 1798332006113533000,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0011": {
+        "admitted_ns": 1798332006135723200,
+        "duration_ns": 10818800,
+        "finished_ns": 1798332006146533800,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0012": {
+        "admitted_ns": 1798332006141160300,
+        "duration_ns": 6404200,
+        "finished_ns": 1798332006147565100,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0013": {
+        "admitted_ns": 1798332006167616300,
+        "duration_ns": 4625000,
+        "finished_ns": 1798332006172235900,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0014": {
+        "admitted_ns": 1798332006184280100,
+        "duration_ns": 5371100,
+        "finished_ns": 1798332006189649400,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0015": {
+        "admitted_ns": 1798332006192814700,
+        "duration_ns": 4396400,
+        "finished_ns": 1798332006197210700,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0016": {
+        "admitted_ns": 1798332006218135000,
+        "duration_ns": 10255500,
+        "finished_ns": 1798332006228391300,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0017": {
+        "admitted_ns": 1798332006227135200,
+        "duration_ns": 4195800,
+        "finished_ns": 1798332006231329700,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0018": {
+        "admitted_ns": 1798332006252227100,
+        "duration_ns": 10378300,
+        "finished_ns": 1798332006262604200,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0019": {
+        "admitted_ns": 1798332006259790200,
+        "duration_ns": 3616300,
+        "finished_ns": 1798332006263405800,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0020": {
+        "admitted_ns": 1798332006284297300,
+        "duration_ns": 6149400,
+        "finished_ns": 1798332006290446700,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0021": {
+        "admitted_ns": 1798332006290859800,
+        "duration_ns": 3304600,
+        "finished_ns": 1798332006294164700,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0022": {
+        "admitted_ns": 1798332006309354100,
+        "duration_ns": 3322700,
+        "finished_ns": 1798332006312676700,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0023": {
+        "admitted_ns": 1798332006330803000,
+        "duration_ns": 3751700,
+        "finished_ns": 1798332006334554800,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0024": {
+        "admitted_ns": 1798332006343820600,
+        "duration_ns": 3644100,
+        "finished_ns": 1798332006347465100,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0025": {
+        "admitted_ns": 1798332006358896200,
+        "duration_ns": 2654000,
+        "finished_ns": 1798332006361551200,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0026": {
+        "admitted_ns": 1798332006383278100,
+        "duration_ns": 3582600,
+        "finished_ns": 1798332006386859900,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0027": {
+        "admitted_ns": 1798332006399916900,
+        "duration_ns": 3443800,
+        "finished_ns": 1798332006403361000,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0028": {
+        "admitted_ns": 1798332006416600400,
+        "duration_ns": 4067100,
+        "finished_ns": 1798332006420667700,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0029": {
+        "admitted_ns": 1798332006438809500,
+        "duration_ns": 13719300,
+        "finished_ns": 1798332006452530400,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0030": {
+        "admitted_ns": 1798332006441253000,
+        "duration_ns": 22243300,
+        "finished_ns": 1798332006463496000,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0031": {
+        "admitted_ns": 1798332006462261200,
+        "duration_ns": 3157200,
+        "finished_ns": 1798332006465418500,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0032": {
+        "admitted_ns": 1798332006484346500,
+        "duration_ns": 3244400,
+        "finished_ns": 1798332006487591500,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0033": {
+        "admitted_ns": 1798332006497406900,
+        "duration_ns": 3366800,
+        "finished_ns": 1798332006500773800,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0034": {
+        "admitted_ns": 1798332006508766100,
+        "duration_ns": 3248200,
+        "finished_ns": 1798332006512014300,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0035": {
+        "admitted_ns": 1798332006533044900,
+        "duration_ns": 3069600,
+        "finished_ns": 1798332006536114600,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0036": {
+        "admitted_ns": 1798332006549755400,
+        "duration_ns": 3663000,
+        "finished_ns": 1798332006553418500,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0037": {
+        "admitted_ns": 1798332006565356400,
+        "duration_ns": 26679700,
+        "finished_ns": 1798332006592037600,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0038": {
+        "admitted_ns": 1798332006590027900,
+        "duration_ns": 5978200,
+        "finished_ns": 1798332006596006500,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0039": {
+        "admitted_ns": 1798332006592137500,
+        "duration_ns": 4636800,
+        "finished_ns": 1798332006596774600,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0040": {
+        "admitted_ns": 1798332006610210700,
+        "duration_ns": 3007600,
+        "finished_ns": 1798332006613217300,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0041": {
+        "admitted_ns": 1798332006632629300,
+        "duration_ns": 4157800,
+        "finished_ns": 1798332006636785700,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0042": {
+        "admitted_ns": 1798332006649569400,
+        "duration_ns": 3836800,
+        "finished_ns": 1798332006653406800,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0043": {
+        "admitted_ns": 1798332006665244100,
+        "duration_ns": 4693500,
+        "finished_ns": 1798332006669937900,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0044": {
+        "admitted_ns": 1798332006678079100,
+        "duration_ns": 3042800,
+        "finished_ns": 1798332006681117400,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0045": {
+        "admitted_ns": 1798332006692141900,
+        "duration_ns": 4009100,
+        "finished_ns": 1798332006696151600,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0046": {
+        "admitted_ns": 1798332006716236500,
+        "duration_ns": 4458300,
+        "finished_ns": 1798332006720694200,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0047": {
+        "admitted_ns": 1798332006743959800,
+        "duration_ns": 5615600,
+        "finished_ns": 1798332006749575100,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0048": {
+        "admitted_ns": 1798332006744750400,
+        "duration_ns": 4868500,
+        "finished_ns": 1798332006749617400,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0049": {
+        "admitted_ns": 1798332006762646000,
+        "duration_ns": 3152000,
+        "finished_ns": 1798332006765798000,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0050": {
+        "admitted_ns": 1798332006778332900,
+        "duration_ns": 19366200,
+        "finished_ns": 1798332006797698500,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0051": {
+        "admitted_ns": 1798332006794214300,
+        "duration_ns": 4441000,
+        "finished_ns": 1798332006798654900,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0052": {
+        "admitted_ns": 1798332006810980900,
+        "duration_ns": 3650700,
+        "finished_ns": 1798332006814631900,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0053": {
+        "admitted_ns": 1798332006831414300,
+        "duration_ns": 3812000,
+        "finished_ns": 1798332006835222100,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0054": {
+        "admitted_ns": 1798332006850426500,
+        "duration_ns": 4429500,
+        "finished_ns": 1798332006854857200,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0055": {
+        "admitted_ns": 1798332006875582200,
+        "duration_ns": 4831600,
+        "finished_ns": 1798332006880413800,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0056": {
+        "admitted_ns": 1798332006876328500,
+        "duration_ns": 5925300,
+        "finished_ns": 1798332006882252100,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0057": {
+        "admitted_ns": 1798332006895973000,
+        "duration_ns": 4859100,
+        "finished_ns": 1798332006900831200,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0058": {
+        "admitted_ns": 1798332006911179100,
+        "duration_ns": 3516900,
+        "finished_ns": 1798332006914696200,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0059": {
+        "admitted_ns": 1798332006931073300,
+        "duration_ns": 3161000,
+        "finished_ns": 1798332006934233500,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0060": {
+        "admitted_ns": 1798332006941698700,
+        "duration_ns": 2911600,
+        "finished_ns": 1798332006944610400,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0061": {
+        "admitted_ns": 1798332006966781200,
+        "duration_ns": 3227400,
+        "finished_ns": 1798332006970007100,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0062": {
+        "admitted_ns": 1798332006982556800,
+        "duration_ns": 3216900,
+        "finished_ns": 1798332006985771900,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0063": {
+        "admitted_ns": 1798332006991741900,
+        "duration_ns": 3254400,
+        "finished_ns": 1798332006994996200,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0064": {
+        "admitted_ns": 1798332007009891400,
+        "duration_ns": 5208200,
+        "finished_ns": 1798332007015098000,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0065": {
+        "admitted_ns": 1798332007028101600,
+        "duration_ns": 2841100,
+        "finished_ns": 1798332007030941600,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0066": {
+        "admitted_ns": 1798332007044201600,
+        "duration_ns": 4337600,
+        "finished_ns": 1798332007048538500,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0067": {
+        "admitted_ns": 1798332007060246300,
+        "duration_ns": 4295700,
+        "finished_ns": 1798332007064541300,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0068": {
+        "admitted_ns": 1798332007075430100,
+        "duration_ns": 4324600,
+        "finished_ns": 1798332007079754500,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0069": {
+        "admitted_ns": 1798332007091064500,
+        "duration_ns": 4263200,
+        "finished_ns": 1798332007095327100,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0070": {
+        "admitted_ns": 1798332007126009100,
+        "duration_ns": 6592300,
+        "finished_ns": 1798332007132599800,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0071": {
+        "admitted_ns": 1798332007127263500,
+        "duration_ns": 5037600,
+        "finished_ns": 1798332007132299900,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0072": {
+        "admitted_ns": 1798332007150274900,
+        "duration_ns": 4502200,
+        "finished_ns": 1798332007154776000,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0073": {
+        "admitted_ns": 1798332007168800000,
+        "duration_ns": 4309000,
+        "finished_ns": 1798332007173108900,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0074": {
+        "admitted_ns": 1798332007185050200,
+        "duration_ns": 4654200,
+        "finished_ns": 1798332007189703600,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0075": {
+        "admitted_ns": 1798332007200563100,
+        "duration_ns": 4536500,
+        "finished_ns": 1798332007205098500,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0076": {
+        "admitted_ns": 1798332007216758000,
+        "duration_ns": 5209300,
+        "finished_ns": 1798332007221964100,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0077": {
+        "admitted_ns": 1798332007232703700,
+        "duration_ns": 5236600,
+        "finished_ns": 1798332007237934400,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0078": {
+        "admitted_ns": 1798332007249070000,
+        "duration_ns": 5690700,
+        "finished_ns": 1798332007254761400,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0079": {
+        "admitted_ns": 1798332007264523300,
+        "duration_ns": 5181000,
+        "finished_ns": 1798332007269702800,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0080": {
+        "admitted_ns": 1798332007289739000,
+        "duration_ns": 3987000,
+        "finished_ns": 1798332007293725500,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0081": {
+        "admitted_ns": 1798332007290843400,
+        "duration_ns": 4086700,
+        "finished_ns": 1798332007294930000,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0082": {
+        "admitted_ns": 1798332007321066700,
+        "duration_ns": 5129000,
+        "finished_ns": 1798332007326194000,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0083": {
+        "admitted_ns": 1798332007325419800,
+        "duration_ns": 4532100,
+        "finished_ns": 1798332007329952400,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0084": {
+        "admitted_ns": 1798332007359698200,
+        "duration_ns": 5098800,
+        "finished_ns": 1798332007364796200,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0085": {
+        "admitted_ns": 1798332007360436500,
+        "duration_ns": 5037700,
+        "finished_ns": 1798332007365473300,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0086": {
+        "admitted_ns": 1798332007377634600,
+        "duration_ns": 4609600,
+        "finished_ns": 1798332007382244100,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0087": {
+        "admitted_ns": 1798332007393224000,
+        "duration_ns": 4337400,
+        "finished_ns": 1798332007397561000,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0088": {
+        "admitted_ns": 1798332007408802500,
+        "duration_ns": 6567500,
+        "finished_ns": 1798332007415370800,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0089": {
+        "admitted_ns": 1798332007424495700,
+        "duration_ns": 3269700,
+        "finished_ns": 1798332007427765100,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0090": {
+        "admitted_ns": 1798332007455677700,
+        "duration_ns": 7166100,
+        "finished_ns": 1798332007462841900,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0091": {
+        "admitted_ns": 1798332007457119600,
+        "duration_ns": 6862700,
+        "finished_ns": 1798332007463981400,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0092": {
+        "admitted_ns": 1798332007476114900,
+        "duration_ns": 4028100,
+        "finished_ns": 1798332007480140100,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0093": {
+        "admitted_ns": 1798332007493083600,
+        "duration_ns": 4482000,
+        "finished_ns": 1798332007497546100,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0094": {
+        "admitted_ns": 1798332007508005700,
+        "duration_ns": 2365700,
+        "finished_ns": 1798332007510370700,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0095": {
+        "admitted_ns": 1798332007533185800,
+        "duration_ns": 4301500,
+        "finished_ns": 1798332007537485300,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0096": {
+        "admitted_ns": 1798332007549431700,
+        "duration_ns": 4864300,
+        "finished_ns": 1798332007554291200,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0097": {
+        "admitted_ns": 1798332007565011700,
+        "duration_ns": 4822200,
+        "finished_ns": 1798332007569832500,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0098": {
+        "admitted_ns": 1798332007580664800,
+        "duration_ns": 4881700,
+        "finished_ns": 1798332007585545200,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0099": {
+        "admitted_ns": 1798332007596973700,
+        "duration_ns": 6685500,
+        "finished_ns": 1798332007603657800,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0100": {
+        "admitted_ns": 1798332007612764000,
+        "duration_ns": 4891400,
+        "finished_ns": 1798332007617654700,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0101": {
+        "admitted_ns": 1798332007628296600,
+        "duration_ns": 4751900,
+        "finished_ns": 1798332007633047700,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0102": {
+        "admitted_ns": 1798332007643888400,
+        "duration_ns": 4507000,
+        "finished_ns": 1798332007648395100,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0103": {
+        "admitted_ns": 1798332007659546100,
+        "duration_ns": 4449200,
+        "finished_ns": 1798332007663994100,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0104": {
+        "admitted_ns": 1798332007675235400,
+        "duration_ns": 4192900,
+        "finished_ns": 1798332007679428000,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0105": {
+        "admitted_ns": 1798332007690786500,
+        "duration_ns": 4592800,
+        "finished_ns": 1798332007695378300,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0106": {
+        "admitted_ns": 1798332007721919600,
+        "duration_ns": 6184600,
+        "finished_ns": 1798332007728103600,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0107": {
+        "admitted_ns": 1798332007724269800,
+        "duration_ns": 5107100,
+        "finished_ns": 1798332007729376800,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0108": {
+        "admitted_ns": 1798332007753300300,
+        "duration_ns": 4481300,
+        "finished_ns": 1798332007757781000,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0109": {
+        "admitted_ns": 1798332007757902100,
+        "duration_ns": 4251800,
+        "finished_ns": 1798332007762154000,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0110": {
+        "admitted_ns": 1798332007784544600,
+        "duration_ns": 4735500,
+        "finished_ns": 1798332007789278900,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0111": {
+        "admitted_ns": 1798332007800164600,
+        "duration_ns": 6196400,
+        "finished_ns": 1798332007806357400,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0112": {
+        "admitted_ns": 1798332007816768300,
+        "duration_ns": 4282000,
+        "finished_ns": 1798332007821049700,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0113": {
+        "admitted_ns": 1798332007832485600,
+        "duration_ns": 4677200,
+        "finished_ns": 1798332007837159500,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0114": {
+        "admitted_ns": 1798332007847859900,
+        "duration_ns": 4907800,
+        "finished_ns": 1798332007852767100,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0115": {
+        "admitted_ns": 1798332007863977800,
+        "duration_ns": 4654300,
+        "finished_ns": 1798332007868631100,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0116": {
+        "admitted_ns": 1798332007880157200,
+        "duration_ns": 4549100,
+        "finished_ns": 1798332007884705300,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0117": {
+        "admitted_ns": 1798332007895839100,
+        "duration_ns": 4967600,
+        "finished_ns": 1798332007900805700,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0118": {
+        "admitted_ns": 1798332007912324100,
+        "duration_ns": 4885900,
+        "finished_ns": 1798332007917208400,
+        "outcome": "success",
+        "status": 200
+      },
+      "higher_rate-0119": {
+        "admitted_ns": 1798332007928317200,
+        "duration_ns": 4900500,
+        "finished_ns": 1798332007933217100,
+        "outcome": "success",
+        "status": 200
+      }
+    },
+    "coverage_percent": 100.0,
+    "cutoff_unix_ns": 1798332009940163600,
+    "deadline_ms": 1000,
+    "eligible": 120,
+    "errors": 0,
+    "evaluator_version": 1,
+    "expected_eligible": 120,
+    "late_server_success_ids": [],
+    "missing_ids": [],
+    "p95_ms": 10.255,
+    "p99_ms": 22.243,
+    "quality": [],
+    "rule_version": 1,
+    "scenario": "higher_rate",
+    "server_dependency_p95_ms": 2.582,
+    "server_duration_p95_ms": 3.058,
+    "server_generation": {
+      "success": 120
+    },
+    "server_quality": [],
+    "server_results": 120,
+    "server_writes": {
+      "complete": 120
+    },
+    "success": 120,
+    "throughput_per_s": 60.0,
+    "timeouts": 0,
+    "verdict": "pass",
+    "window_end_unix_ns": 1798332007940163600,
+    "window_start_unix_ns": 1798332005940163600
+  },
+  {
+    "admission_ids": [
+      "slow_dependency-0000",
+      "slow_dependency-0001",
+      "slow_dependency-0002",
+      "slow_dependency-0003",
+      "slow_dependency-0004",
+      "slow_dependency-0005",
+      "slow_dependency-0006",
+      "slow_dependency-0007",
+      "slow_dependency-0008",
+      "slow_dependency-0009",
+      "slow_dependency-0010",
+      "slow_dependency-0011",
+      "slow_dependency-0012",
+      "slow_dependency-0013",
+      "slow_dependency-0014",
+      "slow_dependency-0015",
+      "slow_dependency-0016",
+      "slow_dependency-0017",
+      "slow_dependency-0018",
+      "slow_dependency-0019",
+      "slow_dependency-0020",
+      "slow_dependency-0021",
+      "slow_dependency-0022",
+      "slow_dependency-0023"
+    ],
+    "caller_evidence": {
+      "slow_dependency-0000": {
+        "admitted_ns": 1798332008075305200,
+        "duration_ns": 431019900,
+        "finished_ns": 1798332008506323800,
+        "outcome": "success",
+        "status": 200
+      },
+      "slow_dependency-0001": {
+        "admitted_ns": 1798332008153264600,
+        "duration_ns": 431818000,
+        "finished_ns": 1798332008585082400,
+        "outcome": "success",
+        "status": 200
+      },
+      "slow_dependency-0002": {
+        "admitted_ns": 1798332008232444000,
+        "duration_ns": 433030200,
+        "finished_ns": 1798332008665470800,
+        "outcome": "success",
+        "status": 200
+      },
+      "slow_dependency-0003": {
+        "admitted_ns": 1798332008326434600,
+        "duration_ns": 430472800,
+        "finished_ns": 1798332008756906900,
+        "outcome": "success",
+        "status": 200
+      },
+      "slow_dependency-0004": {
+        "admitted_ns": 1798332008404515100,
+        "duration_ns": 431673300,
+        "finished_ns": 1798332008836187200,
+        "outcome": "success",
+        "status": 200
+      },
+      "slow_dependency-0005": {
+        "admitted_ns": 1798332008482629600,
+        "duration_ns": 430832400,
+        "finished_ns": 1798332008913459200,
+        "outcome": "success",
+        "status": 200
+      },
+      "slow_dependency-0006": {
+        "admitted_ns": 1798332008566436100,
+        "duration_ns": 429339000,
+        "finished_ns": 1798332008995773700,
+        "outcome": "success",
+        "status": 200
+      },
+      "slow_dependency-0007": {
+        "admitted_ns": 1798332008660874500,
+        "duration_ns": 432197500,
+        "finished_ns": 1798332009093071700,
+        "outcome": "success",
+        "status": 200
+      },
+      "slow_dependency-0008": {
+        "admitted_ns": 1798332008740724800,
+        "duration_ns": 430425500,
+        "finished_ns": 1798332009171148800,
+        "outcome": "success",
+        "status": 200
+      },
+      "slow_dependency-0009": {
+        "admitted_ns": 1798332008817131800,
+        "duration_ns": 430175400,
+        "finished_ns": 1798332009247306200,
+        "outcome": "success",
+        "status": 200
+      },
+      "slow_dependency-0010": {
+        "admitted_ns": 1798332008913666500,
+        "duration_ns": 430227900,
+        "finished_ns": 1798332009343893200,
+        "outcome": "success",
+        "status": 200
+      },
+      "slow_dependency-0011": {
+        "admitted_ns": 1798332008991023000,
+        "duration_ns": 429540400,
+        "finished_ns": 1798332009420561000,
+        "outcome": "success",
+        "status": 200
+      },
+      "slow_dependency-0012": {
+        "admitted_ns": 1798332009072865100,
+        "duration_ns": 429092200,
+        "finished_ns": 1798332009501956700,
+        "outcome": "success",
+        "status": 200
+      },
+      "slow_dependency-0013": {
+        "admitted_ns": 1798332009149298200,
+        "duration_ns": 430658700,
+        "finished_ns": 1798332009579954200,
+        "outcome": "success",
+        "status": 200
+      },
+      "slow_dependency-0014": {
+        "admitted_ns": 1798332009231833300,
+        "duration_ns": 429697500,
+        "finished_ns": 1798332009661531200,
+        "outcome": "success",
+        "status": 200
+      },
+      "slow_dependency-0015": {
+        "admitted_ns": 1798332009321294800,
+        "duration_ns": 429094800,
+        "finished_ns": 1798332009750389500,
+        "outcome": "success",
+        "status": 200
+      },
+      "slow_dependency-0016": {
+        "admitted_ns": 1798332009407196000,
+        "duration_ns": 430675500,
+        "finished_ns": 1798332009837871300,
+        "outcome": "success",
+        "status": 200
+      },
+      "slow_dependency-0017": {
+        "admitted_ns": 1798332009489893600,
+        "duration_ns": 429706600,
+        "finished_ns": 1798332009919575200,
+        "outcome": "success",
+        "status": 200
+      },
+      "slow_dependency-0018": {
+        "admitted_ns": 1798332009579300200,
+        "duration_ns": 430253500,
+        "finished_ns": 1798332010009554300,
+        "outcome": "success",
+        "status": 200
+      },
+      "slow_dependency-0019": {
+        "admitted_ns": 1798332009656393600,
+        "duration_ns": 430704400,
+        "finished_ns": 1798332010087097400,
+        "outcome": "success",
+        "status": 200
+      },
+      "slow_dependency-0020": {
+        "admitted_ns": 1798332009740052100,
+        "duration_ns": 429547200,
+        "finished_ns": 1798332010169597800,
+        "outcome": "success",
+        "status": 200
+      },
+      "slow_dependency-0021": {
+        "admitted_ns": 1798332009825864900,
+        "duration_ns": 431427100,
+        "finished_ns": 1798332010257292000,
+        "outcome": "success",
+        "status": 200
+      },
+      "slow_dependency-0022": {
+        "admitted_ns": 1798332009908838600,
+        "duration_ns": 431401300,
+        "finished_ns": 1798332010340240200,
+        "outcome": "success",
+        "status": 200
+      },
+      "slow_dependency-0023": {
+        "admitted_ns": 1798332009989743800,
+        "duration_ns": 431161000,
+        "finished_ns": 1798332010420905400,
+        "outcome": "success",
+        "status": 200
+      }
+    },
+    "coverage_percent": 100.0,
+    "cutoff_unix_ns": 1798332012064854500,
+    "deadline_ms": 1000,
+    "eligible": 24,
+    "errors": 0,
+    "evaluator_version": 1,
+    "expected_eligible": 24,
+    "late_server_success_ids": [],
+    "missing_ids": [],
+    "p95_ms": 432.197,
+    "p99_ms": 433.03,
+    "quality": [],
+    "rule_version": 1,
+    "scenario": "slow_dependency",
+    "server_dependency_p95_ms": 428.326,
+    "server_duration_p95_ms": 428.598,
+    "server_generation": {
+      "success": 24
+    },
+    "server_quality": [],
+    "server_results": 24,
+    "server_writes": {
+      "complete": 24
+    },
+    "success": 24,
+    "throughput_per_s": 12.0,
+    "timeouts": 0,
+    "verdict": "fail",
+    "window_end_unix_ns": 1798332010064854500,
+    "window_start_unix_ns": 1798332008064854500
+  },
+  {
+    "admission_ids": [
+      "api_error_burst-0000",
+      "api_error_burst-0001",
+      "api_error_burst-0002",
+      "api_error_burst-0003",
+      "api_error_burst-0004",
+      "api_error_burst-0005",
+      "api_error_burst-0006",
+      "api_error_burst-0007",
+      "api_error_burst-0008",
+      "api_error_burst-0009",
+      "api_error_burst-0010",
+      "api_error_burst-0011",
+      "api_error_burst-0012",
+      "api_error_burst-0013",
+      "api_error_burst-0014",
+      "api_error_burst-0015",
+      "api_error_burst-0016",
+      "api_error_burst-0017",
+      "api_error_burst-0018",
+      "api_error_burst-0019",
+      "api_error_burst-0020",
+      "api_error_burst-0021",
+      "api_error_burst-0022",
+      "api_error_burst-0023"
+    ],
+    "caller_evidence": {
+      "api_error_burst-0000": {
+        "admitted_ns": 1798332010555897800,
+        "duration_ns": 5017900,
+        "finished_ns": 1798332010560912100,
+        "outcome": "success",
+        "status": 200
+      },
+      "api_error_burst-0001": {
+        "admitted_ns": 1798332010646739500,
+        "duration_ns": 5233700,
+        "finished_ns": 1798332010651969700,
+        "outcome": "success",
+        "status": 200
+      },
+      "api_error_burst-0002": {
+        "admitted_ns": 1798332010726836100,
+        "duration_ns": 5501900,
+        "finished_ns": 1798332010732336600,
+        "outcome": "success",
+        "status": 200
+      },
+      "api_error_burst-0003": {
+        "admitted_ns": 1798332010813830300,
+        "duration_ns": 5557900,
+        "finished_ns": 1798332010819386900,
+        "outcome": "success",
+        "status": 200
+      },
+      "api_error_burst-0004": {
+        "admitted_ns": 1798332010895829100,
+        "duration_ns": 5805800,
+        "finished_ns": 1798332010901633500,
+        "outcome": "success",
+        "status": 200
+      },
+      "api_error_burst-0005": {
+        "admitted_ns": 1798332010996172000,
+        "duration_ns": 4573100,
+        "finished_ns": 1798332011000742900,
+        "outcome": "success",
+        "status": 200
+      },
+      "api_error_burst-0006": {
+        "admitted_ns": 1798332011060486800,
+        "duration_ns": 5717000,
+        "finished_ns": 1798332011066202600,
+        "outcome": "success",
+        "status": 200
+      },
+      "api_error_burst-0007": {
+        "admitted_ns": 1798332011138520000,
+        "duration_ns": 5452500,
+        "finished_ns": 1798332011143970600,
+        "outcome": "success",
+        "status": 200
+      },
+      "api_error_burst-0008": {
+        "admitted_ns": 1798332011234330600,
+        "duration_ns": 3426800,
+        "finished_ns": 1798332011237756500,
+        "outcome": "error",
+        "status": 503
+      },
+      "api_error_burst-0009": {
+        "admitted_ns": 1798332011313439400,
+        "duration_ns": 5047800,
+        "finished_ns": 1798332011318483600,
+        "outcome": "error",
+        "status": 503
+      },
+      "api_error_burst-0010": {
+        "admitted_ns": 1798332011393197800,
+        "duration_ns": 2587300,
+        "finished_ns": 1798332011395786200,
+        "outcome": "error",
+        "status": 503
+      },
+      "api_error_burst-0011": {
+        "admitted_ns": 1798332011478271000,
+        "duration_ns": 1639700,
+        "finished_ns": 1798332011479910200,
+        "outcome": "error",
+        "status": 503
+      },
+      "api_error_burst-0012": {
+        "admitted_ns": 1798332011556774800,
+        "duration_ns": 3091100,
+        "finished_ns": 1798332011559865000,
+        "outcome": "error",
+        "status": 503
+      },
+      "api_error_burst-0013": {
+        "admitted_ns": 1798332011650605700,
+        "duration_ns": 3704800,
+        "finished_ns": 1798332011654309700,
+        "outcome": "error",
+        "status": 503
+      },
+      "api_error_burst-0014": {
+        "admitted_ns": 1798332011729520200,
+        "duration_ns": 3745900,
+        "finished_ns": 1798332011733262600,
+        "outcome": "error",
+        "status": 503
+      },
+      "api_error_burst-0015": {
+        "admitted_ns": 1798332011810077800,
+        "duration_ns": 3098300,
+        "finished_ns": 1798332011813187900,
+        "outcome": "error",
+        "status": 503
+      },
+      "api_error_burst-0016": {
+        "admitted_ns": 1798332011896724200,
+        "duration_ns": 4947500,
+        "finished_ns": 1798332011901664600,
+        "outcome": "success",
+        "status": 200
+      },
+      "api_error_burst-0017": {
+        "admitted_ns": 1798332011970749100,
+        "duration_ns": 5619400,
+        "finished_ns": 1798332011976368500,
+        "outcome": "success",
+        "status": 200
+      },
+      "api_error_burst-0018": {
+        "admitted_ns": 1798332012060865000,
+        "duration_ns": 5653800,
+        "finished_ns": 1798332012066517900,
+        "outcome": "success",
+        "status": 200
+      },
+      "api_error_burst-0019": {
+        "admitted_ns": 1798332012139836700,
+        "duration_ns": 5959600,
+        "finished_ns": 1798332012145792400,
+        "outcome": "success",
+        "status": 200
+      },
+      "api_error_burst-0020": {
+        "admitted_ns": 1798332012219931100,
+        "duration_ns": 5722600,
+        "finished_ns": 1798332012225652000,
+        "outcome": "success",
+        "status": 200
+      },
+      "api_error_burst-0021": {
+        "admitted_ns": 1798332012315340300,
+        "duration_ns": 6064300,
+        "finished_ns": 1798332012321401600,
+        "outcome": "success",
+        "status": 200
+      },
+      "api_error_burst-0022": {
+        "admitted_ns": 1798332012395019400,
+        "duration_ns": 6073600,
+        "finished_ns": 1798332012401089000,
+        "outcome": "success",
+        "status": 200
+      },
+      "api_error_burst-0023": {
+        "admitted_ns": 1798332012475647200,
+        "duration_ns": 6421200,
+        "finished_ns": 1798332012482067400,
+        "outcome": "success",
+        "status": 200
+      }
+    },
+    "coverage_percent": 100.0,
+    "cutoff_unix_ns": 1798332014552955000,
+    "deadline_ms": 1000,
+    "eligible": 24,
+    "errors": 8,
+    "evaluator_version": 1,
+    "expected_eligible": 24,
+    "late_server_success_ids": [],
+    "missing_ids": [],
+    "p95_ms": 6.074,
+    "p99_ms": 6.421,
+    "quality": [],
+    "rule_version": 1,
+    "scenario": "api_error_burst",
+    "server_dependency_p95_ms": 1.858,
+    "server_duration_p95_ms": 2.171,
+    "server_generation": {
+      "error": 8,
+      "success": 16
+    },
+    "server_quality": [],
+    "server_results": 24,
+    "server_writes": {
+      "complete": 24
+    },
+    "success": 16,
+    "throughput_per_s": 12.0,
+    "timeouts": 0,
+    "verdict": "fail",
+    "window_end_unix_ns": 1798332012552955000,
+    "window_start_unix_ns": 1798332010552955000
+  },
+  {
+    "admission_ids": [
+      "client_timeouts-0000",
+      "client_timeouts-0001",
+      "client_timeouts-0002",
+      "client_timeouts-0003",
+      "client_timeouts-0004",
+      "client_timeouts-0005",
+      "client_timeouts-0006",
+      "client_timeouts-0007",
+      "client_timeouts-0008",
+      "client_timeouts-0009",
+      "client_timeouts-0010",
+      "client_timeouts-0011",
+      "client_timeouts-0012",
+      "client_timeouts-0013",
+      "client_timeouts-0014",
+      "client_timeouts-0015",
+      "client_timeouts-0016",
+      "client_timeouts-0017",
+      "client_timeouts-0018",
+      "client_timeouts-0019",
+      "client_timeouts-0020",
+      "client_timeouts-0021",
+      "client_timeouts-0022",
+      "client_timeouts-0023"
+    ],
+    "caller_evidence": {
+      "client_timeouts-0000": {
+        "admitted_ns": 1798332012627711900,
+        "duration_ns": 175317200,
+        "finished_ns": 1798332012803051600,
+        "outcome": "timeout",
+        "status": null
+      },
+      "client_timeouts-0001": {
+        "admitted_ns": 1798332012712010400,
+        "duration_ns": 153635100,
+        "finished_ns": 1798332012865645000,
+        "outcome": "timeout",
+        "status": null
+      },
+      "client_timeouts-0002": {
+        "admitted_ns": 1798332012803274100,
+        "duration_ns": 152945400,
+        "finished_ns": 1798332012956224900,
+        "outcome": "timeout",
+        "status": null
+      },
+      "client_timeouts-0003": {
+        "admitted_ns": 1798332012880994300,
+        "duration_ns": 154425100,
+        "finished_ns": 1798332013035421300,
+        "outcome": "timeout",
+        "status": null
+      },
+      "client_timeouts-0004": {
+        "admitted_ns": 1798332012956718400,
+        "duration_ns": 155147700,
+        "finished_ns": 1798332013111868400,
+        "outcome": "timeout",
+        "status": null
+      },
+      "client_timeouts-0005": {
+        "admitted_ns": 1798332013050367300,
+        "duration_ns": 161645500,
+        "finished_ns": 1798332013212010700,
+        "outcome": "timeout",
+        "status": null
+      },
+      "client_timeouts-0006": {
+        "admitted_ns": 1798332013128017500,
+        "duration_ns": 158814600,
+        "finished_ns": 1798332013286829900,
+        "outcome": "timeout",
+        "status": null
+      },
+      "client_timeouts-0007": {
+        "admitted_ns": 1798332013212216200,
+        "duration_ns": 165915600,
+        "finished_ns": 1798332013378134300,
+        "outcome": "timeout",
+        "status": null
+      },
+      "client_timeouts-0008": {
+        "admitted_ns": 1798332013303719200,
+        "duration_ns": 157016000,
+        "finished_ns": 1798332013460736700,
+        "outcome": "timeout",
+        "status": null
+      },
+      "client_timeouts-0009": {
+        "admitted_ns": 1798332013378300600,
+        "duration_ns": 163239600,
+        "finished_ns": 1798332013541542200,
+        "outcome": "timeout",
+        "status": null
+      },
+      "client_timeouts-0010": {
+        "admitted_ns": 1798332013460864600,
+        "duration_ns": 161118100,
+        "finished_ns": 1798332013621985000,
+        "outcome": "timeout",
+        "status": null
+      },
+      "client_timeouts-0011": {
+        "admitted_ns": 1798332013541855900,
+        "duration_ns": 162300500,
+        "finished_ns": 1798332013704158100,
+        "outcome": "timeout",
+        "status": null
+      },
+      "client_timeouts-0012": {
+        "admitted_ns": 1798332013622185600,
+        "duration_ns": 157904700,
+        "finished_ns": 1798332013780092200,
+        "outcome": "timeout",
+        "status": null
+      },
+      "client_timeouts-0013": {
+        "admitted_ns": 1798332013704864700,
+        "duration_ns": 151339500,
+        "finished_ns": 1798332013856206100,
+        "outcome": "timeout",
+        "status": null
+      },
+      "client_timeouts-0014": {
+        "admitted_ns": 1798332013795248900,
+        "duration_ns": 157091000,
+        "finished_ns": 1798332013952342900,
+        "outcome": "timeout",
+        "status": null
+      },
+      "client_timeouts-0015": {
+        "admitted_ns": 1798332013871855400,
+        "duration_ns": 166297200,
+        "finished_ns": 1798332014038155200,
+        "outcome": "timeout",
+        "status": null
+      },
+      "client_timeouts-0016": {
+        "admitted_ns": 1798332013967970700,
+        "duration_ns": 161963400,
+        "finished_ns": 1798332014129934000,
+        "outcome": "timeout",
+        "status": null
+      },
+      "client_timeouts-0017": {
+        "admitted_ns": 1798332014038458800,
+        "duration_ns": 159436300,
+        "finished_ns": 1798332014197897700,
+        "outcome": "timeout",
+        "status": null
+      },
+      "client_timeouts-0018": {
+        "admitted_ns": 1798332014130077300,
+        "duration_ns": 158092500,
+        "finished_ns": 1798332014288173000,
+        "outcome": "timeout",
+        "status": null
+      },
+      "client_timeouts-0019": {
+        "admitted_ns": 1798332014214692400,
+        "duration_ns": 159519700,
+        "finished_ns": 1798332014374212400,
+        "outcome": "timeout",
+        "status": null
+      },
+      "client_timeouts-0020": {
+        "admitted_ns": 1798332014288330100,
+        "duration_ns": 156684800,
+        "finished_ns": 1798332014445016800,
+        "outcome": "timeout",
+        "status": null
+      },
+      "client_timeouts-0021": {
+        "admitted_ns": 1798332014374414100,
+        "duration_ns": 169074400,
+        "finished_ns": 1798332014543492200,
+        "outcome": "timeout",
+        "status": null
+      },
+      "client_timeouts-0022": {
+        "admitted_ns": 1798332014461467900,
+        "duration_ns": 163983100,
+        "finished_ns": 1798332014625452000,
+        "outcome": "timeout",
+        "status": null
+      },
+      "client_timeouts-0023": {
+        "admitted_ns": 1798332014544148800,
+        "duration_ns": 164150100,
+        "finished_ns": 1798332014708301600,
+        "outcome": "timeout",
+        "status": null
+      }
+    },
+    "coverage_percent": 100.0,
+    "cutoff_unix_ns": 1798332016620914800,
+    "deadline_ms": 150,
+    "eligible": 24,
+    "errors": 0,
+    "evaluator_version": 1,
+    "expected_eligible": 24,
+    "late_server_success_ids": [
+      "client_timeouts-0000",
+      "client_timeouts-0001",
+      "client_timeouts-0002",
+      "client_timeouts-0003",
+      "client_timeouts-0004",
+      "client_timeouts-0005",
+      "client_timeouts-0006",
+      "client_timeouts-0007",
+      "client_timeouts-0008",
+      "client_timeouts-0009",
+      "client_timeouts-0010",
+      "client_timeouts-0011",
+      "client_timeouts-0012",
+      "client_timeouts-0013",
+      "client_timeouts-0014",
+      "client_timeouts-0015",
+      "client_timeouts-0016",
+      "client_timeouts-0017",
+      "client_timeouts-0018",
+      "client_timeouts-0019",
+      "client_timeouts-0020",
+      "client_timeouts-0021",
+      "client_timeouts-0022",
+      "client_timeouts-0023"
+    ],
+    "missing_ids": [],
+    "p95_ms": 169.074,
+    "p99_ms": 175.317,
+    "quality": [],
+    "rule_version": 1,
+    "scenario": "client_timeouts",
+    "server_dependency_p95_ms": 428.505,
+    "server_duration_p95_ms": 428.828,
+    "server_generation": {
+      "success": 24
+    },
+    "server_quality": [],
+    "server_results": 24,
+    "server_writes": {
+      "disconnected": 24
+    },
+    "success": 0,
+    "throughput_per_s": 12.0,
+    "timeouts": 24,
+    "verdict": "fail",
+    "window_end_unix_ns": 1798332014620914800,
+    "window_start_unix_ns": 1798332012620914800
+  },
+  {
+    "admission_ids": [
+      "telemetry_interruption-0000",
+      "telemetry_interruption-0001",
+      "telemetry_interruption-0002",
+      "telemetry_interruption-0003",
+      "telemetry_interruption-0004",
+      "telemetry_interruption-0005",
+      "telemetry_interruption-0006",
+      "telemetry_interruption-0007",
+      "telemetry_interruption-0008",
+      "telemetry_interruption-0009",
+      "telemetry_interruption-0010",
+      "telemetry_interruption-0011",
+      "telemetry_interruption-0012",
+      "telemetry_interruption-0013",
+      "telemetry_interruption-0014",
+      "telemetry_interruption-0015",
+      "telemetry_interruption-0016",
+      "telemetry_interruption-0017",
+      "telemetry_interruption-0018",
+      "telemetry_interruption-0019",
+      "telemetry_interruption-0020",
+      "telemetry_interruption-0021",
+      "telemetry_interruption-0022",
+      "telemetry_interruption-0023"
+    ],
+    "caller_evidence": {
+      "telemetry_interruption-0000": {
+        "admitted_ns": 1798332015074079100,
+        "duration_ns": 5119900,
+        "finished_ns": 1798332015079196700,
+        "outcome": "success",
+        "status": 200
+      },
+      "telemetry_interruption-0001": {
+        "admitted_ns": 1798332015153746500,
+        "duration_ns": 4699100,
+        "finished_ns": 1798332015158444900,
+        "outcome": "success",
+        "status": 200
+      },
+      "telemetry_interruption-0002": {
+        "admitted_ns": 1798332015232882700,
+        "duration_ns": 5397900,
+        "finished_ns": 1798332015238279700,
+        "outcome": "success",
+        "status": 200
+      },
+      "telemetry_interruption-0003": {
+        "admitted_ns": 1798332015312935300,
+        "duration_ns": 4651000,
+        "finished_ns": 1798332015317583700,
+        "outcome": "success",
+        "status": 200
+      },
+      "telemetry_interruption-0004": {
+        "admitted_ns": 1798332015409446700,
+        "duration_ns": 5424000,
+        "finished_ns": 1798332015414867800,
+        "outcome": "success",
+        "status": 200
+      },
+      "telemetry_interruption-0005": {
+        "admitted_ns": 1798332015499458300,
+        "duration_ns": 2724400,
+        "finished_ns": 1798332015502181300,
+        "outcome": "success",
+        "status": 200
+      },
+      "telemetry_interruption-0006": {
+        "admitted_ns": 1798332015580286100,
+        "duration_ns": 3483300,
+        "finished_ns": 1798332015583769000,
+        "outcome": "success",
+        "status": 200
+      },
+      "telemetry_interruption-0007": {
+        "admitted_ns": 1798332015649275900,
+        "duration_ns": 4048900,
+        "finished_ns": 1798332015653323700,
+        "outcome": "success",
+        "status": 200
+      },
+      "telemetry_interruption-0016": {
+        "admitted_ns": 1798332016406700000,
+        "duration_ns": 5038400,
+        "finished_ns": 1798332016411737700,
+        "outcome": "success",
+        "status": 200
+      },
+      "telemetry_interruption-0017": {
+        "admitted_ns": 1798332016485185400,
+        "duration_ns": 5919200,
+        "finished_ns": 1798332016491100200,
+        "outcome": "success",
+        "status": 200
+      },
+      "telemetry_interruption-0018": {
+        "admitted_ns": 1798332016566105100,
+        "duration_ns": 4008700,
+        "finished_ns": 1798332016570112300,
+        "outcome": "success",
+        "status": 200
+      },
+      "telemetry_interruption-0019": {
+        "admitted_ns": 1798332016654537400,
+        "duration_ns": 2688400,
+        "finished_ns": 1798332016657225100,
+        "outcome": "success",
+        "status": 200
+      },
+      "telemetry_interruption-0020": {
+        "admitted_ns": 1798332016740672200,
+        "duration_ns": 4045000,
+        "finished_ns": 1798332016744716400,
+        "outcome": "success",
+        "status": 200
+      },
+      "telemetry_interruption-0021": {
+        "admitted_ns": 1798332016816466400,
+        "duration_ns": 4159100,
+        "finished_ns": 1798332016820624100,
+        "outcome": "success",
+        "status": 200
+      },
+      "telemetry_interruption-0022": {
+        "admitted_ns": 1798332016896432100,
+        "duration_ns": 5322800,
+        "finished_ns": 1798332016901753800,
+        "outcome": "success",
+        "status": 200
+      },
+      "telemetry_interruption-0023": {
+        "admitted_ns": 1798332016984835000,
+        "duration_ns": 5097100,
+        "finished_ns": 1798332016989932300,
+        "outcome": "success",
+        "status": 200
+      }
+    },
+    "coverage_percent": 66.667,
+    "cutoff_unix_ns": 1798332019062471600,
+    "deadline_ms": 1000,
+    "eligible": 24,
+    "errors": 0,
+    "evaluator_version": 1,
+    "expected_eligible": 24,
+    "late_server_success_ids": [],
+    "missing_ids": [
+      "telemetry_interruption-0008",
+      "telemetry_interruption-0009",
+      "telemetry_interruption-0010",
+      "telemetry_interruption-0011",
+      "telemetry_interruption-0012",
+      "telemetry_interruption-0013",
+      "telemetry_interruption-0014",
+      "telemetry_interruption-0015"
+    ],
+    "p95_ms": 5.919,
+    "p99_ms": 5.919,
+    "quality": [
+      "caller outcome coverage below minimum"
+    ],
+    "rule_version": 1,
+    "scenario": "telemetry_interruption",
+    "server_dependency_p95_ms": 1.893,
+    "server_duration_p95_ms": 2.186,
+    "server_generation": {
+      "success": 24
+    },
+    "server_quality": [],
+    "server_results": 24,
+    "server_writes": {
+      "complete": 24
+    },
+    "success": 16,
+    "throughput_per_s": 12.0,
+    "timeouts": 0,
+    "verdict": "insufficient_evidence",
+    "window_end_unix_ns": 1798332017062471600,
+    "window_start_unix_ns": 1798332015062471600
+  }
+]

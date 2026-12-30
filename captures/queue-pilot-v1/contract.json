@@ -1,0 +1,106 @@
+{
+  "deadline_ms": 1000,
+  "lateness_ms": 5000,
+  "minimum_admissions": 20,
+  "minimum_coverage_percent": 100,
+  "scenarios": [
+    {
+      "count": 24,
+      "expected": {
+        "success": 24,
+        "verdict": "pass"
+      },
+      "interval_ms": 65,
+      "name": "healthy",
+      "workers": 2
+    },
+    {
+      "count": 120,
+      "deadline_ms": 2500,
+      "expected": {
+        "success": 120,
+        "verdict": "pass"
+      },
+      "interval_ms": 12,
+      "name": "higher_rate_one",
+      "workers": 1
+    },
+    {
+      "count": 120,
+      "deadline_ms": 2500,
+      "expected": {
+        "success": 120,
+        "verdict": "pass"
+      },
+      "interval_ms": 12,
+      "name": "higher_rate_four",
+      "workers": 4
+    },
+    {
+      "count": 24,
+      "expected": {
+        "late": 8,
+        "success": 16,
+        "verdict": "fail"
+      },
+      "fault": "slowdown",
+      "fault_from": 16,
+      "interval_ms": 65,
+      "name": "slowdown_retry",
+      "workers": 2
+    },
+    {
+      "count": 24,
+      "expected": {
+        "success": 24,
+        "verdict": "pass"
+      },
+      "fault": "crash",
+      "interval_ms": 65,
+      "name": "crash_redelivery",
+      "workers": 2
+    },
+    {
+      "count": 24,
+      "expected": {
+        "late": 8,
+        "success": 16,
+        "verdict": "fail"
+      },
+      "fault": "redrive",
+      "fault_from": 16,
+      "interval_ms": 65,
+      "name": "redrive",
+      "workers": 2
+    },
+    {
+      "count": 24,
+      "expected": {
+        "missing": 8,
+        "success": 16,
+        "verdict": "fail"
+      },
+      "fault": "pending",
+      "fault_from": 16,
+      "interval_ms": 65,
+      "name": "confirmed_pending",
+      "workers": 2
+    },
+    {
+      "count": 24,
+      "expected": {
+        "success": 16,
+        "verdict": "insufficient_evidence"
+      },
+      "fault": "loss",
+      "fault_from": 16,
+      "interval_ms": 65,
+      "name": "lost_outcomes",
+      "workers": 2
+    }
+  ],
+  "success_percent": 95,
+  "version": 1,
+  "window_ms": 2000,
+  "workload": "queue_report"
+}

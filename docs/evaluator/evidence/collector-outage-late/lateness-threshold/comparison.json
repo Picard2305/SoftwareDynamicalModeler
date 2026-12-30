@@ -1,0 +1,47 @@
+{
+  "boundary_checks": {
+    "below": {
+      "admitted_caller_outcomes": 8,
+      "allowance_ms": 3914,
+      "cutoff_minus_latest_required_receipt_ns": -977700,
+      "cutoff_unix_ns": 1798332813730434400,
+      "quality": [
+        "admission inventory mismatch",
+        "invalid window seal",
+        "minimum admissions unmet"
+      ],
+      "replay": {
+        "matches_duplicated": true,
+        "matches_reversed": true,
+        "matches_saved": true
+      },
+      "verdict": "insufficient_evidence"
+    },
+    "threshold": {
+      "admitted_caller_outcomes": 24,
+      "allowance_ms": 3915,
+      "cutoff_minus_latest_required_receipt_ns": 22300,
+      "cutoff_unix_ns": 1798332813731434400,
+      "quality": [],
+      "replay": {
+        "matches_duplicated": true,
+        "matches_reversed": true,
+        "matches_saved": true
+      },
+      "verdict": "pass"
+    }
+  },
+  "capture_sha256": "d90a1e24cacf736426e7d12d54c70577b87c4b00edc7595e67b15213727d6281",
+  "earlier_evaluations_preserved": true,
+  "latest_required_receipt_after_window_end_ns": 3914977700,
+  "minimum_valid_allowance_ms": 1001,
+  "records_at_latest_required_receipt": {
+    "client_result": 16,
+    "client_start": 16,
+    "window": 1
+  },
+  "smallest_passing_allowance_ms": 3915,
+  "verdict_counts_below_threshold": {
+    "insufficient_evidence": 2914
+  }
+}

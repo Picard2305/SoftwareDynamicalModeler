@@ -1,0 +1,128 @@
+{
+  "collector_capture": "captures/pilot-collector",
+  "collector_version": "0.167.0",
+  "collector_windows_amd64_archive_sha256": "c6fc1269c202c9a9135912fba44e97433adc634a627eeeb9717e4b6043588b40",
+  "contract_matches": true,
+  "direct_capture": "captures/pilot-v1",
+  "event_counts_per_path": {
+    "client_result": 232,
+    "client_start": 240,
+    "server_result": 240,
+    "window": 6
+  },
+  "event_inventory_matches": true,
+  "replay": {
+    "collector": {
+      "matches_duplicated": true,
+      "matches_reversed": true,
+      "matches_saved": true
+    },
+    "direct": {
+      "matches_duplicated": true,
+      "matches_reversed": true,
+      "matches_saved": true
+    }
+  },
+  "scenario_checks_match": true,
+  "scenarios": [
+    {
+      "collector_coverage_percent": 100.0,
+      "collector_p95_ms": 15.373,
+      "collector_verdict": "pass",
+      "direct_coverage_percent": 100.0,
+      "direct_p95_ms": 6.535,
+      "direct_verdict": "pass",
+      "eligible": 24,
+      "errors": 0,
+      "late_server_success_count": 0,
+      "missing_ids": [],
+      "scenario": "baseline",
+      "success": 24,
+      "timeouts": 0
+    },
+    {
+      "collector_coverage_percent": 100.0,
+      "collector_p95_ms": 10.255,
+      "collector_verdict": "pass",
+      "direct_coverage_percent": 100.0,
+      "direct_p95_ms": 7.012,
+      "direct_verdict": "pass",
+      "eligible": 120,
+      "errors": 0,
+      "late_server_success_count": 0,
+      "missing_ids": [],
+      "scenario": "higher_rate",
+      "success": 120,
+      "timeouts": 0
+    },
+    {
+      "collector_coverage_percent": 100.0,
+      "collector_p95_ms": 432.197,
+      "collector_verdict": "fail",
+      "direct_coverage_percent": 100.0,
+      "direct_p95_ms": 435.767,
+      "direct_verdict": "fail",
+      "eligible": 24,
+      "errors": 0,
+      "late_server_success_count": 0,
+      "missing_ids": [],
+      "scenario": "slow_dependency",
+      "success": 24,
+      "timeouts": 0
+    },
+    {
+      "collector_coverage_percent": 100.0,
+      "collector_p95_ms": 6.074,
+      "collector_verdict": "fail",
+      "direct_coverage_percent": 100.0,
+      "direct_p95_ms": 6.796,
+      "direct_verdict": "fail",
+      "eligible": 24,
+      "errors": 8,
+      "late_server_success_count": 0,
+      "missing_ids": [],
+      "scenario": "api_error_burst",
+      "success": 16,
+      "timeouts": 0
+    },
+    {
+      "collector_coverage_percent": 100.0,
+      "collector_p95_ms": 169.074,
+      "collector_verdict": "fail",
+      "direct_coverage_percent": 100.0,
+      "direct_p95_ms": 167.437,
+      "direct_verdict": "fail",
+      "eligible": 24,
+      "errors": 0,
+      "late_server_success_count": 24,
+      "missing_ids": [],
+      "scenario": "client_timeouts",
+      "success": 0,
+      "timeouts": 24
+    },
+    {
+      "collector_coverage_percent": 66.667,
+      "collector_p95_ms": 5.919,
+      "collector_verdict": "insufficient_evidence",
+      "direct_coverage_percent": 66.667,
+      "direct_p95_ms": 7.694,
+      "direct_verdict": "insufficient_evidence",
+      "eligible": 24,
+      "errors": 0,
+      "late_server_success_count": 0,
+      "missing_ids": [
+        "telemetry_interruption-0008",
+        "telemetry_interruption-0009",
+        "telemetry_interruption-0010",
+        "telemetry_interruption-0011",
+        "telemetry_interruption-0012",
+        "telemetry_interruption-0013",
+        "telemetry_interruption-0014",
+        "telemetry_interruption-0015"
+      ],
+      "scenario": "telemetry_interruption",
+      "success": 16,
+      "timeouts": 0
+    }
+  ]
+}

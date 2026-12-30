@@ -1,0 +1,134 @@
+{
+  "backlog_observations": [
+    {
+      "claimed": 6,
+      "elapsed_ns": 239516300,
+      "failed": 0,
+      "published": 6
+    }
+  ],
+  "capture_bytes": 8132,
+  "configured_inter_batch_s": 0,
+  "elapsed_ns": 5609583400,
+  "environment": {
+    "collector_endpoint": null,
+    "cpu_count": 8,
+    "platform": "Windows-10-10.0.19045-SP0",
+    "processor": "Intel64 Family 6 Model 126 Stepping 5, GenuineIntel",
+    "protobuf": "6.33.5",
+    "python": "3.14.2",
+    "sqlite": "3.50.4"
+  },
+  "evaluation_ns": 251412100,
+  "ingest_by_profile": [
+    {
+      "capture_bytes": 8132,
+      "failed_exports": 1,
+      "ingest_ns": 374695200,
+      "interruption_ns": 1798513839407872400,
+      "profile": "microservices",
+      "records": 26,
+      "records_accepted": 26,
+      "transport_recovery_ns": 296653800,
+      "wire_bytes": 4938
+    }
+  ],
+  "label_cardinality": {
+    "environment": 1,
+    "profile": 1
+  },
+  "mode": "recovery",
+  "paging_enabled": false,
+  "peak_sampled_wal_bytes": 0,
+  "profiles": [
+    "microservices"
+  ],
+  "queries": {
+    "comparison": 1,
+    "evidence": 1,
+    "list": 1
+  },
+  "query_comparison_window_count": 3,
+  "records": 26,
+  "records_accepted": 26,
+  "rules": 1,
+  "rules_per_profile": 1,
+  "scorecard": {
+    "agreement": 3,
+    "agreement_rate": 1.0,
+    "cases": [
+      {
+        "delay_ns": 6155239000,
+        "expected": "pass",
+        "observed": "pass",
+        "predefined_fault": false,
+        "recovery_ns": 5203659500,
+        "run_id": "2d772e157c0b498a7ca8f2c955f5e42401cad9a95f91cd7047e0c792c9f3c35c",
+        "scenario": "window-0",
+        "transport_recovery_ns": 296653800,
+        "truth": "pass"
+      },
+      {
+        "delay_ns": 6189260100,
+        "expected": "fail",
+        "observed": "fail",
+        "predefined_fault": true,
+        "recovery_ns": null,
+        "run_id": "72427ee47104dcce2624e7a4781ba4dd58d485631c00e4ab54cc7ff9b204b933",
+        "scenario": "window-1",
+        "transport_recovery_ns": null,
+        "truth": "fail"
+      },
+      {
+        "delay_ns": null,
+        "expected": "insufficient_evidence",
+        "observed": "insufficient_evidence",
+        "predefined_fault": true,
+        "recovery_ns": null,
+        "run_id": "1420ee6a42e09242476cfb386b85bf8944c682f0f147566169d0be3168176fa9",
+        "scenario": "window-2",
+        "transport_recovery_ns": null,
+        "truth": "pass"
+      }
+    ],
+    "count": 3,
+    "false_failures": 0,
+    "false_passes": 0,
+    "insufficient": 1,
+    "insufficient_rate": 0.3333333333333333,
+    "p95_verdict_delay_ns": 6189260100,
+    "passes": true,
+    "predefined_fault_false_passes": 0,
+    "profiles": {
+      "microservices": {
+        "agreement": 3,
+        "agreement_rate": 1.0,
+        "count": 3,
+        "false_failures": 0,
+        "false_passes": 0,
+        "insufficient": 1,
+        "insufficient_rate": 0.3333333333333333,
+        "p95_verdict_delay_ns": 6189260100,
+        "predefined_fault_false_passes": 0,
+        "recovery_ns": [
+          5203659500
+        ]
+      }
+    },
+    "recovery_ns": [
+      5203659500
+    ]
+  },
+  "shadow": {
+    "baseline": "fail",
+    "candidate": "pass",
+    "candidate_threshold_percent": 75,
+    "run_id": "72427ee47104dcce2624e7a4781ba4dd58d485631c00e4ab54cc7ff9b204b933"
+  },
+  "sqlite_bytes": 217088,
+  "test_receipts": 2,
+  "time_basis": "synthetic event timestamps, real publication clock",
+  "windows": 3,
+  "windows_per_profile": 3,
+  "wire_bytes": 4938
+}
