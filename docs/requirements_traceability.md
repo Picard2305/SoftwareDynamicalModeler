@@ -327,7 +327,7 @@ Each criterion's expected behavior remains defined in the approved PRD. Executab
 | QUE-019-AC-01 | AT | `tests/acceptance/test_queueing_validation.py::test_ineligible_evaluation_grid` | Named test passed in both final installed-wheel suites; independent calculations/inspection where applicable. See verification report. | PASS |
 | QUE-019-AC-02 | AT | `tests/acceptance/test_queueing_validation.py::test_prediction_failure_report` | Named test passed in both final installed-wheel suites; independent calculations/inspection where applicable. See verification report. | PASS |
 | QUE-019-AC-03 | AT | `tests/acceptance/test_queueing_validation.py::test_evaluation_statuses` | Named test passed in both final installed-wheel suites; independent calculations/inspection where applicable. See verification report. | PASS |
-| QUE-020-AC-01 | manual, analytical | `docs/queueing_verification_report.md#REV-020-01` | BLOCKED — audit and code review completed; historical replay, Windows and parent integration/release disposition outstanding. | BLOCKED |
+| QUE-020-AC-01 | manual, analytical | `docs/queueing_verification_report.md#REV-020-01` | BLOCKED — audit and code review completed; Windows verified; historical replay and parent integration/release disposition outstanding. | BLOCKED |
 | QUE-020-AC-02 | manual | `docs/queueing_verification_report.md#REV-020-02` | Manual/analytical evidence in verification report; applicable installed test passed on both Python versions. | PASS |
 
 ### Queueing decisions/deviations and evidence gates
@@ -346,9 +346,11 @@ Each criterion's expected behavior remains defined in the approved PRD. Executab
 | D-10 | QUE-004,007,008,018,020 | Approved for implementation: numerical tolerances, error policy, standard dependencies and deterministic property sweeps. |
 | D-11 | QUE-012,020 | Approved for implementation: verify Python 3.13/3.14 and Windows where available, document unavailable checks for owner disposition. |
 
-- Requirements identified: 16; acceptance criteria: 42; 13 requirements PASS, 3 BLOCKED; 39 criteria PASS, 3 BLOCKED; no approved deviations. Linux package verification complete on two supported Python versions; research parent integration and Windows not verified.
+- Requirements identified: 16; acceptance criteria: 42; 13 requirements PASS, 3 BLOCKED; 39 criteria PASS, 3 BLOCKED; no approved deviations. Linux and Windows package verification complete on Python 3.13/3.14; research parent integration not verified.
 - Historical reproduction, confirmatory experiments, service calibration execution, instrumentation comparison, raw lifecycle and clock processing remain outside this approval. No such experiments were run. Package baseline and final suites executed; see the verification report.
-- Final gate: implementation code quality review Pass; release gate BLOCKED pending separately authorized research integration, Windows verification and disposition of historical replay/release limitations. No release/tag/publish/main merge or parent gitlink change.
+- Final gate: implementation code quality review Pass; release gate BLOCKED pending separately authorized research integration and disposition of historical replay/release limitations. Package main merged via PR #4; no release/tag/publish or parent gitlink change.
 
 
 **Actual implementation handoff:** [package revision](https://github.com/Picard2305/sdmodeler/tree/185722b0051dd54307e43faf056bda752785b800) and [verification report](queueing_verification_report.md). Conditional historical reproduction stays blocked. Version 0.2.0.dev0 is development metadata, not a published release. No code quality findings remain open; platform, scientific and integration evidence are separate gates.
+
+**Windows follow-up (2026-12-30):** [Windows verification run](https://github.com/Picard2305/sdmodeler/actions/runs/52734880043) passed all 73 installed-wheel tests, zero skips, on CPython 3.13.17 and 3.14.11; both dependency checks clean. D-11 platform evidence complete for the tested environments. Package main e2145359886dec01a4674f8a1f67df72819d14e2 contains the exact tested implementation. See the [verification supplement](queueing_verification_report.md#windows-verification-supplement--2026-12-30). Criterion totals unchanged (39 PASS, 3 BLOCKED). No parent integration or scientific replay authorized or performed.

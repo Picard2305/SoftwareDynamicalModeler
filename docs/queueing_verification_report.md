@@ -1,7 +1,7 @@
 # Queueing 0.2.0 development increment — verification and handoff
 
 **Date:** 2026-12-30  
-**Status:** Implementation verified on Linux for Python 3.13/3.14; **release/integration gate remains BLOCKED**. No PyPI publication, main merge, research submodule update, historical replay or new empirical study.
+**Status:** Implementation verified on Linux and Windows for Python 3.13/3.14; package feature merged into package main independently of this verification; **release/integration gate remains BLOCKED**. No PyPI publication, research submodule update, historical replay or new empirical study.
 
 ## Approved scope and identity
 
@@ -113,7 +113,7 @@ Each executable reference was checked against actual source test function names,
 | QUE-019-AC-01 | PASS — named executable verification reference collected and passed in both final installed-wheel full suites; see command and evidence records below. |
 | QUE-019-AC-02 | PASS — named executable verification reference collected and passed in both final installed-wheel full suites; see command and evidence records below. |
 | QUE-019-AC-03 | PASS — named executable verification reference collected and passed in both final installed-wheel full suites; see command and evidence records below. |
-| QUE-020-AC-01 | BLOCKED — software audit and Clean Code complete on Linux, but Windows, parent integration and release limitation disposition remain outstanding. |
+| QUE-020-AC-01 | BLOCKED — software audit and Clean Code complete; Windows verified in the supplement; parent integration and release limitation disposition remain outstanding. |
 | QUE-020-AC-02 | PASS — inspected README development version, verified example, limitations and no scientific accuracy assertion. |
 
 ### REV-004-03
@@ -126,13 +126,13 @@ PASS. Stage 1 document preserves historical five comparators (empty baseline, co
 BLOCKED. Separate research authorization, historic source/data integrity, raw lifecycle/clock eligibility, frozen evaluation and independent runs are required. No replay, fresh data collection, service calibration campaign, overhead evaluation or confirmatory analysis conducted. Historical result remains exploratory.
 
 ### REV-012-01
-PASS on Linux 3.13 and 3.14; see `tests/integration/test_queueing_installation.py::test_installed_queueing_api`, exact wheel hash and pip check results. Windows release verification is still outstanding.
+PASS on Linux 3.13 and 3.14; see `tests/integration/test_queueing_installation.py::test_installed_queueing_api`, exact wheel hash and pip check results. Windows installed-wheel verification also passed; see the supplement below.
 
 ### REV-017-02
 PASS. README distinguishes offered, accepted/enqueued, service-started, completed and fluid model outflow; all three known-input labels are explicit; no individual job processing or unknown-arrival forecast is represented.
 
 ### REV-020-01
-BLOCKED for release. This report and canonical traceability audit cover all 42 criteria. Clean Code gate below passes for inspected code on the tested tree. Historical replay remains blocked, Windows and parent integration are unverified, no release limitations approved. Owner must decide separately whether and when to integrate/publish. Do not describe this as a verified publication candidate on Windows or validated scientific queueing model.
+BLOCKED for release. This report and canonical traceability audit cover all 42 criteria. Clean Code gate below passes for inspected code on the tested tree. Historical replay remains blocked, Windows is now verified, parent integration is unverified, and no release limitations are approved. Owner must decide separately whether and when to integrate/publish. Do not describe this as a release-approved or scientifically validated queueing model.
 
 ### REV-020-02
 PASS. README documents model assumptions, installed example (actually tested), units, provenance, legacy behavior, 0.2.0.dev0 version and no scientific validation claim.
@@ -169,5 +169,16 @@ Harness issue (not production defect): initial both wheel suite invocations reso
 ## Final disposition
 
 - 16 requirements identified; 13 PASS at the implemented-software scope, 3 BLOCKED for historical reproduction, parent integration and release audit. 39 of 42 acceptance criteria PASS; three visibly BLOCKED. No implied approval of release limitation; no requirement marked verified based on test count alone.
-- Version is development-only 0.2.0.dev0. No main merge, tag, publication or parent gitlink change. Linux tested; Windows still pending. Actual lifecycle validation, empirical error distribution, stochastic timing and independent scientific predictive performance remain unverified.
-- Next decision: review this implementation and decide whether to authorize Windows verification and parent integration separately. If desired, specify historical reproduction/independent confirmatory protocol with verified inputs before conducting any scientific exercise.
+- Version is development-only 0.2.0.dev0. Package main now contains the exact tested implementation (PR #4); no release tag, publication or parent gitlink change. Linux and Windows tested. Actual lifecycle validation, empirical error distribution, stochastic timing and independent scientific predictive performance remain unverified.
+- Next decision: decide whether to authorize parent integration and separately approve the release limitations. If desired, specify historical reproduction/independent confirmatory protocol with verified inputs before conducting any scientific exercise.
+
+## Windows verification supplement — 2026-12-30
+
+Package [PR #4](https://github.com/Picard2305/sdmodeler/pull/4) had already merged before this verification. Package main at e2145359886dec01a4674f8a1f67df72819d14e2 was one merge commit ahead of the tested implementation 185722b0051dd54307e43faf056bda752785b800 with zero changed files. The verification branch `verification/queueing-windows` added only a CI workflow at 9c3d0b396cd78f3af5346f4ce8c2a5ff6b6cf701; no implementation changes were made. Workflow [run 52734880043](https://github.com/Picard2305/sdmodeler/actions/runs/52734880043) completed successfully on Windows runners. Both jobs built a wheel, installed it in a separate venv, ran pip check, and ran the full installed-wheel suite including the installation subprocess; a JUnit guard required at least 73 tests and zero skips.
+
+| Interpreter | Passed | Failed | Skipped | Warnings | pip check | Wheel SHA-256 |
+|---|---:|---:|---:|---:|---|---|
+| CPython 3.13.17 | 73 | 0 | 0 | 4 | Clean | D1E43383E26A77D62F179C3033EEDC9F155E6E895987BE154E8E064C9C6D8BFA |
+| CPython 3.14.11 | 73 | 0 | 0 | 4 | Clean | F436892E91A08FDC2E37F1550DF642626510014AF348FB9E001AD5B9B42BB27E |
+
+Windows logs: [3.13 job](https://github.com/Picard2305/sdmodeler/actions/runs/52734880043/job/163213337691), [3.14 job](https://github.com/Picard2305/sdmodeler/actions/runs/52734880043/job/163213338353). D-11 platform verification is fulfilled for these tested environments. Existing 39 PASS and 3 BLOCKED criterion outcomes remain unchanged: QUE-011-AC-02 (historical replay), QUE-012-AC-02 (parent integration/regression), QUE-020-AC-01 (release disposition). No assertion of scientific validity, no research run, no parent gitlink change, no release or PyPI upload. The verification workflow is on its separate branch, not main.
