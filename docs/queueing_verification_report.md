@@ -1,7 +1,7 @@
 # Queueing 0.2.0 development increment — verification and handoff
 
 **Date:** 2026-12-30  
-**Status:** Implementation verified on Linux and Windows for Python 3.13/3.14; package feature merged into package main independently of this verification; **release/integration gate remains BLOCKED**. No PyPI publication, research submodule update, historical replay or new empirical study.
+**Status:** Implementation verified on Linux and Windows for Python 3.13/3.14; package feature merged into package main independently of this verification; **alpha release preparation verified; publication awaiting PyPI Trusted Publisher configuration**. Research integration and historical replay remain BLOCKED. No PyPI publication, research submodule update, historical replay or new empirical study.
 
 ## Approved scope and identity
 
@@ -69,7 +69,7 @@ Training normalization fixture: equal-weight run means for [0,2] and [4,4,4,4] -
 
 ## Criterion audit
 
-Each executable reference was checked against actual source test function names, and collected in the passing final suites. The canonical traceability matrix contains per-criterion references; the following status audit counts 39 PASS and 3 BLOCKED. No requirement is silently dropped. For QUE-012-AC-02 only the package portion is verified; conditional research parent integration is blocked. QUE-020-AC-01 is blocked on release disposition. There is no fully verified empirical reproduction.
+Each executable reference was checked against actual source test function names, and collected in the passing final suites. The canonical traceability matrix contains per-criterion references; the current status audit counts 40 PASS and 2 BLOCKED. No requirement is silently dropped. For QUE-012-AC-02 only the package portion is verified; conditional research parent integration is blocked. QUE-020-AC-01 is PASS following explicit alpha release disposition and release-distribution verification (supplement). There is no fully verified empirical reproduction.
 
 | Acceptance criterion | Audit outcome |
 |---|---|
@@ -113,7 +113,7 @@ Each executable reference was checked against actual source test function names,
 | QUE-019-AC-01 | PASS — named executable verification reference collected and passed in both final installed-wheel full suites; see command and evidence records below. |
 | QUE-019-AC-02 | PASS — named executable verification reference collected and passed in both final installed-wheel full suites; see command and evidence records below. |
 | QUE-019-AC-03 | PASS — named executable verification reference collected and passed in both final installed-wheel full suites; see command and evidence records below. |
-| QUE-020-AC-01 | BLOCKED — software audit and Clean Code complete; Windows verified in the supplement; parent integration and release limitation disposition remain outstanding. |
+| QUE-020-AC-01 | PASS — software audit and Clean Code complete; final release distributions verified; owner approved alpha with scientific and research integration limitations. |
 | QUE-020-AC-02 | PASS — inspected README development version, verified example, limitations and no scientific accuracy assertion. |
 
 ### REV-004-03
@@ -132,7 +132,7 @@ PASS on Linux 3.13 and 3.14; see `tests/integration/test_queueing_installation.p
 PASS. README distinguishes offered, accepted/enqueued, service-started, completed and fluid model outflow; all three known-input labels are explicit; no individual job processing or unknown-arrival forecast is represented.
 
 ### REV-020-01
-BLOCKED for release. This report and canonical traceability audit cover all 42 criteria. Clean Code gate below passes for inspected code on the tested tree. Historical replay remains blocked, Windows is now verified, parent integration is unverified, and no release limitations are approved. Owner must decide separately whether and when to integrate/publish. Do not describe this as a release-approved or scientifically validated queueing model.
+PASS for alpha release audit. All 42 criteria accounted for; software verification and Clean Code gate pass. Historical replay and parent integration remain blocked and the owner explicitly approved release with those limitations. Publication is a separate operational action awaiting PyPI Trusted Publisher setup. Do not describe this as a scientifically validated queueing model.
 
 ### REV-020-02
 PASS. README documents model assumptions, installed example (actually tested), units, provenance, legacy behavior, 0.2.0.dev0 version and no scientific validation claim.
@@ -168,7 +168,7 @@ Harness issue (not production defect): initial both wheel suite invocations reso
 
 ## Final disposition
 
-- 16 requirements identified; 13 PASS at the implemented-software scope, 3 BLOCKED for historical reproduction, parent integration and release audit. 39 of 42 acceptance criteria PASS; three visibly BLOCKED. No implied approval of release limitation; no requirement marked verified based on test count alone.
+- 16 requirements identified; 14 PASS, 2 BLOCKED for historical reproduction and parent integration. 40 of 42 acceptance criteria PASS. Owner explicitly approved alpha release with those two limitations; no requirement marked verified based on test count alone.
 - Version is development-only 0.2.0.dev0. Package main now contains the exact tested implementation (PR #4); no release tag, publication or parent gitlink change. Linux and Windows tested. Actual lifecycle validation, empirical error distribution, stochastic timing and independent scientific predictive performance remain unverified.
 - Next decision: decide whether to authorize parent integration and separately approve the release limitations. If desired, specify historical reproduction/independent confirmatory protocol with verified inputs before conducting any scientific exercise.
 
@@ -182,3 +182,13 @@ Package [PR #4](https://github.com/Picard2305/sdmodeler/pull/4) had already merg
 | CPython 3.14.11 | 73 | 0 | 0 | 4 | Clean | F436892E91A08FDC2E37F1550DF642626510014AF348FB9E001AD5B9B42BB27E |
 
 Windows logs: [3.13 job](https://github.com/Picard2305/sdmodeler/actions/runs/52734880043/job/163213337691), [3.14 job](https://github.com/Picard2305/sdmodeler/actions/runs/52734880043/job/163213338353). D-11 platform verification is fulfilled for these tested environments. Existing 39 PASS and 3 BLOCKED criterion outcomes remain unchanged: QUE-011-AC-02 (historical replay), QUE-012-AC-02 (parent integration/regression), QUE-020-AC-01 (release disposition). No assertion of scientific validity, no research run, no parent gitlink change, no release or PyPI upload. The verification workflow is on its separate branch, not main.
+
+## Alpha release preparation supplement — 2026-12-30
+
+The maintainer explicitly answered “Yes, release the software-verified alpha now” to the question specifying that historical replay and research-project integration remain unverified, with limitations documented. The maintainer selected GitHub Actions Trusted Publishing. This satisfies the release disposition required by D-07 and D-09 without marking either blocked scientific/integration criterion PASS. No empirical experiment was authorized.
+
+[Release PR #6](https://github.com/Picard2305/sdmodeler/pull/6) was verified at 4e344db0a0497725d8599c63935c6fb000d490f5, then merged to package main at fa08e49897155818d6c1674a6d10e76d665fd3d0; comparison showed zero file differences. Changed only pyproject, README, changelog, CITATION.cff and release workflow; no production or test Python code modified. Reviewed CI separation of build/test/publish, explicit main-only manual publishing, same verified artifact transfer, limited OIDC privileges and tag/release creation only after upload. GitHub runner warns about Node 20 action deprecation; no failed checks. Existing Clean Code review stands.
+
+[Release candidate run 52735977811](https://github.com/Picard2305/sdmodeler/actions/runs/52735977811) built source and wheel once, passed strict Twine checks on both, CFF 1.2.0 validation and archive inventory checks. Wheel SHA-256: 81eb588a29e1d1ca037eb3826110c1a451c7af70b6f3b1c24241ed2e72005d74; sdist SHA-256: 9b6546683020aff31a8d7c850b99aa8bcd973ec8ec94f4aae0f5a76d3fecdcad. Each environment installed the same wheel, ran all 73 tests, zero skipped/failed, four existing warnings, clean pip check, then installed the sdist and passed version, queue smoke, CLI and dependency checks. Python versions: Linux 3.13.18/3.14.11; Windows 3.13.17/3.14.11. Publishing and GitHub release jobs intentionally skipped on branch push. A manual main dispatch will build and verify its own distributions before publishing; hashes above identify the candidate run only.
+
+Disposition: QUE-020-AC-01 PASS for alpha release audit (owner-approved limitations recorded); 40 PASS/2 BLOCKED. Historical replay and parent integration unverified. PyPI upload and version tag not yet performed; awaiting maintainer's one-time Trusted Publisher setup. No change to research gitlink or experiments.

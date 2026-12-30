@@ -279,7 +279,7 @@ See the [offline client verification audit](offline_report_client_audit.md) for 
 | QUE-017 Input and model provenance | QR-003, QR-006, QR-007; Stage 1 §§4,8 | QUE-017-AC-01, QUE-017-AC-02 | reflected.py; capacity.py; docs | M2/M3/M5 | PASS — verified implementation scope |
 | QUE-018 Training-only normalization | QR-007–009; Stage 1 §8; V6 §§5–6 | QUE-018-AC-01, QUE-018-AC-02, QUE-018-AC-03 | validation.py | M4 | PASS — verified implementation scope |
 | QUE-019 Evaluation eligibility and failures | QR-008, QR-009; Stage 1 §8; V6 §§5,7,15 | QUE-019-AC-01, QUE-019-AC-02, QUE-019-AC-03 | validation.py | M4 | PASS — verified implementation scope |
-| QUE-020 Verification and release documentation | Workflow §§6–8; Stage 1 §10 | QUE-020-AC-01, QUE-020-AC-02 | README; docs; tests; packaging | M6 | BLOCKED — partial evidence; see acceptance rows |
+| QUE-020 Verification and release documentation | Workflow §§6–8; Stage 1 §10 | QUE-020-AC-01, QUE-020-AC-02 | README; docs; tests; packaging | M6 | PASS — alpha release audit; see acceptance rows |
 
 ### Queueing acceptance-level verification record
 
@@ -327,7 +327,7 @@ Each criterion's expected behavior remains defined in the approved PRD. Executab
 | QUE-019-AC-01 | AT | `tests/acceptance/test_queueing_validation.py::test_ineligible_evaluation_grid` | Named test passed in both final installed-wheel suites; independent calculations/inspection where applicable. See verification report. | PASS |
 | QUE-019-AC-02 | AT | `tests/acceptance/test_queueing_validation.py::test_prediction_failure_report` | Named test passed in both final installed-wheel suites; independent calculations/inspection where applicable. See verification report. | PASS |
 | QUE-019-AC-03 | AT | `tests/acceptance/test_queueing_validation.py::test_evaluation_statuses` | Named test passed in both final installed-wheel suites; independent calculations/inspection where applicable. See verification report. | PASS |
-| QUE-020-AC-01 | manual, analytical | `docs/queueing_verification_report.md#REV-020-01` | BLOCKED — audit and code review completed; Windows verified; historical replay and parent integration/release disposition outstanding. | BLOCKED |
+| QUE-020-AC-01 | manual, analytical | `docs/queueing_verification_report.md#REV-020-01` | PASS — owner explicitly approved alpha limitations; final candidate wheel and sdist verification complete, release audit passed. Publication is operationally pending. | PASS |
 | QUE-020-AC-02 | manual | `docs/queueing_verification_report.md#REV-020-02` | Manual/analytical evidence in verification report; applicable installed test passed on both Python versions. | PASS |
 
 ### Queueing decisions/deviations and evidence gates
@@ -346,11 +346,13 @@ Each criterion's expected behavior remains defined in the approved PRD. Executab
 | D-10 | QUE-004,007,008,018,020 | Approved for implementation: numerical tolerances, error policy, standard dependencies and deterministic property sweeps. |
 | D-11 | QUE-012,020 | Approved for implementation: verify Python 3.13/3.14 and Windows where available, document unavailable checks for owner disposition. |
 
-- Requirements identified: 16; acceptance criteria: 42; 13 requirements PASS, 3 BLOCKED; 39 criteria PASS, 3 BLOCKED; no approved deviations. Linux and Windows package verification complete on Python 3.13/3.14; research parent integration not verified.
+- Requirements identified: 16; acceptance criteria: 42; 14 requirements PASS, 2 BLOCKED; 40 criteria PASS, 2 BLOCKED; owner approved alpha release with documented limitations, not scientific validation. Linux and Windows package verification complete on Python 3.13/3.14; research parent integration not verified.
 - Historical reproduction, confirmatory experiments, service calibration execution, instrumentation comparison, raw lifecycle and clock processing remain outside this approval. No such experiments were run. Package baseline and final suites executed; see the verification report.
-- Final gate: implementation code quality review Pass; release gate BLOCKED pending separately authorized research integration and disposition of historical replay/release limitations. Package main merged via PR #4; no release/tag/publish or parent gitlink change.
+- Final gate: implementation code quality review Pass; alpha release audit PASS after explicit owner disposition; publication pending PyPI Trusted Publisher setup. Historical replay and research integration remain BLOCKED. Package main merged via PR #4 and release PR #6; no tag/publish or parent gitlink change.
 
 
 **Actual implementation handoff:** [package revision](https://github.com/Picard2305/sdmodeler/tree/185722b0051dd54307e43faf056bda752785b800) and [verification report](queueing_verification_report.md). Conditional historical reproduction stays blocked. Version 0.2.0.dev0 is development metadata, not a published release. No code quality findings remain open; platform, scientific and integration evidence are separate gates.
 
 **Windows follow-up (2026-12-30):** [Windows verification run](https://github.com/Picard2305/sdmodeler/actions/runs/52734880043) passed all 73 installed-wheel tests, zero skips, on CPython 3.13.17 and 3.14.11; both dependency checks clean. D-11 platform evidence complete for the tested environments. Package main e2145359886dec01a4674f8a1f67df72819d14e2 contains the exact tested implementation. See the [verification supplement](queueing_verification_report.md#windows-verification-supplement--2026-12-30). Criterion totals unchanged (39 PASS, 3 BLOCKED). No parent integration or scientific replay authorized or performed.
+
+**Alpha release preparation follow-up (2026-12-30):** Owner explicitly approved release of software-verified alpha with historical replay and research integration limitations and selected Trusted Publishing. [Release candidate run](https://github.com/Picard2305/sdmodeler/actions/runs/52735977811) passed strict wheel/sdist metadata checks, CFF validation and all 73 installed-wheel tests on four Linux/Windows environments; source archive install smoke passed. [PR #6](https://github.com/Picard2305/sdmodeler/pull/6) merged exact verified tree. QUE-020-AC-01 PASS for release audit; totals 40 PASS, 2 BLOCKED. No PyPI publication or tag yet. See [release preparation supplement](queueing_verification_report.md#alpha-release-preparation-supplement--2026-12-30).
