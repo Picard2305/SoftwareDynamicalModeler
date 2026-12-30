@@ -252,3 +252,100 @@ The user approved the offline client design, test plan and evidence-only sync. T
 | OC-05 Edge compatibility and paging safety | OC-AC-05 | Map independent enrollment and persisted journal and receiver entries to edge evidence. Exercise the real Collector and managed capture, replay normal, excessive-skew and late cases, and verify disabled delivery. | Passed for isolated edge replay, Collector and governed delivery checks |
 
 See the [offline client verification audit](offline_report_client_audit.md) for measured results and remaining rollout evidence.
+
+
+## Queueing module 0.2.0 — Proposed requirements and traceability
+
+**Scope:** Additive planning record for the deterministic queueing subpackage. Source: [Stage 1 behavior discovery](queueing_behavior_specification.md), [functional specification (PRD)](queueing_prd.md), [technical specification and test plan](queueing_technical_specification.md), general workflow and applicable V6 research constraints. This section does not amend any preceding requirement or evidence. The package implementation base is proposed as 442737c708f45a3cfffa20dde4ac1b8e9c538d10; parent gitlink unchanged. Revision: draft 1.0, 2026-12-30.
+
+**Approval gate:** owner requested preparation of specifications, not implementation or experiment execution. All QUE requirements and associated acceptance criteria below are proposed and pending approval. Planned test identifiers are not existing tests. Each row has no executed verification evidence yet. NOT STARTED means no implementation or verification; BLOCKED means an unresolved dependency prevents the conditional work. No approvals or deviations asserted. Prior traceability statuses above apply only to their original scope. QUE-013–016 are reserved roadmap items outside 0.2.0 (stochastic, uncertainty, networks, hybrid respectively).
+
+### Queueing requirement inventory
+
+| Requirement | Requirement source | Acceptance criteria | Planned component (package-relative unless docs) | Milestone | Status |
+|---|---|---|---|---|---|
+| QUE-001 Deterministic reflected simulation | QR-001, QR-005; Stage 1 §§4–6 | QUE-001-AC-01, QUE-001-AC-02, QUE-001-AC-03 | reflected.py | M1 | NOT STARTED |
+| QUE-002 Reflect at empty boundary | QR-001, QR-005; Stage 1 §§4–6 | QUE-002-AC-01, QUE-002-AC-02, QUE-002-AC-03 | reflected.py | M1 | NOT STARTED |
+| QUE-003 Changing arrival profiles | QR-003, QR-005; Stage 1 §6 | QUE-003-AC-01, QUE-003-AC-02, QUE-003-AC-03 | reflected.py | M2 | NOT STARTED |
+| QUE-004 Fluid flow conservation | QR-004; Stage 1 §§4.1,7 | QUE-004-AC-01, QUE-004-AC-02, QUE-004-AC-03 | reflected.py; validation.py | M1/M4 | NOT STARTED |
+| QUE-005 Configured service capacity | QR-002, QR-006; Stage 1 §6 | QUE-005-AC-01, QUE-005-AC-02 | capacity.py; reflected.py | M1/M3 | NOT STARTED |
+| QUE-006 Training-based capacity estimation | QR-006, QR-007; Stage 1 §6; V6 §12 | QUE-006-AC-01, QUE-006-AC-02, QUE-006-AC-03 | capacity.py | M3 | NOT STARTED |
+| QUE-007 Input and numerical safety | QR-002; Stage 1 §§5,6 | QUE-007-AC-01, QUE-007-AC-02, QUE-007-AC-03 | reflected.py; capacity.py; validation.py | M1–M5 | NOT STARTED |
+| QUE-008 Irregular time grid | QR-003, QR-005; Stage 1 §6 | QUE-008-AC-01, QUE-008-AC-02 | reflected.py | M2 | NOT STARTED |
+| QUE-009 Trajectory diagnostics | QR-008, QR-009; Stage 1 §§6,8; V6 §§5,11,15 | QUE-009-AC-01, QUE-009-AC-02, QUE-009-AC-03, QUE-009-AC-04 | validation.py | M4 | NOT STARTED |
+| QUE-010 Forecast isolation | QR-007, QR-008; Stage 1 §8; V6 §§3,6,15 | QUE-010-AC-01, QUE-010-AC-02 | reflected.py; capacity.py; validation.py | M3/M5 | NOT STARTED |
+| QUE-011 Historical benchmark readiness | QR-010; Stage 1 §§2,8–10; V6 §§2,15,18–20 | QUE-011-AC-01, QUE-011-AC-02 | docs; tests; research scripts (unchanged) | M6 | NOT STARTED (readiness); BLOCKED (conditional historical replay) |
+| QUE-012 Additive compatibility | QR-010; Stage 1 §§2,5; package README/pyproject | QUE-012-AC-01, QUE-012-AC-02 | queueing/__init__.py; pyproject.toml; README; tests | M5/M6 | NOT STARTED |
+| QUE-017 Input and model provenance | QR-003, QR-006, QR-007; Stage 1 §§4,8 | QUE-017-AC-01, QUE-017-AC-02 | reflected.py; capacity.py; docs | M2/M3/M5 | NOT STARTED |
+| QUE-018 Training-only normalization | QR-007–009; Stage 1 §8; V6 §§5–6 | QUE-018-AC-01, QUE-018-AC-02, QUE-018-AC-03 | validation.py | M4 | NOT STARTED |
+| QUE-019 Evaluation eligibility and failures | QR-008, QR-009; Stage 1 §8; V6 §§5,7,15 | QUE-019-AC-01, QUE-019-AC-02, QUE-019-AC-03 | validation.py | M4 | NOT STARTED |
+| QUE-020 Verification and release documentation | Workflow §§6–8; Stage 1 §10 | QUE-020-AC-01, QUE-020-AC-02 | README; docs; tests; packaging | M6 | NOT STARTED |
+
+### Queueing acceptance-level verification record
+
+Each criterion's full expected behavior is defined in the PRD. All planned executable test paths below are relative to the sdmodeler package repository, not the research parent. Review references are planned sections in the parent verification report. On implementation, record actual command, test result/exit status or analytical/manual evidence, revision, and review state. A requirement remains incomplete if any applicable criterion lacks evidence.
+
+| Acceptance ID | Method | Planned test or review reference | Evidence | Criterion status |
+|---|---|---|---|---|
+| QUE-001-AC-01 | AT, analytical | `tests/acceptance/test_queueing_reflected.py::test_overload_step` | None; planned only | NOT STARTED |
+| QUE-001-AC-02 | AT | `tests/acceptance/test_queueing_reflected.py::test_balanced_and_idle_step` | None; planned only | NOT STARTED |
+| QUE-001-AC-03 | AT, property | `tests/acceptance/test_queueing_reflected.py::test_deterministic_fractional_forecast` | None; planned only | NOT STARTED |
+| QUE-002-AC-01 | AT | `tests/acceptance/test_queueing_reflected.py::test_empty_boundary` | None; planned only | NOT STARTED |
+| QUE-002-AC-02 | property, analytical | `tests/property/test_queueing_invariants.py::test_reflection_invariants` | None; planned only | NOT STARTED |
+| QUE-002-AC-03 | AT | `tests/acceptance/test_queueing_reflected.py::test_unused_capacity_not_banked` | None; planned only | NOT STARTED |
+| QUE-003-AC-01 | AT | `tests/acceptance/test_queueing_reflected.py::test_left_interval_control` | None; planned only | NOT STARTED |
+| QUE-003-AC-02 | AT, analytical | `tests/acceptance/test_queueing_reflected.py::test_overload_recovery_schedule` | None; planned only | NOT STARTED |
+| QUE-003-AC-03 | AT | `tests/acceptance/test_queueing_reflected.py::test_rate_count_and_transition` | None; planned only | NOT STARTED |
+| QUE-004-AC-01 | AT, analytical | `tests/acceptance/test_queueing_reflected.py::test_fluid_accounting` | None; planned only | NOT STARTED |
+| QUE-004-AC-02 | AT, property, analytical | `tests/acceptance/test_queueing_validation.py::test_independent_conservation_audit` | None; planned only | NOT STARTED |
+| QUE-004-AC-03 | manual, analytical | `docs/queueing_verification_report.md#REV-004-03 (planned review record)` | None; planned only | NOT STARTED |
+| QUE-005-AC-01 | AT | `tests/acceptance/test_queueing_capacity.py::test_configured_capacity_and_outage` | None; planned only | NOT STARTED |
+| QUE-005-AC-02 | AT | `tests/acceptance/test_queueing_capacity.py::test_configured_capacity_provenance` | None; planned only | NOT STARTED |
+| QUE-006-AC-01 | AT, analytical | `tests/acceptance/test_queueing_capacity.py::test_inverse_mean_capacity` | None; planned only | NOT STARTED |
+| QUE-006-AC-02 | AT | `tests/acceptance/test_queueing_capacity.py::test_capacity_training_provenance` | None; planned only | NOT STARTED |
+| QUE-006-AC-03 | AT | `tests/acceptance/test_queueing_capacity.py::test_invalid_service_durations` | None; planned only | NOT STARTED |
+| QUE-007-AC-01 | AT, unit | `tests/acceptance/test_queueing_reflected.py::test_invalid_numeric_inputs` | None; planned only | NOT STARTED |
+| QUE-007-AC-02 | AT, unit | `tests/acceptance/test_queueing_reflected.py::test_overflow_fails_closed` | None; planned only | NOT STARTED |
+| QUE-007-AC-03 | AT | `tests/acceptance/test_queueing_reflected.py::test_grid_input_boundaries` | None; planned only | NOT STARTED |
+| QUE-008-AC-01 | AT, analytical | `tests/acceptance/test_queueing_reflected.py::test_irregular_intervals` | None; planned only | NOT STARTED |
+| QUE-008-AC-02 | property, analytical | `tests/property/test_queueing_invariants.py::test_subdivision_and_cancellation` | None; planned only | NOT STARTED |
+| QUE-009-AC-01 | AT, analytical | `tests/acceptance/test_queueing_validation.py::test_metrics_reference` | None; planned only | NOT STARTED |
+| QUE-009-AC-02 | AT | `tests/acceptance/test_queueing_validation.py::test_peak_ties_and_negative_diagnostics` | None; planned only | NOT STARTED |
+| QUE-009-AC-03 | AT | `tests/acceptance/test_queueing_validation.py::test_sampled_recovery` | None; planned only | NOT STARTED |
+| QUE-009-AC-04 | AT | `tests/acceptance/test_queueing_validation.py::test_divergence_diagnostic` | None; planned only | NOT STARTED |
+| QUE-010-AC-01 | AT, integration, inspection | `tests/integration/test_queueing_workflow.py::test_forecast_observation_isolation` | None; planned only | NOT STARTED |
+| QUE-010-AC-02 | AT, integration | `tests/integration/test_queueing_workflow.py::test_holdout_overlap_rejected` | None; planned only | NOT STARTED |
+| QUE-011-AC-01 | manual, analytical | `docs/queueing_verification_report.md#REV-011-01 (planned review record)` | None; planned only | NOT STARTED |
+| QUE-011-AC-02 | conditional manual, scientific verification | `docs/queueing_verification_report.md#REV-011-02 (planned review record)` | None; planned only | BLOCKED — separate replay approval and verified historical artifacts needed |
+| QUE-012-AC-01 | integration, manual | `docs/queueing_verification_report.md#REV-012-01 (planned review record)` | None; planned only | NOT STARTED |
+| QUE-012-AC-02 | regression, inspection | `tests/integration/test_queueing_compatibility.py::test_existing_api_compatibility + existing suites` | None; planned only | NOT STARTED |
+| QUE-017-AC-01 | AT | `tests/acceptance/test_queueing_reflected.py::test_forecast_provenance` | None; planned only | NOT STARTED |
+| QUE-017-AC-02 | manual | `docs/queueing_verification_report.md#REV-017-02 (planned review record)` | None; planned only | NOT STARTED |
+| QUE-018-AC-01 | AT, analytical | `tests/acceptance/test_queueing_validation.py::test_run_balanced_population_scale` | None; planned only | NOT STARTED |
+| QUE-018-AC-02 | AT | `tests/acceptance/test_queueing_validation.py::test_undefined_normalization` | None; planned only | NOT STARTED |
+| QUE-018-AC-03 | AT, integration, inspection | `tests/integration/test_queueing_workflow.py::test_frozen_normalization` | None; planned only | NOT STARTED |
+| QUE-019-AC-01 | AT | `tests/acceptance/test_queueing_validation.py::test_ineligible_evaluation_grid` | None; planned only | NOT STARTED |
+| QUE-019-AC-02 | AT | `tests/acceptance/test_queueing_validation.py::test_prediction_failure_report` | None; planned only | NOT STARTED |
+| QUE-019-AC-03 | AT | `tests/acceptance/test_queueing_validation.py::test_evaluation_statuses` | None; planned only | NOT STARTED |
+| QUE-020-AC-01 | manual, analytical | `docs/queueing_verification_report.md#REV-020-01 (planned review record)` | None; planned only | NOT STARTED |
+| QUE-020-AC-02 | manual | `docs/queueing_verification_report.md#REV-020-02 (planned review record)` | None; planned only | NOT STARTED |
+
+### Queueing decisions/deviations and evidence gates
+
+| Decision | Relevant requirements | Status / proposed resolution |
+|---|---|---|
+| D-01 | QUE-001,002,004,020 | Pending approval: approximate waiting-depth fluid state; no exact discrete FIFO claim. |
+| D-02 | QUE-003,010,017 | Pending: labeled admitted schedule/configured proxy/retrospective admitted input. |
+| D-03 | QUE-001–008,012 | Pending: constant-capacity single station only; defer stochastic/networks/hybrid. |
+| D-04 | QUE-005,006,010,017 | Pending: pooled inverse mean valid durations, training/calibration provenance. |
+| D-05 | QUE-009,018,019 | Pending: training-run-balanced population SD, earliest sampled peaks, explicit sampled recovery and failure conventions. |
+| D-06 | QUE-003,007,008,009,019 | Pending: N-1 interval rates, strictly increasing times, singleton identity, fixed uniform evaluation grid. |
+| D-07 | QUE-011,020 | Pending: synthetic verification now, historical replay separately authorized; owner must approve any release with replay blocked. |
+| D-08 | QUE-009,011,020 | Pending: no superiority/accuracy target until separate scientific design. |
+| D-09 | QUE-012,020 | Pending: proposed package base 442737c; preserve parent gitlink, baseline, existing changes; integration separate approval. |
+| D-10 | QUE-004,007,008,018,020 | Pending: numerical tolerances, error policy, standard dependencies and deterministic property sweeps. |
+| D-11 | QUE-012,020 | Pending: verify Python 3.13/3.14 and Windows where available, document unavailable checks for owner disposition. |
+
+- Requirements identified: 16; acceptance criteria: 42; implemented and verified in this increment: 0; approved deviations: none. Existing documented test evidence has not been reused to mark new criteria passing.
+- Historical reproduction, confirmatory experiments, service calibration execution, instrumentation comparison, raw lifecycle and clock processing remain outside the software implementation approval. No experiments or tests were run while preparing these planning documents; no baseline measurement or package change has occurred.
+- Final gate: compare actual implementation against approved PRD and technical specification, run applicable complete suites, collect independent mathematical and manual evidence, complete the Clean Code record, disposition each requirement and explicitly identify blocked work. No software release claim when a mandatory software criterion is unverified. Conditional historical reproduction must remain visibly blocked unless executed under separate approved scope; a software-only release limitation requires explicit approval.
